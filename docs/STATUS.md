@@ -9,9 +9,9 @@ _Last updated December 25, 2026._
 | **Newest** | 3.4 | 229 |
 | **Newest with a full test round** | 3.2 | 227 |
 | **Go back to** | 2.4 | 221 |
-| **Newest the owner has driven** | 2.3 | 217 |
+| **Newest the owner has driven** | 3.4 | 232 |
 
-**3.4 works on a real R7**, the owner reports, as build 232 from the first [installer](INSTALLER.md). **No drive with any version 3 has been reported yet.** "Emulator" means the real firmware file running on an emulated R7 processor. It cannot prove how the detector behaves on the road.
+**3.4 works on a real R7**, the owner reports. They have driven with it, as build 232 from the first [installer](INSTALLER.md). They gave no details yet, such as whether there were alerts. "Emulator" means the real firmware file running on an emulated R7 processor. It cannot prove how the detector behaves on the road.
 
 ## ⛔ Do not drive with 3.0 or 3.1
 If an alert interrupts the street race and the black hole comes later, builds 224, 225 and 226 can freeze until the detector restarts itself. **There are no alerts during that time.** In the emulator the old code froze in 39 of 1,005 tries. Version 3.2 froze in 0 of 1,775.
@@ -49,7 +49,7 @@ It is 3.2 with one change to how the compass starts. The owner asked for a short
 ## What the owner's own R7 has shown
 | Version | Build | Result |
 | --- | --- | --- |
-| 3.4 | 232 | Made with the first installer, the one without options. "It works on a real R7." No details and no drive reported |
+| 3.4 | 232 | Made with the first installer, the one without options. **Driven, works.** No details yet |
 | Test build | 230 | Parked. Found 64 KB of working memory and chip ID 44209. No problem in 7 minutes, and unplugging and replugging went fine |
 | Test build | 223 | Extra memory reported HIGH OK through several restarts and power cuts |
 | 2.3 | 217 | Driven. Very pleased. Reported the mute, flare, bar and marked spot bugs that 2.4 fixes |
@@ -62,7 +62,7 @@ It is 3.2 with one change to how the compass starts. The owner asked for a short
 | 1.4 | 195 | Driven. Leaned on straight roads |
 
 ## Next
-1. The owner drives with 3.4: the first swing, normal turns, roadside things and brightness.
+1. The owner says how 3.4 did on the drive: alerts, the first swing, normal turns, roadside things and brightness.
 2. The owner tries going back to Uniden's file once, parked at home. This is a suggestion, not agreed yet. The steps are in [FLASHING.md](FLASHING.md).
 3. The [installer](INSTALLER.md) gets its options. That makes different files, which need their own tests.
 4. The extra working memory gets two uses first, chosen by the owner: more safety margin, and quicker alert pictures with several signals. Neither is built yet. See [HARDWARE.md](HARDWARE.md).

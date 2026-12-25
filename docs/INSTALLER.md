@@ -3,7 +3,7 @@
 [← Back to the front page](../README.md)
 
 > [!NOTE]
-> **Built, but not released.** The first version works and is private: only the owner has it. There is nothing to download here. **The owner reports that the file it makes works on a real R7** (3.4, build 232). No drive has been reported. The version with options makes different files, so this result does not cover it.
+> **Built, but not released.** The first version works and is private: only the owner has it. There is nothing to download here. **The owner has driven with the file it makes, and it works on their real R7** (3.4, build 232). The version with options makes different files, so this result does not cover it.
 
 The themed firmware contains Uniden's code, so it cannot be shared. The installer solves that: **you bring Uniden's own file, and it adds the theme on your computer.** Your file is not uploaded anywhere.
 
@@ -21,7 +21,7 @@ The themed firmware contains Uniden's code, so it cannot be shared. The installe
 - The clock is Uniden's own. Set your time zone in the R7's menu, as before.
 
 ## Tested so far
-- **Real R7:** the owner used it on December 25, 2026 and reports that it works.
+- **Real R7:** the owner drove with it by December 25, 2026 and reports that it works. No details yet.
 
 In the emulator:
 - From Uniden's file it made exactly the file that was tested.
@@ -49,7 +49,7 @@ The owner has asked for the options marked "No" in the last column. They are bei
 - **Only the right file.** It accepts the untouched US 1.53 for the R7 and refuses anything else.
 - **Proof before release.** From the stock file, it must make exactly the file the firmware chat tested.
 - **No Uniden code** in the installer or in this repository.
-- **A version the owner has driven** is suggested for the first public release. That is not decided yet.
+- **A version the owner has driven** is suggested for the first public release. 3.4 (build 232) is one. The choice is not made yet.
 
 ## Risks
 - A bad flash can leave the detector unusable.

@@ -20,7 +20,7 @@ The old numbers (v171 to v228) are the build numbers. Nothing in the firmware ch
 ## 3.x: the world
 | Version | Build | Date | What changed | On the real R7 |
 | --- | --- | --- | --- | --- |
-| **3.4** | 229 | Dec 25, 2026 | The cars of the street race are always drawn, also when the detector starts without the boot film. The same for the airliner and the tornado | **Works**, as build 232 from the installer. No drive reported |
+| **3.4** | 229 | Dec 25, 2026 | The cars of the street race are always drawn, also when the detector starts without the boot film. The same for the airliner and the tornado | **Driven**, works, as build 232 from the installer |
 | 3.3 | 228 | Dec 25, 2026 | After a start, the compass and skyline swing to the first direction instead of jumping | No report yet |
 | 3.2 | 227 | Dec 25, 2026 | 27 roadside things, reflectors, lava cracks. **Fixes the freeze of 3.0 and 3.1** | No report yet |
 | 3.1 | 226 | Dec 25, 2026 | Airliner no longer flickers. ⛔ Can freeze | No report |
