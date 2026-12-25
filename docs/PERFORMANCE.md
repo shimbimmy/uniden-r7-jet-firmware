@@ -114,7 +114,7 @@ Two of them go a hair over 50 ms. You would see one picture come a moment late. 
 | --- | --- | --- |
 | Main code area | 31,369 bytes | 33,630 |
 | Extra flash | 37,710 bytes | 65,024 |
-| Stack, deepest found | 3,712 bytes | 4,096 |
+| Stack in the working memory, deepest found | 3,712 bytes | 4,096 |
 | Colours | 228 | 256 |
 
 Measured on 3.2 (build 227). More about the hardware is in [HARDWARE.md](HARDWARE.md).

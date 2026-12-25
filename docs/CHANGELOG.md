@@ -9,11 +9,11 @@ Versions are now written as **MAJOR.MINOR**, for example 3.4.
 | --- | --- | --- |
 | A new look or a big step | First number goes up, second goes back to 0 | 2.4 to **3.0**, four horizons |
 | A small update: fixes, polish, one new thing | Second number goes up by one | 3.2 to **3.3**, smoother start |
-| A working or test build that is not a real release | No version number | Builds 222 and 223 |
+| A working or test build that is not a real release | No version number | Builds 222, 223 and 230 |
 
 The second number simply counts up, so 1.10 comes after 1.9.
 
-**Every version also has a build number**, and that is the number the detector shows. Uniden's updater reads it. It must be a whole number that goes up every time, or the updater skips the file. Version 3.4 is build 229. The next small update is 3.5, with build 230 or higher.
+**Every version also has a build number**, and that is the number the detector shows. Uniden's updater reads it. It must be a whole number that goes up every time, or the updater skips the file. Version 3.4 is build 229. The next small update is 3.5, with build 233 or higher.
 
 The old numbers (v171 to v228) are the build numbers. Nothing in the firmware changed because of the new names.
 
@@ -26,7 +26,9 @@ The old numbers (v171 to v228) are the build numbers. Nothing in the firmware ch
 | 3.1 | 226 | Dec 25, 2026 | Airliner no longer flickers. ⛔ Can freeze | No report |
 | 3.0 | 225 | Dec 25, 2026 | Four horizons. New visitors: black hole, street race, sandstorm, shark fin, stampede. Seven visitors redrawn. ⛔ Can freeze | No report |
 
-Not released: build 224 (the new visitors on the old hills, also able to freeze), build 223 (a test of the extra memory, which the owner ran on the real R7: it said HIGH OK through restarts and power cuts), build 222 (a working number).
+**Other builds of 3.4:** 231 is the same with only a higher number, so that it can go on after test build 230. 232 is the edition the [installer](INSTALLER.md) makes.
+
+Not released: build 230 (a parked test of the working memory with the look of 2.4, not for driving), build 224 (the new visitors on the old hills, also able to freeze), build 223 (a test of the extra memory, which the owner ran on the real R7: it said HIGH OK through restarts and power cuts), build 222 (a working number).
 
 ## 2.x: the audit
 | Version | Build | Date | What changed | On the real R7 |

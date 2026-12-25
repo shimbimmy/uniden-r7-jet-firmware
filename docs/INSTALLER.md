@@ -3,32 +3,47 @@
 [← Back to the front page](../README.md)
 
 > [!NOTE]
-> **Planned, not ready yet.** The owner asked for it on December 25, 2026, and the firmware chat is building it. There is nothing to download here. Everything below is the plan and can still change.
+> **Built, but not released.** The first version works and is private: only the owner has it. There is nothing to download here. The file it makes was tested in the emulator only. **It has not been on a real R7 yet.**
 
 The themed firmware contains Uniden's code, so it cannot be shared. The installer solves that: **you bring Uniden's own file, and it adds the theme on your computer.** Your file is not uploaded anywhere.
 
-## How it will work
-1. Download firmware **1.53 for the R7** from Uniden.
+## How it works
+1. Download the US firmware **1.53 for the R7** from Uniden.
 2. Open the installer page and choose that file.
 3. Read the risks and save the themed file.
 4. Put it on the detector with Uniden's tool. The steps are in [FLASHING.md](FLASHING.md).
 
-## Ideas for later
-The first installer is plain: it adds the theme as it is. Choices that need new code in the firmware are left out for now (owner, December 25, 2026). These may come later:
+## What you get
+- Version **3.4**, with build number **232**. It is the same theme as build 229, except that the banner plane has three messages instead of five.
+- The page works without internet. It holds only the theme's own bytes and none of Uniden's code.
+- There is nothing to choose yet.
+- **Day and night follow the owner's area for everyone.** In another part of the world, sunrise and sunset on the screen will be off.
+- The clock is Uniden's own. Set your time zone in the R7's menu, as before.
 
-| Idea | Choices |
-| --- | --- |
-| Text in the boot film | Your own words |
-| Visitors | Switch each one on or off |
-| Horizons | Which of mountains, city, neon city and volcano may come up |
-| Snow | Yes or no |
-| Colour of the HUD | Green, blue, red, purple, cyan or amber |
-| Banner plane | Your own text |
-| Clock, sunrise and sunset | Your time zone and area. Today they are set for one fixed place |
+## Tested so far, emulator only
+- From Uniden's file it made exactly the file that was tested.
+- It refused every wrong, damaged or already themed file it was given.
+- The themed file passed the alert, GPS, screen and power cut checks that were run.
+
+## Ideas for later
+The owner wanted the first installer plain, without options that need new code in the firmware. None of these is built. The last column comes from reading the source, so each one still needs building and testing.
+
+| Idea | Choices | New firmware code? |
+| --- | --- | --- |
+| Text in the boot film | Up to 9 letters, 7 different ones | No |
+| Visitors | Leave some out, if enough stay in | No |
+| Horizons | One that always comes up | No |
+| Horizons | Your own mix | A little |
+| Snow | Yes or no | No |
+| Colour of the HUD | Green, blue, red, purple, cyan or amber | No |
+| Banner plane | Your own text, up to 19 characters | No |
+| Sunrise and sunset | Your area | No |
+| Light | Always day or always night | No |
+| Light | Day and night on a timer | Yes |
 
 ## What it has to get right
 - **Alerts come first.** Nothing the installer does may delay, hide or change an alert.
-- **Only the right file.** It accepts the untouched 1.53 for the R7 and refuses anything else.
+- **Only the right file.** It accepts the untouched US 1.53 for the R7 and refuses anything else.
 - **Proof before release.** From the stock file, it must make exactly the file the firmware chat tested.
 - **No Uniden code** in the installer or in this repository.
 - **A version the owner has driven** is suggested for the first public release. That is not decided yet.

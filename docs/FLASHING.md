@@ -7,7 +7,7 @@
 
 **On this page:** [Before](#before-you-start) · [Flash](#flash-a-new-version) · [Check](#check-it-while-parked) · [Go back](#go-back-to-an-older-version-or-to-unidens) · [It will not start](#if-the-detector-does-not-start) · [Tool problems](#if-the-tool-does-not-see-the-detector)
 
-There is no firmware file in this repository. The firmware chat hands builds to the owner directly. An [installer](INSTALLER.md) for other people is planned.
+There is no firmware file in this repository. The firmware chat hands builds to the owner directly. An [installer](INSTALLER.md) for other people is built but not released.
 
 ## What has been tried
 The owner has flashed many builds on their own R7, so flashing itself works. Which buttons they used was never written down. The steps below come from [Uniden's guide](https://support.uniden.com/support/solutions/articles/153000192832-updating-an-r-series-radar-detector) and from the flashing page of [r7-theme-kit](https://github.com/Pubbb/r7-theme-kit/blob/main/docs/FLASHING.md), another project for the same detector.

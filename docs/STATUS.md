@@ -49,6 +49,7 @@ It is 3.2 with one change to how the compass starts. The owner asked for a short
 ## What the owner's own R7 has shown
 | Version | Build | Result |
 | --- | --- | --- |
+| Test build | 230 | Parked. Found 64 KB of working memory and chip ID 44209. No problem in 7 minutes, and unplugging and replugging went fine |
 | Test build | 223 | Extra memory reported HIGH OK through several restarts and power cuts |
 | 2.3 | 217 | Driven. Very pleased. Reported the mute, flare, bar and marked spot bugs that 2.4 fixes |
 | 2.0 | 212 | Parked. Boot film, self test and visitors looked right |
@@ -62,5 +63,6 @@ It is 3.2 with one change to how the compass starts. The owner asked for a short
 ## Next
 1. The owner tries 3.4 on the real R7: a few restarts and a self test while parked, then the first swing, normal turns, roadside things and brightness.
 2. The owner tries going back to Uniden's file once, parked at home. This is a suggestion, not agreed yet. The steps are in [FLASHING.md](FLASHING.md).
-3. The firmware chat builds the [installer](INSTALLER.md).
-4. The source code is added here when the owner says the firmware is finished.
+3. The file from the [installer](INSTALLER.md) (3.4, build 232) goes on a real R7 for the first time. So far it was only tested in the emulator.
+4. The owner picks what the extra working memory is used for, if anything. See [HARDWARE.md](HARDWARE.md).
+5. The source code is added here when the owner says the firmware is finished.
