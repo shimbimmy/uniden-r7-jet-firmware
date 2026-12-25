@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="media/hero.gif" alt="SHIMRADAR JET: boot film, four horizons, a street race, a black hole and a Ka alert" width="100%">
+<img src="media/hero.gif" alt="SHIMRADAR JET: boot film, horizons, a black hole and a Ka alert" width="100%">
 
 # SHIMRADAR JET
 
@@ -57,19 +57,19 @@ About every 42 seconds something passes by. They are dealt like a deck of cards,
 <table>
 <tr>
 <td width="50%" align="center"><img src="media/visitors/black-hole.gif" alt="Black hole" width="100%"><br><b>Black hole</b></td>
-<td width="50%" align="center"><img src="media/visitors/street-race-drift.gif" alt="Street race" width="100%"><br><b>Street race</b></td>
-</tr>
-<tr>
 <td width="50%" align="center"><img src="media/visitors/sandworm.gif" alt="Sandworm" width="100%"><br><b>Sandworm</b></td>
+</tr>
+<tr>
 <td width="50%" align="center"><img src="media/visitors/stampede.gif" alt="Stampede" width="100%"><br><b>Stampede</b></td>
-</tr>
-<tr>
 <td width="50%" align="center"><img src="media/visitors/ufo-takes-cow.gif" alt="UFO takes the cow" width="100%"><br><b>UFO takes the cow</b></td>
-<td width="50%" align="center"><img src="media/visitors/formula-gold.gif" alt="Formula car" width="100%"><br><b>Formula car</b></td>
 </tr>
 <tr>
+<td width="50%" align="center"><img src="media/visitors/formula-gold.gif" alt="Formula car" width="100%"><br><b>Formula car</b></td>
 <td width="50%" align="center"><img src="media/visitors/northern-lights.gif" alt="Northern lights" width="100%"><br><b>Northern lights</b></td>
+</tr>
+<tr>
 <td width="50%" align="center"><img src="media/visitors/police-chase.gif" alt="Police chase" width="100%"><br><b>Police chase</b></td>
+<td width="50%" align="center"><img src="media/visitors/shark-fin.gif" alt="Shark fin" width="100%"><br><b>Shark fin</b></td>
 </tr>
 </table>
 
