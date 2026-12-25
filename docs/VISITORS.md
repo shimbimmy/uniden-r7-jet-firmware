@@ -9,7 +9,7 @@ Something passes by about every 42 seconds and stays for up to 18. About one tur
 - **They know the time.** Some come only by day or by night, a few only on one date or at one hour.
 - **An alert ends them at once.** So does a menu or a button card.
 
-> Everything on this page was filmed from version 3.3 (build 228) running in the emulator. The colours of the real screen look a little different. Most small clips show 7 or 10 pictures a second, so they look choppier than the theme, which draws about 20.
+> Everything on this page was filmed from version 3.3 (build 228) running in the emulator. It looks the same in 3.4 after a normal start. The colours of the real screen look a little different. Most small clips show 7 or 10 pictures a second, so they look choppier than the theme, which draws about 20.
 
 <img src="../media/visitors-poster.png" alt="The visitors" width="100%">
 

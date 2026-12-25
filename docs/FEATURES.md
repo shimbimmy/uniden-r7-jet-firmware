@@ -2,7 +2,7 @@
 
 [← Back to the front page](../README.md)
 
-Everything in version 3.3 (build 228). Pictures are in the galleries: [horizons](HORIZONS.md), [visitors](VISITORS.md), [roadside](ROADSIDE.md), [alerts and screens](ALERTS.md).
+Everything in version 3.4 (build 229). Pictures are in the galleries: [horizons](HORIZONS.md), [visitors](VISITORS.md), [roadside](ROADSIDE.md), [alerts and screens](ALERTS.md).
 
 ## Driving view
 - Ground grid that moves at your real GPS speed and stops when you stop.

@@ -15,7 +15,7 @@ From the firmware chat's working notes. These are findings, not Uniden's specifi
 | Colours | 228 of 256 used |
 | Direction | The screen gets only 8 compass directions from the GPS chip, about once a second |
 
-The numbers were measured on 3.2 (build 227). 3.3 changes only one line.
+The numbers were measured on 3.2 (build 227). 3.3 and 3.4 each make only a small fix.
 
 **The extra flash is checked at every start.** Nothing in it may run if the check fails. That is why alerts, the home screen and falling snow stay in the main area.
 

@@ -21,6 +21,8 @@ How fast the theme is, how fast alerts come through, and what was tested. Looks 
 ## Alerts
 
 ### From signal to beep and picture
+The speed was not measured again for 3.4, which only fixes a drawing limit.
+
 Measured on 3.3 (build 228), from the moment the radar board reports a signal. Average, with the worst case in brackets.
 
 | When the signal arrives | Beep: Uniden | Beep: JET | Picture: Uniden | Picture: JET |

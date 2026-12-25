@@ -3,7 +3,7 @@
 [← Back to the front page](../README.md)
 
 ## How the numbers work
-Versions are now written as **MAJOR.MINOR**, for example 3.3.
+Versions are now written as **MAJOR.MINOR**, for example 3.4.
 
 | Change | Number | Example |
 | --- | --- | --- |
@@ -13,14 +13,15 @@ Versions are now written as **MAJOR.MINOR**, for example 3.3.
 
 The second number simply counts up, so 1.10 comes after 1.9.
 
-**Every version also has a build number**, and that is the number the detector shows. Uniden's updater reads it. It must be a whole number that goes up every time, or the updater skips the file. Version 3.3 is build 228. The next small update is 3.4, with build 229 or higher.
+**Every version also has a build number**, and that is the number the detector shows. Uniden's updater reads it. It must be a whole number that goes up every time, or the updater skips the file. Version 3.4 is build 229. The next small update is 3.5, with build 230 or higher.
 
 The old numbers (v171 to v228) are the build numbers. Nothing in the firmware changed because of the new names.
 
 ## 3.x: the world
 | Version | Build | Date | What changed | On the real R7 |
 | --- | --- | --- | --- | --- |
-| **3.3** | 228 | Dec 25, 2026 | After a start, the compass and skyline swing to the first direction instead of jumping | No report yet |
+| **3.4** | 229 | Dec 25, 2026 | The cars of the street race are always drawn, also when the detector starts without the boot film. The same for the airliner and the tornado | No report yet |
+| 3.3 | 228 | Dec 25, 2026 | After a start, the compass and skyline swing to the first direction instead of jumping | No report yet |
 | 3.2 | 227 | Dec 25, 2026 | 27 roadside things, reflectors, lava cracks. **Fixes the freeze of 3.0 and 3.1** | No report yet |
 | 3.1 | 226 | Dec 25, 2026 | Airliner no longer flickers. ⛔ Can freeze | No report |
 | 3.0 | 225 | Dec 25, 2026 | Four horizons. New visitors: black hole, street race, sandstorm, shark fin, stampede. Seven visitors redrawn. ⛔ Can freeze | No report |

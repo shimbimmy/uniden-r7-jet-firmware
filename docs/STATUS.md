@@ -6,7 +6,7 @@ _Last updated December 25, 2026._
 
 | | Version | Build |
 | --- | --- | --- |
-| **Newest** | 3.3 | 228 |
+| **Newest** | 3.4 | 229 |
 | **Newest with a full test round** | 3.2 | 227 |
 | **Go back to** | 2.4 | 221 |
 | **Newest the owner has driven** | 2.3 | 217 |
@@ -15,6 +15,14 @@ _Last updated December 25, 2026._
 
 ## ⛔ Do not drive with 3.0 or 3.1
 If an alert interrupts the street race and the black hole comes later, builds 224, 225 and 226 can freeze until the detector restarts itself. **There are no alerts during that time.** In the emulator the old code froze in 39 of 1,005 tries. Version 3.2 froze in 0 of 1,775.
+
+## 3.4 (build 229), emulator
+It is 3.3 with one fix. When the detector started without the boot film, parts of the street race, the airliner and the tornado could be missing. Uniden's firmware skips that film only after the detector has restarted itself, so a normal power-on was never affected. The owner saw it in clips for this page and on the bench. Nobody has reported it from a real R7.
+- **Every visitor after a start without the film:** 0 of 5,280 pictures wrong. 3.3 had 384 wrong.
+- **After a normal start:** 3,000 random pictures were identical to 3.3.
+- **Also run:** 52 screen, GPS and alert tests, no new problem found. One K alert drive showed a difference in the log once. It was gone when all 24 K drives were repeated.
+- **Could not run:** one test (`nvhole`), because its reference films are not in the backup.
+- **Not run on 3.4:** the rest of the full test round, power cuts, scrambled data and button mashing.
 
 ## 3.3 (build 228), emulator
 It is 3.2 with one change to how the compass starts. The owner asked for a short test.
@@ -51,5 +59,5 @@ It is 3.2 with one change to how the compass starts. The owner asked for a short
 | 1.4 | 195 | Driven. Leaned on straight roads |
 
 ## Next
-1. The owner tries 3.3 on the real R7: a few restarts and a self test while parked, then the first swing, normal turns, roadside things and brightness.
+1. The owner tries 3.4 on the real R7: a few restarts and a self test while parked, then the first swing, normal turns, roadside things and brightness.
 2. The source code is added here when the owner says the firmware is finished.

@@ -6,10 +6,10 @@
 
 **A fighter-jet HUD for the Uniden R7 radar detector.**
 
-<img src="media/badges/version.svg" alt="version: 3.3">
-<img src="media/badges/build.svg" alt="build: 228">
+<img src="media/badges/version.svg" alt="version: 3.4">
+<img src="media/badges/build.svg" alt="build: 229">
 <img src="media/badges/base.svg" alt="based on: stock 153.150.127">
-<img src="media/badges/tested.svg" alt="3.3 tested in: emulator only">
+<img src="media/badges/tested.svg" alt="3.4 tested in: emulator only">
 <img src="media/badges/unofficial.svg" alt="unofficial: personal use">
 
 [**Horizons**](docs/HORIZONS.md) · [**Visitors**](docs/VISITORS.md) · [**Roadside**](docs/ROADSIDE.md) · [**Alerts and screens**](docs/ALERTS.md) · [**Performance**](docs/PERFORMANCE.md) · [**All features**](docs/FEATURES.md) · [**Versions**](docs/CHANGELOG.md) · [**Warnings**](WARNINGS.md)
@@ -142,7 +142,8 @@ The complete list is in [docs/FEATURES.md](docs/FEATURES.md).
 
 | Version | Build | State |
 | --- | --- | --- |
-| **3.3** | 228 | **Newest.** Emulator only, with a short test round. Not yet reported on a real R7 |
+| **3.4** | 229 | **Newest.** Emulator only, with a short test round. Not yet reported on a real R7 |
+| 3.3 | 228 | Emulator only, with a short test round. No report from a real R7 |
 | 3.2 | 227 | Full test round passed in the emulator. Not yet reported on a real R7 |
 | 3.0 and 3.1 | 225, 226 | ⛔ **Do not drive with these.** They can freeze |
 | **2.4** | 221 | **The version to go back to** |
