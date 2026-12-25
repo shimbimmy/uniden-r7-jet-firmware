@@ -6,10 +6,10 @@
 
 **A fighter-jet HUD for the Uniden R7 radar detector.**
 
-<img src="media/badges/version.svg" alt="version: 3.4">
-<img src="media/badges/build.svg" alt="build: 229">
+<img src="media/badges/version.svg" alt="version: 3.5">
+<img src="media/badges/build.svg" alt="build: 233">
 <img src="media/badges/base.svg" alt="based on: stock 153.150.127">
-<img src="media/badges/tested.svg" alt="3.4 on a real R7: driven, works">
+<img src="media/badges/tested.svg" alt="3.5 tested in: emulator only">
 <img src="media/badges/unofficial.svg" alt="unofficial: personal use">
 
 [**Horizons**](docs/HORIZONS.md) · [**Visitors**](docs/VISITORS.md) · [**Roadside**](docs/ROADSIDE.md) · [**Alerts and screens**](docs/ALERTS.md) · [**Performance**](docs/PERFORMANCE.md) · [**All features**](docs/FEATURES.md) · [**Versions**](docs/CHANGELOG.md) · [**Warnings**](WARNINGS.md)
@@ -138,11 +138,20 @@ Measured from the home screen in the emulator, not on a real R7. With several si
 
 The complete list is in [docs/FEATURES.md](docs/FEATURES.md).
 
+## Make it yours
+
+The [**installer**](docs/INSTALLER.md) is a web page that you open on your own computer. Drop in Uniden's own file, pick your options, watch the preview and save the themed file. It never uploads anything and holds none of Uniden's firmware.
+
+<img src="media/installer/hud-colors.png" alt="The six HUD colours: green, blue, red, purple, cyan and amber" width="100%">
+
+Choose the HUD colour, the start-up name, the banner plane's texts, the background, the visitors, snow, and day or night. The options were tested in the emulator only, not on a real R7 yet.
+
 ## Where it stands
 
 | Version | Build | State |
 | --- | --- | --- |
-| **3.4** | 229 | **Newest, and the newest the owner has driven with.** It works on their real R7, as build 232 from the [installer](docs/INSTALLER.md). Short test round in the emulator |
+| **3.5** | 233, or 234 from the [installer](docs/INSTALLER.md) | **Newest.** Same look, more spare memory, installer with options. Emulator only, not yet on a real R7 |
+| **3.4** | 229, 231, 232 | **The newest the owner has driven with.** It works on their real R7, as build 232 from the first installer |
 | 3.3 | 228 | Emulator only, with a short test round. No report from a real R7 |
 | 3.2 | 227 | Full test round passed in the emulator. Not yet reported on a real R7 |
 | 3.0 and 3.1 | 225, 226 | ⛔ **Do not drive with these.** They can freeze |
@@ -161,7 +170,7 @@ Details and known limits: [docs/STATUS.md](docs/STATUS.md). How the numbers work
 | [STATUS](docs/STATUS.md) | What was tested, where, and the known limits |
 | [CHANGELOG](docs/CHANGELOG.md) | Version numbers and history |
 | [WARNINGS](WARNINGS.md) · [FLASHING](docs/FLASHING.md) | Read before putting anything on a detector: flashing, going back and recovery |
-| [INSTALLER](docs/INSTALLER.md) | Adds the theme to your own copy of Uniden's file. Built, not released yet |
+| [INSTALLER](docs/INSTALLER.md) | Put the theme into your own copy of Uniden's file, with your own name, colours and visitors |
 | [BENCH](docs/BENCH.md) | Try a build in the browser |
 | [HARDWARE](docs/HARDWARE.md) | Screen, memory and time limits |
 | [DECISIONS](docs/DECISIONS.md) | The owner's design and safety rules |

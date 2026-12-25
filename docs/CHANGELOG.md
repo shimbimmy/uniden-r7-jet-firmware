@@ -13,20 +13,23 @@ Versions are now written as **MAJOR.MINOR**, for example 3.4.
 
 The second number simply counts up, so 1.10 comes after 1.9.
 
-**Every version also has a build number**, and that is the number the detector shows. Uniden's updater reads it. It must be a whole number that goes up every time, or the updater skips the file. Version 3.4 is build 229. The next small update is 3.5, with build 233 or higher.
+**Every version also has a build number**, and that is the number the detector shows. Uniden's updater reads it. It must be a whole number that goes up every time, or the updater skips the file. Version 3.5 is build 233. The next small update is 3.6, with build 235 or higher.
 
 The old numbers (v171 to v228) are the build numbers. Nothing in the firmware changed because of the new names.
 
 ## 3.x: the world
 | Version | Build | Date | What changed | On the real R7 |
 | --- | --- | --- | --- | --- |
+| **3.5** | 233 | Dec 25, 2026 | Same look as 3.4. Uses 24 KB of the extra working memory: more room to spare, and an alert picture with four signals is drawn in 25 ms instead of 29. [Installer](INSTALLER.md) with options | No report yet |
 | **3.4** | 229 | Dec 25, 2026 | The cars of the street race are always drawn, also when the detector starts without the boot film. The same for the airliner and the tornado | **Driven**, works, as build 232 from the installer |
 | 3.3 | 228 | Dec 25, 2026 | After a start, the compass and skyline swing to the first direction instead of jumping | No report yet |
 | 3.2 | 227 | Dec 25, 2026 | 27 roadside things, reflectors, lava cracks. **Fixes the freeze of 3.0 and 3.1** | No report yet |
 | 3.1 | 226 | Dec 25, 2026 | Airliner no longer flickers. ⛔ Can freeze | No report |
 | 3.0 | 225 | Dec 25, 2026 | Four horizons. New visitors: black hole, street race, sandstorm, shark fin, stampede. Seven visitors redrawn. ⛔ Can freeze | No report |
 
-**Other builds of 3.4:** 231 is the same with only a higher number, so that it can go on after test build 230. 232 is the edition the [installer](INSTALLER.md) makes.
+**Other build of 3.5:** 234 is the edition the installer makes now. If you type in the number on your detector, your file gets the next number after that.
+
+**Other builds of 3.4:** 231 is the same with only a higher number, so that it can go on after test build 230. 232 is the edition the first installer made, without options.
 
 Not released: build 230 (a parked test of the working memory with the look of 2.4, not for driving), build 224 (the new visitors on the old hills, also able to freeze), build 223 (a test of the extra memory, which the owner ran on the real R7: it said HIGH OK through restarts and power cuts), build 222 (a working number).
 

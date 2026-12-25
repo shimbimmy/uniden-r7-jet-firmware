@@ -6,6 +6,7 @@
 | --- | --- | --- |
 | `README.md`, `WARNINGS.md`, `docs/` | The chat that made the change, plus a scheduled check every 6 hours | When a version, feature, test result or rule changes |
 | `media/` | Filmed again from the new build | When a version changes how something looks |
+| `installer/` | Handed over by the firmware chat, finished and tested. Check it for Uniden code before adding it | When a new version is ready for the installer |
 | `firmware/` | Copied with `scripts/sync_firmware.sh` | **On hold** until the owner says the firmware is finished |
 
 GitHub does not see the chats. A change shows up here only after one of these updates runs.

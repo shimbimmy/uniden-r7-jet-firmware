@@ -34,8 +34,8 @@ Rules the owner has set. A newer message from the owner wins over this page.
 - December 25, 2026: the owner asked for this repository, with all documentation and automatic updates.
 - December 25, 2026: the source code waits. The owner will finish and publish the repository once the firmware is completed.
 - December 25, 2026: the owner asked for a new page with a full feature list, and pictures and videos of the theme, all backgrounds and all visitors. No photos of their real detector.
-- December 25, 2026: build an installer, so that other people can run the theme once the repository is public. The first one is plain: no options that need new code in the firmware for now. See [INSTALLER.md](INSTALLER.md).
-- December 25, 2026: later the same day: add the options that need no new firmware code to the installer. Once it is finished and verified, it goes into this repository with updated documentation.
+- December 25, 2026: build an installer, so that other people can run the theme once the repository is public. No options that need new code in the firmware for now. See [INSTALLER.md](INSTALLER.md).
+- December 25, 2026: the installer gets the options that need no new firmware code. Once finished and verified, it goes into this repository with updated documentation.
 - December 25, 2026: the license is MIT.
 - December 25, 2026: the recovery steps go in the docs, marked as untested.
 - Keep it private, with no `.bin` files or Uniden code in it.

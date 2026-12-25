@@ -21,7 +21,7 @@ How fast the theme is, how fast alerts come through, and what was tested. Looks 
 ## Alerts
 
 ### From signal to beep and picture
-The speed was not measured again for 3.4, which only fixes a drawing limit.
+The speed was not measured again for 3.4, which only fixes a drawing limit. In 3.5 an alert picture with four signals is drawn in 25 ms instead of 29. The other times on this page were not measured again.
 
 Measured on 3.3 (build 228), from the moment the radar board reports a signal. Average, with the worst case in brackets.
 
@@ -117,7 +117,7 @@ Two of them go a hair over 50 ms. You would see one picture come a moment late. 
 | Stack in the working memory, deepest found | 3,712 bytes | 4,096 |
 | Colours | 228 | 256 |
 
-Measured on 3.2 (build 227). More about the hardware is in [HARDWARE.md](HARDWARE.md).
+Measured on 3.2 (build 227). 3.5 leaves about 3,000 bytes of the stack free. More about the hardware is in [HARDWARE.md](HARDWARE.md).
 
 ## How it is tested
 The tests run the finished firmware file on an emulated detector: the real main loop, radar messages, laser pulses, GPS data and button presses.
@@ -139,7 +139,7 @@ The full round for 3.2 was 128 checks. What was run on which version is in [STAT
 A second opinion on the alerts. It plays the same fake signals to Uniden's firmware and to this theme, then compares the radar decisions, the sounds and the settings. The side by side test above asks the same questions. The difference is that **somebody else wrote this one**, for [r7-theme-kit](https://github.com/Pubbb/r7-theme-kit), with its own emulator. So it could catch a mistake that our own tests share.
 
 - **Run once so far:** the quick set on 3.3 (build 228), in the emulator. All 14 situations matched Uniden's firmware. The clock speed had to be corrected first, because the kit assumes 84 MHz and this theme's timing uses about 50.
-- **Not run:** the long set, and anything on 3.4.
+- **Not run:** the long set, and anything on 3.4 or 3.5.
 - **Planned:** make it part of the full test round.
 - **It does not judge our pictures.** It looks for the kit's own lettering and layout, so our own tests keep doing that.
 

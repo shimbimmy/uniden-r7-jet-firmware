@@ -10,7 +10,7 @@ New in version 3.2: 27 things beside the road, plus road reflectors and glowing 
 - They pass in front of or behind ground visitors by their real distance.
 - None show in menus, on cards or during alerts.
 
-> Everything on this page was filmed from version 3.3 (build 228) running in the emulator. It looks the same in 3.4 after a normal start. The colours of the real screen look a little different.
+> Everything on this page was filmed from version 3.3 (build 228) running in the emulator. It looks the same in 3.4 and 3.5 after a normal start. The colours of the real screen look a little different.
 
 <img src="../media/roadside-poster.png" alt="All 27 roadside things" width="100%">
 

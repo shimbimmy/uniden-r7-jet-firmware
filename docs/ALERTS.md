@@ -4,7 +4,7 @@
 
 **Alerts come first.** Any signal cuts off the boot film, the self test, a visitor or a card at once. If looks and alerts ever compete, alerts win.
 
-> Everything on this page was filmed from version 3.3 (build 228) running in the emulator. It looks the same in 3.4 after a normal start. The colours of the real screen look a little different. Most small clips show 7 or 10 pictures a second, so they look choppier than the theme, which draws about 20.
+> Everything on this page was filmed from version 3.3 (build 228) running in the emulator. It looks the same in 3.4 and 3.5 after a normal start. The colours of the real screen look a little different. Most small clips show 7 or 10 pictures a second, so they look choppier than the theme, which draws about 20.
 
 <img src="../media/watch/alerts.gif" alt="Radar, laser, camera and speed alerts" width="100%">
 
