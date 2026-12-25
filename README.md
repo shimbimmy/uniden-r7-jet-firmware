@@ -160,7 +160,8 @@ Details and known limits: [docs/STATUS.md](docs/STATUS.md). How the numbers work
 | [FEATURES](docs/FEATURES.md) | Everything the theme does |
 | [STATUS](docs/STATUS.md) | What was tested, where, and the known limits |
 | [CHANGELOG](docs/CHANGELOG.md) | Version numbers and history |
-| [WARNINGS](WARNINGS.md) · [FLASHING](docs/FLASHING.md) | Read before putting anything on a detector |
+| [WARNINGS](WARNINGS.md) · [FLASHING](docs/FLASHING.md) | Read before putting anything on a detector: flashing, going back and recovery |
+| [INSTALLER](docs/INSTALLER.md) | Planned: add the theme to your own copy of Uniden's file, with your own choices |
 | [BENCH](docs/BENCH.md) | Try a build in the browser |
 | [HARDWARE](docs/HARDWARE.md) | Screen, memory and time limits |
 | [DECISIONS](docs/DECISIONS.md) | The owner's design and safety rules |
@@ -170,4 +171,6 @@ The theme's source code is not here yet. The owner adds it when the firmware is 
 
 ## Licence
 
-No licence has been chosen, so all rights are reserved. Uniden and R7 are names of their owners, used here only to say which device this is for.
+[MIT](LICENSE): anyone who gets a copy may use, change, share and even sell this work, as long as the licence text stays with it. There is no warranty. It covers the owner's own work only, **not Uniden's firmware or anything taken from it**.
+
+Uniden and R7 are names of their owners, used here only to say which device this is for.

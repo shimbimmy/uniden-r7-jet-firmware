@@ -29,6 +29,7 @@ It is 3.2 with one change to how the compass starts. The owner asked for a short
 - **Run:** 30 screen, GPS and alert tests. All matched 3.2. A new test of the first swing in 8 directions passed.
 - **Same as 3.2, byte for byte:** the sound part and the GPS part.
 - **Also run for the [performance page](PERFORMANCE.md):** 18 steady signals next to Uniden's firmware (98 to 100% of the beeps), a signal in 12 different moments, and drawing times of every scene.
+- **Second opinion:** the quick set of the [alert checker](PERFORMANCE.md#the-alert-checker), written by somebody else. Radar decisions, sounds and settings matched Uniden's firmware in all 14 situations.
 - **Not run on 3.3:** the full test round, power cuts, scrambled data and button mashing.
 
 ## 3.2 (build 227), emulator
@@ -60,4 +61,6 @@ It is 3.2 with one change to how the compass starts. The owner asked for a short
 
 ## Next
 1. The owner tries 3.4 on the real R7: a few restarts and a self test while parked, then the first swing, normal turns, roadside things and brightness.
-2. The source code is added here when the owner says the firmware is finished.
+2. The owner tries going back to Uniden's file once, parked at home. This is a suggestion, not agreed yet. The steps are in [FLASHING.md](FLASHING.md).
+3. The firmware chat builds the [installer](INSTALLER.md).
+4. The source code is added here when the owner says the firmware is finished.
