@@ -4,9 +4,11 @@
 
 **Alerts come first.** Any signal cuts off the boot film, the self test, a visitor or a card at once. If looks and alerts ever compete, alerts win.
 
-> Everything on this page was filmed from version 3.3 (build 228) running in the emulator. The colours of the real screen look a little different.
+> Everything on this page was filmed from version 3.3 (build 228) running in the emulator. The colours of the real screen look a little different. Most small clips show 7 or 10 pictures a second, so they look choppier than the theme, which draws about 20.
 
-▶ [Watch every alert in one video](../media/video/alerts.mp4) · [How fast alerts are](PERFORMANCE.md)
+<img src="../media/watch/alerts.gif" alt="Radar, laser, camera and speed alerts" width="100%">
+
+[Download the longer video](../media/video/alerts.mp4?raw=true) · [How fast alerts are](PERFORMANCE.md)
 
 ## How a radar alert reads
 

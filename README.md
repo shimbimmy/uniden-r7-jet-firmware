@@ -25,13 +25,27 @@ The beeps, the voices and the GPS chip's own code stay as Uniden made them.
 
 ## Watch it
 
-| Video | What it shows |
-| --- | --- |
-| ▶ [**The tour**](media/video/tour.mp4) (2 min) | Boot film, horizons, some visitors, a turn and alerts |
-| ▶ [**All horizons**](media/video/horizons.mp4) | Four horizons by day, at sunset, at night and in snow |
-| ▶ [**Visitors in the sky**](media/video/visitors-sky.mp4) | Everything that flies |
-| ▶ [**Visitors on the ground**](media/video/visitors-ground.mp4) | Everything that runs, rolls or crawls |
-| ▶ [**All alerts**](media/video/alerts.mp4) | Self test, radar, laser, cameras, mute |
+These play right here on the page.
+
+**The tour:** boot film, horizons, some visitors, a turn and alerts
+
+<img src="media/watch/tour.gif" alt="The tour: boot film, horizons, visitors, a turn and alerts" width="100%">
+
+<table>
+<tr>
+<td width="50%"><img src="media/watch/horizons.gif" alt="Four horizons by day, at sunset, at night and in snow" width="100%"><br><b>Horizons</b> by day, at sunset, at night and in snow</td>
+<td width="50%"><img src="media/watch/alerts.gif" alt="Radar, laser, camera and speed alerts" width="100%"><br><b>Alerts</b>: radar, laser, cameras, speed and mute</td>
+</tr>
+<tr>
+<td width="50%"><img src="media/watch/visitors-sky.gif" alt="Visitors in the sky" width="100%"><br><b>Visitors in the sky</b></td>
+<td width="50%"><img src="media/watch/visitors-ground.gif" alt="Visitors on the ground" width="100%"><br><b>Visitors on the ground</b></td>
+</tr>
+</table>
+
+> [!NOTE]
+> **The other clips on these pages look choppier than the theme does.** To keep their files small, most show 7 or 10 pictures a second. The theme draws about 20, measured in the emulator with version 3.3 (build 228). The five clips in this section run at the full 20.
+
+Longer versions to download, because GitHub can't play them here: [tour](media/video/tour.mp4?raw=true) · [horizons](media/video/horizons.mp4?raw=true) · [sky](media/video/visitors-sky.mp4?raw=true) · [ground](media/video/visitors-ground.mp4?raw=true) · [alerts](media/video/alerts.mp4?raw=true)
 
 ## Four horizons
 

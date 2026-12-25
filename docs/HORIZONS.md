@@ -6,11 +6,13 @@ One of four is picked by chance every time the detector starts. It stays until y
 
 The big landmark comes round about once a minute at 62 mph. The light follows the real time and date.
 
-> Everything on this page was filmed from version 3.3 (build 228) running in the emulator. The colours of the real screen look a little different.
+> Everything on this page was filmed from version 3.3 (build 228) running in the emulator. The colours of the real screen look a little different. Most small clips show 7 or 10 pictures a second, so they look choppier than the theme, which draws about 20.
 
 ![Every horizon by day, at sunset and at night](../media/horizons-poster.png)
 
-▶ [Watch them all in one video](../media/video/horizons.mp4)
+<img src="../media/watch/horizons.gif" alt="Four horizons by day, at sunset, at night and in snow" width="100%">
+
+[Download the longer video](../media/video/horizons.mp4?raw=true)
 
 ## Mountains
 
