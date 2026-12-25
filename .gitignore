@@ -1,0 +1,13 @@
+# Uniden's firmware and anything built from it
+*.bin
+*.hex
+*.elf
+*.fw
+stock/
+ref/
+release/
+# local clutter
+__pycache__/
+*.pyc
+*.o
+.DS_Store
