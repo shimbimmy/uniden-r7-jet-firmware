@@ -1,22 +1,36 @@
 # Flashing
 
-Read [WARNINGS.md](../WARNINGS.md) first.
+[← Back to the front page](../README.md)
 
-This repository does not provide a firmware file, and the exact steps for flashing a modified build have not been written down here yet. The firmware chat hands builds to the owner directly.
+Read [WARNINGS.md](../WARNINGS.md) first. This repository has no firmware file. The firmware chat hands builds to the owner directly.
 
-## Before a flash
-1. Check that the screen version is new. The updater skips a version it already has.
-2. Read [STATUS.md](STATUS.md) to see what was tested only in the emulator.
-3. Load the file in the [bench](BENCH.md) and look at the start-up and alerts.
-4. Keep the fallback build at hand.
+## Before
+1. Check the version in [STATUS.md](STATUS.md): was it only tested in the emulator?
+2. Check that its build number is higher than the one on the detector. The updater skips anything else.
+3. Try the file in the [bench](BENCH.md) and look at the start-up and the alerts.
+4. Keep two files at hand: the version to go back to, and Uniden's own.
 
-## Stock updates from Uniden
-1. Get the update tool from [Uniden's download page for the R7](https://www.uniden.info/download/index.cfm?s=R7) and install it.
-2. Connect the R7 to the computer with its USB data cable. Do not power the RJ11 port.
-3. Open the tool's **Update** tab, choose **Start Update** and follow the prompts.
+## Flash
+Builds go on with Uniden's own R-series update tool.
+1. Get the tool from [Uniden's download page for the R7](https://www.uniden.info/download/index.cfm?s=R7) and install it.
+2. Connect the R7 with its USB data cable. Do not power the RJ11 port.
+3. Uniden's guide starts an update from the **Update** tab with **Start Update**. That downloads Uniden's firmware. How a custom file is chosen has not been written down here yet.
 4. Wait for **Update Completed!** before unplugging.
 
-If the tool does not see the detector, Uniden suggests another data cable, optional USB driver updates in Windows, or another COM port number for the CP210x device. See [their guide](https://support.uniden.com/support/solutions/articles/153000192832-updating-an-r-series-radar-detector).
+If the tool does not see the detector, Uniden suggests another data cable, Windows driver updates or another COM port. See [their guide](https://support.uniden.com/support/solutions/articles/153000192832-updating-an-r-series-radar-detector).
 
-## After a flash
-Check start-up, self test, sound, buttons and GPS while parked. Write down what you saw, because it decides what [STATUS.md](STATUS.md) may claim.
+## Check it while parked
+- [ ] It starts four or five times in a row, each time with the boot film, self test and home screen.
+- [ ] A button ends the boot film at once.
+- [ ] Mute, volume and the menu react to the first press.
+- [ ] Your settings are still there after a restart.
+- [ ] The speed is easy to read at your brightest and dimmest setting.
+- [ ] The horizons change from start to start. **Plain hills every time mean the extra memory did not pass its check.** Write it down and go back.
+
+## Go back if
+- it restarts, freezes or shows garbage, even once
+- a signal you know is there makes no sound, or a late one
+- turns go the wrong way or come late
+- GPS gets lost in the open
+
+Write down what happened, with the time and speed. It decides what [STATUS.md](STATUS.md) may claim.

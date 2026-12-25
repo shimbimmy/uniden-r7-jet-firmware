@@ -1,24 +1,30 @@
 # Warnings
 
+[← Back to the front page](README.md)
+
+> [!CAUTION]
+> **Do not drive with 3.0 or 3.1 (builds 225 and 226), or with test build 224.** They can freeze and give no alerts until they restart. Details are in [docs/STATUS.md](docs/STATUS.md).
+
 ## Your detector
-- Modified firmware can leave an R7 unusable. **No recovery method for a failed flash is documented here**, so do not assume there is one.
+- Modified firmware can leave an R7 unusable. **No recovery from a failed flash has been tested here.** The project's notes say Uniden's tool has a recovery mode, but nobody has tried it for this page.
 - It may affect the warranty. Ask Uniden if that matters to you.
-- Never flash a file named `UNTESTED` unless you accept that it has only run in an emulator.
-- Keep a build you trust before trying a new one. See the fallback in [docs/STATUS.md](docs/STATUS.md).
+- A file named `UNTESTED` has only run in an emulator.
+- Keep a version you trust, and Uniden's own file, before you try a new one. The version to go back to is in [docs/STATUS.md](docs/STATUS.md).
 
 ## While driving
 - Do not rely on this firmware as your only warning. An alert that works in the emulator is not proof that it works on the road.
-- Real radar reception, sound and buttons cannot be tested in the emulator.
+- Radar reception, sound and buttons cannot be tested in the emulator.
 - Do not flash, set up or film the detector while driving.
 - Radar detectors are restricted or illegal in some places and vehicles. Check the law where you drive.
 
 ## While updating
-These come from [Uniden's R-series update guide](https://support.uniden.com/support/solutions/articles/153000192832-updating-an-r-series-radar-detector):
+From [Uniden's update guide](https://support.uniden.com/support/solutions/articles/153000192832-updating-an-r-series-radar-detector):
 - Do not power the RJ11 port during an update. It can damage the unit.
 - The display stays dark while the detector is connected by USB. That is normal.
 
 ## Firmware files and copyright
-- Stock and modified `.bin` files contain Uniden's copyrighted firmware. Never commit, attach, release or share them, even though this repository is private.
-- The same goes for anything cut out of stock firmware, and for the reference pictures of the design kits.
-- `scripts/check_no_firmware.sh` looks for firmware files by name, folder and size. It cannot recognise stock code pasted into a source file, so a person or Claude still has to look.
+- Uniden's firmware and every modified `.bin` contain Uniden's copyrighted code. Never commit, attach, release or share them, even though this repository is private.
+- The same goes for anything cut out of Uniden's firmware, and for the files of the design kits.
+- The pictures and videos in `media/` are recordings of the theme's own screens, made in the emulator. They hold no firmware. Some screens show Uniden's own menu text.
+- `scripts/check_no_firmware.sh` looks for firmware by name, folder, size and type. It cannot recognise Uniden's code pasted into a text file, so somebody still has to look.
 - **Before making this repository public**, review every file and the whole history. Deleting a file does not remove it from the history.

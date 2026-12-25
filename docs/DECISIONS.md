@@ -1,28 +1,37 @@
 # Decisions
 
-Rules the owner has set in the firmware chat. A newer message from the owner wins over this page.
+[← Back to the front page](../README.md)
+
+Rules the owner has set. A newer message from the owner wins over this page.
 
 ## Safety
-- Alerts come first. If looks and alerts ever compete, alerts win.
-- Every picture is drawn in under 50 ms, even with the heaviest visitor in a hard turn, at night, in snow.
-- Never touch the sound database (frozen at version 131) or the GPS chip's code (version 129).
-- Leave turning and lean as they are. v199 broke turning after the emulator said it was fine.
-- Stock code is not dead until it is proven dead. Much of it is reached through jump tables.
-- Never weaken or skip a test to get a pass, and never say something passed if it was not run.
-- Never say something works on the detector because the emulator says so.
+- Alerts come first. Looks never delay, hide or change an alert.
+- Never touch the sounds or the GPS chip's code.
+- Leave turning and lean as they are. Bring evidence and ask first.
+- Always say whether something is a mockup, was tested in the emulator, or ran on the real R7. Only the owner can confirm the last one.
 
 ## Look
 - An aggressive fighter-jet HUD. Not cute, cartoonish, retro or cluttered.
 - No custom sounds.
 - Eclipses stay rare.
+- Snow on the peaks only.
+- The jet flies away after every alert, weak ones too.
 - The street race never leaves skid marks. By day it has no underglow, headlights or tinted smoke.
-- The laser alert stays as it is, and Ka in the self test is not shortened.
+- Ka in the self test is not shortened.
+- Roadside things are sorted by horizon and pass at the car's speed. No big drive-under moments.
+- Roadside scenery fits in 12 KB and reuses colours where possible.
+- Rejected, do not bring back: hangar mode, a rainbow with clouds or a pot of gold, a scope without lines, a bright night sky or a big planet on the home screen.
 
 ## Way of working
-- Improvements nobody asked for go on a list first. They are not built without an OK.
-- Every build gets a new screen version number, or Uniden's updater skips it.
-- Keep v208 and v221 as safe copies.
-- Leave at least half of the extra flash free.
+- Mockups and 3D models are made in the mockup chat, when the owner asks. The firmware chat only writes code and tests it. Any other task gets its own chat.
+- New visuals are mocked up first and built after the owner's OK.
+- Extra ideas go on a list. They are not built without an OK.
+
+## Versions
+- December 25, 2026: use conventional version numbers. A small update is a 0.1 step. See [CHANGELOG.md](CHANGELOG.md).
 
 ## Repository
-- December 25, 2026: the owner asked for this GitHub repository, with all documentation and automatic updates. It was made private. Firmware files stay out.
+- December 25, 2026: the owner asked for this repository, with all documentation and automatic updates.
+- December 25, 2026: the source code waits. The owner will finish and publish the repository once the firmware is completed.
+- December 25, 2026: the owner asked for a new page with a full feature list, and pictures and videos of the theme, all backgrounds and all visitors. No photos of their real detector.
+- Keep it private, with no `.bin` files or Uniden code in it.

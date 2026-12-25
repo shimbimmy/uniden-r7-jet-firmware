@@ -1,31 +1,78 @@
 # Features
 
-## Horizons
-One is picked at random at each power-on and stays for the whole drive, on every screen. If the extra flash is damaged, the old hills show instead.
+[← Back to the front page](../README.md)
 
+Everything in version 3.3 (build 228). Pictures are in the galleries: [horizons](HORIZONS.md), [visitors](VISITORS.md), [roadside](ROADSIDE.md), [alerts and screens](ALERTS.md).
+
+## Driving view
+- Ground grid that moves at your real GPS speed and stops when you stop.
+- Leans into turns, softer at low speed, and level again after about a second.
+- The nose dips when you brake and lifts when you speed up.
+- Streaks at the edges of the screen above 70 mph.
+- After a start, the compass and skyline swing smoothly to your first direction.
+
+## Home screen
+- Large speed box, in mph or km/h.
+- Compass tape, clock and altitude. Uniden's display settings for speed, compass, altitude and voltage all have their own layout.
+- Detection mode: highway, city or advanced.
+- A jet HUD with a gunsight in the middle.
+
+## Sky and seasons
+- Day, sunset and night by GPS date and time, fading into each other.
+- The moon shows its real phase.
+- Stars, a planet and a dim Milky Way at night.
+- Snow from December to February by date, about 60 seconds in every 10 minutes. It settles on peaks, roofs and roadside things.
+
+## Horizons
 | Horizon | Landmark | What moves |
 | --- | --- | --- |
-| Mountains | A big peak | Mist, waterfall, cabin lights and smoke |
-| City | Glass tower and cable bridge | Windows and beacons |
+| Mountains | Big peak | Mist, waterfall, cabin lights and smoke |
+| City | Glass tower and cable bridge | Windows, beacons |
 | Neon city | Twin towers with a halo | Signs, holograms, traffic, searchlights |
-| Volcano | The volcano itself | Lava, smoke, eruptions |
+| Volcano | The volcano | Lava, smoke, eruptions |
 
-A landmark comes round about once a minute at 62 mph. Day, sunset and night fade into each other, and snow settles on all four.
+One is picked by chance at every start and stays on every screen until power-off.
+
+## Roadside
+27 things in five sets, plus reflectors and lava cracks. They sit on both sides in random order and pass at your real speed.
 
 ## Visitors
-- **New in v224:** black hole, sandstorm, stampede, shark fin and street race.
-- **Redrawn in v224:** shooting stars, comet, fireball, rocket, bats, airliner and formula car.
-- **Others include** balloons, rainbow, northern lights, eclipse, space station, B-2, dragon, UFO, tornado, train, police chase, bigfoot, sandworm, ghosts, and a wolf and moon.
+38 visitors with varieties, dealt from a shuffled deck about every 42 seconds.
 
-## Screens
-- **Home:** the world with speed, compass and gunsight.
-- **Menus, volume and cards:** the same horizon, darker and with only slow movement, so text stays readable.
-- **Alerts:** the horizon is darker and frozen, so the band, frequency, arrow and bars stand out. The sky turns red in strong alerts.
+| When | Visitors |
+| --- | --- |
+| By day | Balloons, rainbow, falcon, bald eagle, geese, dogfight, jet formation, solar eclipse, bigfoot, sandstorm, stampede |
+| By night | Black hole, northern lights, comet, fireball, shooting stars, meteor shower, dragon, serpent, space station, bats, thunderstorm, lunar eclipse, freight train, passenger train, UFO takes the cow, UFO brings it back |
+| Any time | B-2, wingman, helicopter, airliner, rocket launch, banner plane, street race, formula car, police chase, sandworm, shark fin, tornado |
+| Special | Wolf (full moon), ghosts (3 to 4 AM), fireworks (July 4 and January 1) |
 
-## Roadside scenery (Build 2, in progress)
-Each horizon gets its own set, with some shared objects:
-- **Mountains:** log cabin, fire lookout, pines, boulders, deer and wind turbine.
-- **City:** streetlight, water tower, billboard, crane and highway sign.
-- **Neon city:** holo billboard, pylon, charging station, cargo drone and road robot.
-- **Volcano:** steam vent, charred tree, obsidian, lava pool and warning beacon.
-- **Anywhere:** radio tower, radar dish, pine, dead tree and, rarely, a crashed plane.
+## Alerts
+- **Radar:** X, K, Ka, MRCD, Gatso RT3, Gatso RT4 and POP, with frequency, strength and direction.
+- **A different jet for X, K and Ka.**
+- **INBOUND, LOCKED, OUTBOUND and CLEAR** tell you which way it is going.
+- **Several signals:** the strongest gets the big jet, the others a list with band, direction and strength.
+- **Laser** with the name of the gun and your speed.
+- **Speed and red light cameras** with the distance.
+- **Overspeed** with your speed.
+- **Marked spots** with the distance, announced once.
+- **Steady on jumpy signals:** the jet waits about a second before it turns away, and flares do not repeat for about six.
+
+## Mute
+- Muted signals look calm: cyan for ones your mute memory knows.
+- Cards for mute on, mute off, mute memory saved, auto mute, delete and deleted.
+- Two presses on a friendly signal delete it from the mute memory and bring the alert back.
+
+## Start-up
+- A 2.7 second boot film with a jet, a galaxy and the SHIMRADAR name. Any signal or button ends it.
+- A self test that flies every band in and out, with Uniden's own sounds, voices and timing.
+- A GPS search screen and cards for GPS found and lost.
+
+## Kept as Uniden made it
+- Every beep, voice and volume step.
+- The GPS chip's own code.
+- Radar and laser detection, filters, settings and menus.
+
+## Under the hood
+- About 20 pictures a second.
+- The picture shifts slightly over time to protect the OLED from burn-in.
+- The extra memory is checked at every start. If it is damaged, the theme falls back to the plain hills and the older visitors, and alerts keep working.

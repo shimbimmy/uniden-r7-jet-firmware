@@ -1,25 +1,54 @@
 # Status
 
-_Last updated: December 25, 2026, from the firmware chat._
+[← Back to the front page](../README.md)
 
-| Build | What it is | Tried on a real R7? |
+_Last updated December 25, 2026._
+
+| | Version | Build |
 | --- | --- | --- |
-| v227 | Build 2, roadside scenery. **Being built now.** | No |
-| v226 | Build 1, four horizons, new and redrawn visitors, airliner flicker fixed. Approved by the owner. | No, emulator only |
-| v223 | Test of the extra flash area | Yes. It reported `HIGH OK` through restarts and power cuts |
-| v221 | Newest build without the extra flash. **The fallback.** | Not recorded here |
-| v208 | Earlier build, kept as a safe copy | Yes. The owner drove with it and said it worked well |
+| **Newest** | 3.3 | 228 |
+| **Newest with a full test round** | 3.2 | 227 |
+| **Go back to** | 2.4 | 221 |
+| **Newest the owner has driven** | 2.3 | 217 |
 
-## Checked in the emulator on v226
-- The alert display check gave 130 correct and 0 wrong.
-- The GPS chip's code matches stock except for its version number, and 3,000 test messages were read identically.
-- Alerts arriving in the middle of a new visitor cut it off every time.
-- With the extra flash blank, half written or damaged, the detector falls back to the old hills without a crash.
+**No version 3 has been reported on a real R7 yet.** "Emulator" means the real firmware file running on an emulated R7 processor. It cannot prove how the detector behaves on the road.
 
-The full test round and the independent review had **not** been run on v226. They are planned for the end of Build 2.
+## ⛔ Do not drive with 3.0 or 3.1
+If an alert interrupts the street race and the black hole comes later, builds 224, 225 and 226 can freeze until the detector restarts itself. **There are no alerts during that time.** In the emulator the old code froze in 39 of 1,005 tries. Version 3.2 froze in 0 of 1,775.
+
+## 3.3 (build 228), emulator
+It is 3.2 with one change to how the compass starts. The owner asked for a short test.
+- **Run:** 30 screen, GPS and alert tests. All matched 3.2. A new test of the first swing in 8 directions passed.
+- **Same as 3.2, byte for byte:** the sound part and the GPS part.
+- **Not run on 3.3:** the full test round, power cuts, scrambled data and button mashing.
+
+## 3.2 (build 227), emulator
+- **Full round:** 128 checks on the final file.
+- **"Does this make sense" test:** 24 random drives over all four horizons, 0 wrong.
+- **Rough treatment:** 48 power cuts, 8 rounds of scrambled data and 10 of button mashing, 0 wrong.
+- **Review:** three fresh reviewers. The real bugs they found were fixed.
+- **First beep:** within 2 ms of Uniden's firmware with one signal. With several at once up to 92 ms later, about 14 on average.
+
+## Known limits
+- In the very worst case (hard turn, night, snow, neon city), the street race and the formula car take 51 to 52 ms for a picture. The aim is 50.
+- A sharp S bend can still announce a marked spot twice.
+- After you press MARK, new signals wait about 3.6 seconds. Uniden's firmware waits about 3.3.
+- On a road that runs right between two compass directions, the ground can lean although you drive straight. The owner chose to leave turning alone.
+- Sunrise and sunset are worked out for one fixed place.
+
+## What the owner's own R7 has shown
+| Version | Build | Result |
+| --- | --- | --- |
+| Test build | 223 | Extra memory reported HIGH OK through several restarts and power cuts |
+| 2.3 | 217 | Driven. Very pleased. Reported the mute, flare, bar and marked spot bugs that 2.4 fixes |
+| 2.0 | 212 | Parked. Boot film, self test and visitors looked right |
+| 1.17 | 208 | Driven, worked well |
+| 1.11 | 202 | Tried parked |
+| 1.10 | 201 | Driven. Turn timing good, leans too steep (softened in 1.11) |
+| 1.9 | 200 | Driven. Turning fine |
+| 1.8 | 199, most likely | Turning broke on the road although the emulator showed it working |
+| 1.4 | 195 | Driven. Leaned on straight roads |
 
 ## Next
-1. Finish the roadside scenery within 12 KB, reusing colours already in the palette.
-2. Have three fresh reviewers check the latest build, and fix what they find.
-3. Run the "does this make sense" test on all four horizons, then the full test round.
-4. The owner tries the result on a real R7. The old scenery code stays until then.
+1. The owner tries 3.3 on the real R7: a few restarts and a self test while parked, then the first swing, normal turns, roadside things and brightness.
+2. The source code is added here when the owner says the firmware is finished.

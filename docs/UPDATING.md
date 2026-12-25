@@ -1,19 +1,23 @@
-# How this repository stays up to date
+# How this page stays up to date
+
+[← Back to the front page](../README.md)
 
 | What | Who | When |
 | --- | --- | --- |
-| `firmware/` | The firmware chat runs `scripts/sync_firmware.sh` | After it commits a finished change |
-| `README.md`, `WARNINGS.md`, `docs/` | The chat that made the change, plus a scheduled check | With the change, and a few times a day |
+| `README.md`, `WARNINGS.md`, `docs/` | The chat that made the change, plus a scheduled check every 6 hours | When a version, feature, test result or rule changes |
+| `media/` | Filmed again from the new build | When a version changes how something looks |
+| `firmware/` | Copied with `scripts/sync_firmware.sh` | **On hold** until the owner says the firmware is finished |
 
-The scheduled check reads what is new in the firmware chat and the project's threads. It commits only when a fact on these pages has changed.
+GitHub does not see the chats. A change shows up here only after one of these updates runs.
 
-GitHub does not see the chats. A change appears here only after one of these updates runs.
+## For a new version
+1. Pick the version number by the rules in [CHANGELOG.md](CHANGELOG.md), and add a row with its build number.
+2. Update the numbers in [STATUS.md](STATUS.md), and the badges and table on the front page.
+3. Update [FEATURES.md](FEATURES.md) and the gallery if something new can be seen.
+4. Run `bash scripts/check_no_firmware.sh`, pull, commit and push to `main`.
 
-## Copying the source by hand
-```
-scripts/sync_firmware.sh PATH_TO_THEME_REPO BRANCH
-git add -A && git commit && git push
-```
-The script copies committed files only, leaves out firmware and kit pictures, and stops if the check finds something that must not be here.
-
-`firmware/` is a copy. Edit the original in the firmware chat, or the next copy overwrites the change.
+## Pictures and videos
+- **Only recordings of a real build** in the emulator. Say which build. A mockup must be labelled as one.
+- **Clips:** GIF, 3 times the real size without smoothing, best under 1 MB. **Videos:** MP4 under 16 MB.
+- **No photos or videos of the owner's real detector.** The owner does not want them here. Leave out the personal banner messages too.
+- The build itself never goes in here, only what it shows on the screen.

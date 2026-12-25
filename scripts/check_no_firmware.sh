@@ -1,16 +1,27 @@
 #!/usr/bin/env bash
 # Fails if a file that git tracks, or would add, looks like firmware.
+# media/ may hold bigger files, but only real pictures and videos.
 set -euo pipefail
 cd "$(git rev-parse --show-toplevel)"
 bad=0
 while IFS= read -r -d '' f; do
   [ -f "$f" ] || continue
   why=
-  case "/${f,,}" in
-    *.bin|*.hex|*.elf|*.fw|*.o|*.zip|*.7z|*.exe) why="file type" ;;
+  low="${f,,}"
+  case "/$low" in
+    *.bin|*.hex|*.elf|*.fw|*.o|*.zip|*.7z|*.exe|*.raw) why="file type" ;;
     */stock/*|*/ref/*|*/release/*) why="folder" ;;
   esac
-  [ -n "$why" ] || [ "$(wc -c < "$f")" -le 3000000 ] || why="larger than 3 MB"
+  limit=3000000
+  if [ -z "$why" ] && [[ "$low" == media/* ]]; then
+    limit=16000000
+    head="$(head -c 12 "$f" | od -An -tx1 | tr -d ' \n')"
+    case "$low:$head" in
+      *.png:89504e47*|*.gif:47494638*|*.jpg:ffd8ff*|*.mp4:????????66747970*) ;;
+      *) why="not a real picture or video" ;;
+    esac
+  fi
+  [ -n "$why" ] || [ "$(wc -c < "$f")" -le "$limit" ] || why="too large"
   [ -z "$why" ] || { echo "NOT ALLOWED ($why): $f"; bad=1; }
 done < <(git ls-files -z --cached --others --exclude-standard)
 [ "$bad" = 0 ] && echo "No firmware files found."

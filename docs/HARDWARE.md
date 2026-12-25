@@ -1,17 +1,22 @@
 # Hardware and limits
 
+[← Back to the front page](../README.md)
+
 From the firmware chat's working notes. These are findings, not Uniden's specifications.
 
 | Part | Value |
 | --- | --- |
-| Processor | ARM Cortex-M4 at 50 MHz |
-| Screen | OLED, 176 x 60, 16-bit colour, drawn row by row |
-| Time per picture | 50 ms at most. About 33,500 instructions take 1 ms |
-| Stack | 4,096 bytes. Deepest use found on v225 was 3,592 |
-| Main code area | 33,630 bytes. 2,381 were free in v226 |
-| Extra flash | 65,024 bytes at 0x2fa00 to 0x3f7ff. v226 uses 30,320 |
-| Colours | 228 of 256 used in v225 |
+| Processor | ARM Cortex-M4 at about 50 MHz |
+| Screen | OLED, 176 x 60, 16-bit colour, drawn row by row without a picture memory |
+| Time per picture | 50 ms, 20 pictures a second. Uniden's own takes 80 ms |
+| Main code area | 33,630 bytes. 2,261 free in 3.2 |
+| Extra flash | 65,024 bytes. 3.2 uses 37,710, of which the roadside takes about 7,300 |
+| Working memory | 8 KB. The stack has 4,096 bytes, and the deepest use found in 3.2 was 3,712 |
+| Colours | 228 of 256 used |
+| Direction | The screen gets only 8 compass directions from the GPS chip, about once a second |
 
-The extra flash is checked at power-on. Nothing in it may run if the check fails, so alerts, the home screen and falling snow must stay in the main area.
+The numbers were measured on 3.2 (build 227). 3.3 changes only one line.
 
-The theme is based on stock R7 firmware 153.150.127.
+**The extra flash is checked at every start.** Nothing in it may run if the check fails. That is why alerts, the home screen and falling snow stay in the main area.
+
+The theme is based on Uniden's R7 firmware 153.150.127. The sound part stays at version 131 and the GPS part at 129, so the updater skips the sounds and a flash stays quick.
