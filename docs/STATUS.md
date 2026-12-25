@@ -64,5 +64,5 @@ It is 3.2 with one change to how the compass starts. The owner asked for a short
 1. The owner tries 3.4 on the real R7: a few restarts and a self test while parked, then the first swing, normal turns, roadside things and brightness.
 2. The owner tries going back to Uniden's file once, parked at home. This is a suggestion, not agreed yet. The steps are in [FLASHING.md](FLASHING.md).
 3. The file from the [installer](INSTALLER.md) (3.4, build 232) goes on a real R7 for the first time. So far it was only tested in the emulator.
-4. The owner picks what the extra working memory is used for, if anything. See [HARDWARE.md](HARDWARE.md).
+4. The extra working memory gets two uses first, chosen by the owner: more safety margin, and quicker alert pictures with several signals. Neither is built yet. See [HARDWARE.md](HARDWARE.md).
 5. The source code is added here when the owner says the firmware is finished.

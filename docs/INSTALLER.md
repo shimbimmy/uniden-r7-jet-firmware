@@ -25,8 +25,8 @@ The themed firmware contains Uniden's code, so it cannot be shared. The installe
 - It refused every wrong, damaged or already themed file it was given.
 - The themed file passed the alert, GPS, screen and power cut checks that were run.
 
-## Ideas for later
-The owner wanted the first installer plain, without options that need new code in the firmware. None of these is built. The last column comes from reading the source, so each one still needs building and testing.
+## Options being added
+The owner has asked for the options marked "No" in the last column. They are being built now, and none is finished. The last column comes from reading the source, so each one still needs building and testing.
 
 | Idea | Choices | New firmware code? |
 | --- | --- | --- |
