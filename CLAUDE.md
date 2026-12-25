@@ -9,5 +9,5 @@ This is the owner's private home for the SHIMRADAR JET theme for the Uniden R7. 
 - Versions are MAJOR.MINOR with the build number beside them, such as 3.4 (build 229). A small update is +0.1. The rules are at the top of `docs/CHANGELOG.md`. The number inside the firmware stays a whole number that goes up with every build.
 - `docs/STATUS.md` separates emulator results from the real R7. Only the owner's own report counts as tried on a real R7. Never write that something passed if it was not run.
 - `docs/DECISIONS.md` holds only rules the owner stated.
-- `media/` holds only recordings of a real build in the emulator. Name the build and label mockups. **Never add photos or videos of the owner's real detector** (owner, December 25, 2026), and keep the personal banner messages out.
+- `media/` holds only recordings of a real build in the emulator. Name the build and label mockups. **Never add photos or videos of the owner's real detector** (owner, December 25, 2026). The only banner plane text shown is LOOK AT THE ROAD.
 - Write in plain language. Leave out private details of the owner.

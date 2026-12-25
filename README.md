@@ -161,7 +161,7 @@ Details and known limits: [docs/STATUS.md](docs/STATUS.md). How the numbers work
 | [STATUS](docs/STATUS.md) | What was tested, where, and the known limits |
 | [CHANGELOG](docs/CHANGELOG.md) | Version numbers and history |
 | [WARNINGS](WARNINGS.md) · [FLASHING](docs/FLASHING.md) | Read before putting anything on a detector: flashing, going back and recovery |
-| [INSTALLER](docs/INSTALLER.md) | Planned: add the theme to your own copy of Uniden's file, with your own choices |
+| [INSTALLER](docs/INSTALLER.md) | Planned: add the theme to your own copy of Uniden's file |
 | [BENCH](docs/BENCH.md) | Try a build in the browser |
 | [HARDWARE](docs/HARDWARE.md) | Screen, memory and time limits |
 | [DECISIONS](docs/DECISIONS.md) | The owner's design and safety rules |

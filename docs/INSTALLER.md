@@ -10,27 +10,26 @@ The themed firmware contains Uniden's code, so it cannot be shared. The installe
 ## How it will work
 1. Download firmware **1.53 for the R7** from Uniden.
 2. Open the installer page and choose that file.
-3. Pick your options.
-4. Read the risks and save the themed file.
-5. Put it on the detector with Uniden's tool. The steps are in [FLASHING.md](FLASHING.md).
+3. Read the risks and save the themed file.
+4. Put it on the detector with Uniden's tool. The steps are in [FLASHING.md](FLASHING.md).
 
-## What you will be able to change
-| Option | Choices |
+## Ideas for later
+The first installer is plain: it adds the theme as it is. Choices that need new code in the firmware are left out for now (owner, December 25, 2026). These may come later:
+
+| Idea | Choices |
 | --- | --- |
 | Text in the boot film | Your own words |
-| Visitors | A picker: switch each one on or off |
+| Visitors | Switch each one on or off |
 | Horizons | Which of mountains, city, neon city and volcano may come up |
 | Snow | Yes or no |
 | Colour of the HUD | Green, blue, red, purple, cyan or amber |
-| Banner plane | Your own text. The owner's personal messages are taken out of the standard version |
-| Clock, sunrise and sunset | Your time zone and area |
-
-More ideas go on a list for the owner first.
+| Banner plane | Your own text |
+| Clock, sunrise and sunset | Your time zone and area. Today they are set for one fixed place |
 
 ## What it has to get right
-- **Alerts come first.** No option may delay, hide or change an alert.
+- **Alerts come first.** Nothing the installer does may delay, hide or change an alert.
 - **Only the right file.** It accepts the untouched 1.53 for the R7 and refuses anything else.
-- **Proof before release.** From the stock file and the same settings, it must make exactly the file the firmware chat tested.
+- **Proof before release.** From the stock file, it must make exactly the file the firmware chat tested.
 - **No Uniden code** in the installer or in this repository.
 - **A version the owner has driven** is suggested for the first public release. That is not decided yet.
 

@@ -19,6 +19,6 @@ GitHub does not see the chats. A change shows up here only after one of these up
 ## Pictures and videos
 - **Only recordings of a real build** in the emulator. Say which build. A mockup must be labelled as one.
 - **Clips:** GIF, 3 times the real size without smoothing, best under 1 MB. **Videos:** MP4 under 16 MB.
-- **No photos or videos of the owner's real detector.** The owner does not want them here. Leave out the personal banner messages too.
+- **No photos or videos of the owner's real detector.** The owner does not want them here. The only banner plane text shown is LOOK AT THE ROAD.
 - GitHub does not play the videos in `media/video/` on its pages. Show a GIF from `media/watch/` and link the video only as a download (`?raw=true`). Films for `media/watch/` run at 20 pictures a second, like the theme.
 - The build itself never goes in here, only what it shows on the screen.
