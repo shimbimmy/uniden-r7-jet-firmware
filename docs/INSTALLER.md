@@ -3,7 +3,7 @@
 [← Back to the front page](../README.md)
 
 > [!NOTE]
-> **Built, but not released.** The first version works and is private: only the owner has it. There is nothing to download here. The file it makes was tested in the emulator only. **It has not been on a real R7 yet.**
+> **Built, but not released.** The first version works and is private: only the owner has it. There is nothing to download here. **The owner reports that the file it makes works on a real R7** (3.4, build 232). No drive has been reported. The version with options makes different files, so this result does not cover it.
 
 The themed firmware contains Uniden's code, so it cannot be shared. The installer solves that: **you bring Uniden's own file, and it adds the theme on your computer.** Your file is not uploaded anywhere.
 
@@ -20,7 +20,10 @@ The themed firmware contains Uniden's code, so it cannot be shared. The installe
 - **Day and night follow the owner's area for everyone.** In another part of the world, sunrise and sunset on the screen will be off.
 - The clock is Uniden's own. Set your time zone in the R7's menu, as before.
 
-## Tested so far, emulator only
+## Tested so far
+- **Real R7:** the owner used it on December 25, 2026 and reports that it works.
+
+In the emulator:
 - From Uniden's file it made exactly the file that was tested.
 - It refused every wrong, damaged or already themed file it was given.
 - The themed file passed the alert, GPS, screen and power cut checks that were run.
