@@ -12,7 +12,7 @@ GitHub does not see the chats. A change shows up here only after one of these up
 
 ## For a new version
 1. Pick the version number by the rules in [CHANGELOG.md](CHANGELOG.md), and add a row with its build number.
-2. Update the numbers in [STATUS.md](STATUS.md), and the badges and table on the front page.
+2. Update the numbers in [STATUS.md](STATUS.md), the badges in `media/badges/`, and the table on the front page.
 3. Update [FEATURES.md](FEATURES.md) and the gallery if something new can be seen.
 4. Run `bash scripts/check_no_firmware.sh`, pull, commit and push to `main`.
 

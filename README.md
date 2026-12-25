@@ -6,11 +6,11 @@
 
 **A fighter-jet HUD for the Uniden R7 radar detector.**
 
-![Version](https://img.shields.io/badge/version-3.3-3ff09a?style=flat-square&labelColor=0b1016)
-![Build](https://img.shields.io/badge/build-228-3ff09a?style=flat-square&labelColor=0b1016)
-![Based on](https://img.shields.io/badge/based_on-stock_153.150.127-5fd8ff?style=flat-square&labelColor=0b1016)
-![Tested](https://img.shields.io/badge/3.3-emulator_only-ffb02e?style=flat-square&labelColor=0b1016)
-![Private](https://img.shields.io/badge/unofficial-personal_use-ff4a3d?style=flat-square&labelColor=0b1016)
+<img src="media/badges/version.svg" alt="version: 3.3">
+<img src="media/badges/build.svg" alt="build: 228">
+<img src="media/badges/base.svg" alt="based on: stock 153.150.127">
+<img src="media/badges/tested.svg" alt="3.3 tested in: emulator only">
+<img src="media/badges/unofficial.svg" alt="unofficial: personal use">
 
 [**Horizons**](docs/HORIZONS.md) · [**Visitors**](docs/VISITORS.md) · [**Roadside**](docs/ROADSIDE.md) · [**Alerts and screens**](docs/ALERTS.md) · [**Performance**](docs/PERFORMANCE.md) · [**All features**](docs/FEATURES.md) · [**Versions**](docs/CHANGELOG.md) · [**Warnings**](WARNINGS.md)
 
@@ -114,7 +114,7 @@ Measured from the home screen in the emulator, not on a real R7. With several si
 | **27 roadside things** | Deer, cabins, cranes, billboards, robots, lava pools, sorted by horizon |
 | **38 visitors** | Many with varieties: car colours, liveries, dragons, train types, jet tricks |
 | **Winter** | Snow from December to February, settling on everything |
-| **Radar alerts** | X, K, Ka, MRCD, Gatso RT3 and RT4, POP, each band with its own jet and colour |
+| **Radar alerts** | X, K, Ka, MRCD, Gatso RT3 and RT4, POP. X, K and Ka each have their own jet and colour |
 | **Other alerts** | Laser with gun name, speed cameras, red light cameras, overspeed, marked spots |
 | **Radar scope** | Shows front, side or rear, and turns faster as the signal grows |
 | **Cards** | GPS found and lost, mute on and off, mute memory, auto mute, delete |

@@ -17,7 +17,7 @@ while IFS= read -r -d '' f; do
     limit=16000000
     head="$(head -c 12 "$f" | od -An -tx1 | tr -d ' \n')"
     case "$low:$head" in
-      *.png:89504e47*|*.gif:47494638*|*.jpg:ffd8ff*|*.mp4:????????66747970*) ;;
+      *.png:89504e47*|*.gif:47494638*|*.jpg:ffd8ff*|*.mp4:????????66747970*|*.svg:3c737667*) ;;
       *) why="not a real picture or video" ;;
     esac
   fi
