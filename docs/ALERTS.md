@@ -6,7 +6,7 @@
 
 > Everything on this page was filmed from version 3.3 (build 228) running in the emulator. The colours of the real screen look a little different.
 
-▶ [Watch every alert in one video](../media/video/alerts.mp4)
+▶ [Watch every alert in one video](../media/video/alerts.mp4) · [How fast alerts are](PERFORMANCE.md)
 
 ## How a radar alert reads
 

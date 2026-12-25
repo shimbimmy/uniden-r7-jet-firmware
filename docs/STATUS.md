@@ -20,6 +20,7 @@ If an alert interrupts the street race and the black hole comes later, builds 22
 It is 3.2 with one change to how the compass starts. The owner asked for a short test.
 - **Run:** 30 screen, GPS and alert tests. All matched 3.2. A new test of the first swing in 8 directions passed.
 - **Same as 3.2, byte for byte:** the sound part and the GPS part.
+- **Also run for the [performance page](PERFORMANCE.md):** 18 steady signals next to Uniden's firmware (98 to 100% of the beeps), a signal in 12 different moments, and drawing times of every scene.
 - **Not run on 3.3:** the full test round, power cuts, scrambled data and button mashing.
 
 ## 3.2 (build 227), emulator

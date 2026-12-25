@@ -12,7 +12,7 @@
 ![Tested](https://img.shields.io/badge/3.3-emulator_only-ffb02e?style=flat-square&labelColor=0b1016)
 ![Private](https://img.shields.io/badge/unofficial-personal_use-ff4a3d?style=flat-square&labelColor=0b1016)
 
-[**Horizons**](docs/HORIZONS.md) · [**Visitors**](docs/VISITORS.md) · [**Roadside**](docs/ROADSIDE.md) · [**Alerts and screens**](docs/ALERTS.md) · [**All features**](docs/FEATURES.md) · [**Versions**](docs/CHANGELOG.md) · [**Warnings**](WARNINGS.md)
+[**Horizons**](docs/HORIZONS.md) · [**Visitors**](docs/VISITORS.md) · [**Roadside**](docs/ROADSIDE.md) · [**Alerts and screens**](docs/ALERTS.md) · [**Performance**](docs/PERFORMANCE.md) · [**All features**](docs/FEATURES.md) · [**Versions**](docs/CHANGELOG.md) · [**Warnings**](WARNINGS.md)
 
 </div>
 
@@ -57,19 +57,19 @@ About every 42 seconds something passes by. They are dealt like a deck of cards,
 <table>
 <tr>
 <td width="50%" align="center"><img src="media/visitors/black-hole.gif" alt="Black hole" width="100%"><br><b>Black hole</b></td>
+<td width="50%" align="center"><img src="media/visitors/street-race-drift.gif" alt="Street race" width="100%"><br><b>Street race</b></td>
+</tr>
+<tr>
 <td width="50%" align="center"><img src="media/visitors/sandworm.gif" alt="Sandworm" width="100%"><br><b>Sandworm</b></td>
-</tr>
-<tr>
 <td width="50%" align="center"><img src="media/visitors/stampede.gif" alt="Stampede" width="100%"><br><b>Stampede</b></td>
+</tr>
+<tr>
 <td width="50%" align="center"><img src="media/visitors/ufo-takes-cow.gif" alt="UFO takes the cow" width="100%"><br><b>UFO takes the cow</b></td>
-</tr>
-<tr>
 <td width="50%" align="center"><img src="media/visitors/formula-gold.gif" alt="Formula car" width="100%"><br><b>Formula car</b></td>
-<td width="50%" align="center"><img src="media/visitors/northern-lights.gif" alt="Northern lights" width="100%"><br><b>Northern lights</b></td>
 </tr>
 <tr>
+<td width="50%" align="center"><img src="media/visitors/northern-lights.gif" alt="Northern lights" width="100%"><br><b>Northern lights</b></td>
 <td width="50%" align="center"><img src="media/visitors/police-chase.gif" alt="Police chase" width="100%"><br><b>Police chase</b></td>
-<td width="50%" align="center"><img src="media/visitors/shark-fin.gif" alt="Shark fin" width="100%"><br><b>Shark fin</b></td>
 </tr>
 </table>
 
@@ -91,6 +91,17 @@ Any signal cuts off whatever is on the screen. The jet comes closer as the signa
 </table>
 
 [**See every alert, card and screen →**](docs/ALERTS.md)
+
+## Built for speed
+
+| | Uniden's firmware | SHIMRADAR JET 3.3 |
+| --- | --- | --- |
+| Signal to first beep | 1 ms | under 1 ms |
+| Signal to alert on the screen | 13 ms | 20 ms |
+| Beeps on a steady signal | 100% | 98 to 100% |
+| Pictures a second | about 12 | about 20 |
+
+Measured from the home screen in the emulator, not on a real R7. With several signals at once, the first beep can be up to 92 ms behind Uniden's. [**All the numbers →**](docs/PERFORMANCE.md)
 
 ## Features at a glance
 
@@ -130,6 +141,7 @@ Details and known limits: [docs/STATUS.md](docs/STATUS.md). How the numbers work
 | Page | What is in it |
 | --- | --- |
 | [HORIZONS](docs/HORIZONS.md) · [VISITORS](docs/VISITORS.md) · [ROADSIDE](docs/ROADSIDE.md) · [ALERTS](docs/ALERTS.md) | The galleries |
+| [PERFORMANCE](docs/PERFORMANCE.md) | Alert speed, beeps, drawing speed, memory and how it is tested |
 | [FEATURES](docs/FEATURES.md) | Everything the theme does |
 | [STATUS](docs/STATUS.md) | What was tested, where, and the known limits |
 | [CHANGELOG](docs/CHANGELOG.md) | Version numbers and history |

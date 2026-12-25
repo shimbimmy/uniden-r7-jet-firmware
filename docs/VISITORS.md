@@ -101,6 +101,14 @@ Something passes by about every 42 seconds and stays for up to 18. About one tur
 
 <table>
 <tr>
+<td width="50%" align="center"><img src="../media/visitors/street-race-drift.gif" alt="Street race: drift" width="100%"><br><b>Street race: drift</b><br><sub>3 pairs of cars</sub></td>
+<td width="50%" align="center"><img src="../media/visitors/street-race-drift-green.gif" alt="Street race: drift" width="100%"><br><b>Street race: drift</b><br><sub>Another pair</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="../media/visitors/street-race-donut.gif" alt="Street race: donut" width="100%"><br><b>Street race: donut</b></td>
+<td width="50%" align="center"><img src="../media/visitors/street-race-day.gif" alt="Street race by day" width="100%"><br><b>Street race by day</b><br><sub>No underglow, no tinted smoke</sub></td>
+</tr>
+<tr>
 <td width="50%" align="center"><img src="../media/visitors/formula-red.gif" alt="Formula car" width="100%"><br><b>Formula car</b><br><sub>Burnout, 4 teams</sub></td>
 <td width="50%" align="center"><img src="../media/visitors/formula-gold.gif" alt="Formula car" width="100%"><br><b>Formula car</b><br><sub>Gold</sub></td>
 </tr>
@@ -142,8 +150,6 @@ Something passes by about every 42 seconds and stays for up to 18. About one tur
 <td width="50%" align="center"><img src="../media/visitors/ghosts.gif" alt="Ghosts" width="100%"><br><b>Ghosts</b><br><sub>Only between 3 and 4 AM</sub></td>
 </tr>
 </table>
-
-**Street race:** its clips are being checked and come back soon.
 
 ## How they are counted
 38 different visitors. The falcon and the eagle count as two, and so do the two eclipses, the dragon and the serpent, and the two trains. Jet formations count as one, and colours do not count.

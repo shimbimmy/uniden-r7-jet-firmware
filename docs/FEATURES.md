@@ -73,6 +73,6 @@ One is picked by chance at every start and stays on every screen until power-off
 - Radar and laser detection, filters, settings and menus.
 
 ## Under the hood
-- About 20 pictures a second.
+- About 20 pictures a second. All the numbers are in [PERFORMANCE.md](PERFORMANCE.md).
 - The picture shifts slightly over time to protect the OLED from burn-in.
 - The extra memory is checked at every start. If it is damaged, the theme falls back to the plain hills and the older visitors, and alerts keep working.
