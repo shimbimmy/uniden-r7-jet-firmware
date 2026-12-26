@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'self'">
+<title>SHIMRADAR: get an old version</title>
+<style>
+:root{--bg:#070b0a;--panel:#0d1412;--line:#21362d;--ink:#e9f5ee;--dim:#9db3a8;--hud:#3cff82;--amber:#ffb428;--red:#ff6a5e}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:640px;margin:0 auto;padding:40px 20px 64px}
+h1{font-size:clamp(26px,6vw,36px);line-height:1.15;margin:0 0 12px}
+p{margin:0 0 14px}a{color:var(--hud)}label b{display:block;margin:20px 0 6px}
+select{width:100%;font:inherit;color:var(--ink);background:var(--panel);border:1px solid #3a5c4c;border-radius:8px;padding:12px;min-height:48px}
+.drop{display:block;border:2px dashed #3a5c4c;border-radius:10px;padding:22px 18px;text-align:center;cursor:pointer;margin:20px 0;background:var(--panel)}
+.drop:hover,.drop.over{border-color:var(--hud)}.drop:focus-within{outline:3px solid var(--hud);outline-offset:3px}
+.drop strong{display:block}.drop span{color:var(--dim);font-size:15px;overflow-wrap:anywhere}
+input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
+.agree{display:flex;gap:12px;align-items:flex-start;cursor:pointer;margin-bottom:20px}.agree input{width:22px;height:22px;margin:2px 0 0;flex:none;accent-color:var(--hud)}
+.warn{border:1px solid var(--amber);border-radius:8px;padding:12px 14px;margin:14px 0}.warn.stop{border-color:var(--red)}
+button{font:600 17px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#04140b;background:var(--hud);border:0;border-radius:8px;padding:14px 22px;cursor:pointer;min-height:48px;width:100%}
+button.red{background:var(--red)}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.msg{margin:12px 0 0}.msg:empty{display:none}.good{color:var(--hud)}.bad{color:var(--red)}
+footer{border-top:1px solid var(--line);margin-top:36px;padding-top:18px;color:var(--dim);font-size:14px}
+</style>
+</head>
+<body>
+<main>
+<h1>Get an old version</h1>
+<p>Pick a version, choose Uniden’s own 1.53 file for the R7, and save the finished <code>.bin</code> for Uniden’s update tool. It all happens in your browser, and nothing is uploaded.</p>
+<label><b>Version</b><select id="pick"></select></label>
+<p class="warn" id="warn" hidden></p>
+<label class="drop" id="drop"><input type="file" id="file" multiple accept=".bin,.r7part,application/octet-stream"><strong id="dropt">Drop Uniden’s .bin file here, or click to choose it</strong><span id="dropn">US version 1.53, about 5 MB</span></label>
+<label class="agree"><input type="checkbox" id="agree"><span>I know these are old test versions. Some give late alerts, miss them or freeze, so I won’t rely on one while driving. Flashing is at my own risk.</span></label>
+<button type="button" id="go">Save the .bin</button>
+<p class="msg" id="msg" role="status"></p>
+<footer>
+<p>What each version was: <a href="https://github.com/shimbimmy/uniden-r7-jet-firmware/blob/main/docs/VERSION_HISTORY.md">version history</a>. To put 1.0 on, use the <a href="https://shimbimmy.github.io/uniden-r7-jet-firmware/installer/">installer</a>.</p>
+<p>Not made, approved or supported by Uniden. Uniden and R7 are their names. No warranty of any kind.</p>
+</footer>
+</main>
+<script>/* The installer's work: Uniden's own R7 update file in, the themed one out. No network, nothing stored.
+   Written for this project from the layout of the update file; it uses no code from Uniden and none from a firmware toolkit. */
+const R7Installer = (() => {
+  const UI = 24, UILEN = 195072, UIFOOT = UI + UILEN, GPS = 309802, GPSLEN = 40960, SND = 350771, SNDLEN = 2097140, DB = 2447930;
+  const u32 = (b, o) => (b[o] | b[o + 1] << 8 | b[o + 2] << 16 | b[o + 3] << 24) >>> 0;
+  const put16 = (b, o, v) => { b[o] = v; b[o + 1] = v >> 8; };
+  const is = (b, o, s) => { for (let i = 0; i < s.length; i++) if (b[o + i] !== s.charCodeAt(i)) return false; return true; };
+
+  /* the update file holds each group of four bytes as two-bit slices, with a number added to every byte */
+  function decode(d, key) {
+    const o = new Uint8Array(d.length);
+    for (let i = 0; i < d.length; i += 4) for (let k = 0; k < 4; k++) { const s = k * 2; o[i + k] = ((d[i] >> s & 3) | (d[i + 1] >> s & 3) << 2 | (d[i + 2] >> s & 3) << 4 | (d[i + 3] >> s & 3) << 6) - key; }
+    return o;
+  }
+  function encode(p, key) {
+    const o = new Uint8Array(p.length);
+    for (let i = 0; i < p.length; i += 4) for (let k = 0; k < 4; k++) { const v = p[i + k] + key & 255; for (let j = 0; j < 4; j++) o[i + j] |= (v >> j * 2 & 3) << k * 2; }
+    return o;
+  }
+
+  const K = new Uint32Array(64), H0 = new Uint32Array(8);
+  { let n = 0; for (let c = 2; n < 64; c++) { let prime = true; for (let q = 2; q * q <= c; q++) if (c % q === 0) prime = false; if (prime) { if (n < 8) H0[n] = (Math.sqrt(c) % 1) * 4294967296; K[n++] = (Math.cbrt(c) % 1) * 4294967296; } } }
+  function sha256(d) {
+    const n = d.length, m = new Uint8Array((n + 72 >> 6) << 6), h = H0.slice(), w = new Uint32Array(64); m.set(d); m[n] = 128;
+    for (let i = 0, b = n * 8; i < 8; i++) { m[m.length - 1 - i] = b & 255; b = Math.floor(b / 256); }
+    for (let p = 0; p < m.length; p += 64) {
+      for (let i = 0; i < 16; i++) w[i] = m[p + i * 4] << 24 | m[p + i * 4 + 1] << 16 | m[p + i * 4 + 2] << 8 | m[p + i * 4 + 3];
+      for (let i = 16; i < 64; i++) { const x = w[i - 15], y = w[i - 2]; w[i] = w[i - 16] + w[i - 7] + ((x >>> 7 | x << 25) ^ (x >>> 18 | x << 14) ^ x >>> 3) + ((y >>> 17 | y << 15) ^ (y >>> 19 | y << 13) ^ y >>> 10); }
+      let [a, b, c, e, f, g, s, t] = h;
+      for (let i = 0; i < 64; i++) {
+        const t1 = t + ((f >>> 6 | f << 26) ^ (f >>> 11 | f << 21) ^ (f >>> 25 | f << 7)) + (f & g ^ ~f & s) + K[i] + w[i] | 0, t2 = ((a >>> 2 | a << 30) ^ (a >>> 13 | a << 19) ^ (a >>> 22 | a << 10)) + (a & b ^ a & c ^ b & c) | 0;
+        t = s; s = g; g = f; f = e + t1 | 0; e = c; c = b; b = a; a = t1 + t2 | 0;
+      }
+      [a, b, c, e, f, g, s, t].forEach((v, i) => h[i] += v);
+    }
+    return [...h].map(v => v.toString(16).padStart(8, '0')).join('');
+  }
+
+  class Refused extends Error {}
+  const no = t => { throw new Refused(t); };
+
+  /* is this the untouched v1.53 file for the R7? any date of the US camera list will do */
+  function check(b, T) {
+    if (is(b, 0, 'PK')) no('This is a zip file. Unzip it first, then choose the .bin file inside.');
+    if (is(b, 0, 'MZ')) no('This is a Windows program. Choose the firmware file, which ends in .bin.');
+    if (is(b, UIFOOT + T.grow + 2, 'DRSWMAI')) no('This file already has the theme in it. Choose Uniden’s own file, straight from their site.');
+    if (b.length < DB + 12 + T.back_size || !is(b, UIFOOT + 2, 'DRSWMAI')) no('This isn’t Uniden’s R7 firmware, version 1.53. It may be for another detector or another version, or the download may be incomplete.');
+    const mv = b[UIFOOT] | b[UIFOOT + 1] << 8, model = mv >> 10, ver = mv & 1023;
+    if (model !== 7) no('This firmware is for another Uniden detector. The theme only fits the R7.');
+    if (ver > 153) no('This file is already modified. Choose Uniden’s own file, straight from their site.');
+    if (ver !== 153) no(`This is version ${(ver / 100).toFixed(2)}. The theme only fits version 1.53.`);
+    if (sha256(b.subarray(0, DB)) !== T.front_sha256) no('This looks like R7 version 1.53, but something in it was changed or damaged. Download it from Uniden again.');
+    if (!is(b, DB, 'GPSD')) no('The camera list in this file isn’t where it should be. Download it from Uniden again.');
+    const end = DB + 12 + u32(b, DB + 8) + 7;
+    if (end + T.back_size !== b.length || !is(b, end - 7, 'DRSWGDB')) no('This file is incomplete or damaged. Download it from Uniden again.');
+    if (!is(b, end - 11, 'LRDB')) no('This is the file for another country. Only the US version has been tested.');
+    if (sha256(b.subarray(end)) !== T.back_sha256) no('This looks like R7 version 1.53, but something near its end was changed or damaged. Download it from Uniden again.');
+    return { cameraList: end };
+  }
+
+  /* choice: what R7Options.apply takes, or nothing for the theme as it is. number: the build number to give it, never below the theme's own */
+  function build(b, T, choice, number) {
+    check(b, T);
+    const stock = decode(b.subarray(UI, UI + UILEN), 182), ui = new Uint8Array(UILEN + T.grow), own = T.data || (T.data = Uint8Array.from(atob(T.bytes), c => c.charCodeAt(0)));
+    if (sha256(stock) !== T.ui_stock_sha256) no('The screen program in this file isn’t the one the theme was made for.');
+    ui.set(stock); let q = 0;
+    for (let i = 0; i < T.where.length; i += 2) { ui.set(own.subarray(q, q + T.where[i + 1]), T.where[i]); q += T.where[i + 1]; }
+    for (let i = 0; i < T.copy.length; i += 3) ui.set(stock.subarray(T.copy[i + 1], T.copy[i + 1] + T.copy[i + 2]), T.copy[i]);
+    if (q !== own.length || sha256(ui) !== T.ui_sha256) throw Error('The themed screen program didn’t come out right, so no file was made.');
+    const nr = Math.max(T.build, number || 0); if (!(nr <= 1000)) no('The build number can’t go above 1000.');
+    if (choice) {
+      const before = ui.slice(); R7Options.apply(ui, T.map, choice, T.letters); const M = T.map, may = [[M.opt, 20], [M.txt, 100], [M.ltr, 360], [M.lo, 18], [M.lx, 9], [M.wd, 9], [M.pal, 474], [M.keys, 240], [M.sunt, 76], [M.sky, 20]];
+      for (let i = 0; i < ui.length; i++) if (ui[i] !== before[i] && !may.some(([a, n]) => i >= a && i < a + n)) throw Error('An option changed something it shouldn’t, so no file was made.');
+    }
+    put16(ui, 0x400, 7 << 10 | nr);
+    const out = new Uint8Array(b.length + T.grow), g = T.grow;
+    out.set(b.subarray(0, UI)); out.set(encode(ui, 182), UI); out.set(b.subarray(UIFOOT), UIFOOT + g);
+    for (let i = 0; i < 4; i++) out[i] = T.head >>> i * 8;
+    put16(out, UIFOOT + g, 7 << 10 | nr);
+    /* the GPS and sound programs stay Uniden's, byte for byte. only their version numbers change, so Uniden's tool knows what to send */
+    const gps = decode(b.subarray(GPS, GPS + GPSLEN), 183); gps[0x400] = T.gps_version; out.set(encode(gps, 183), GPS + g); put16(out, GPS + GPSLEN + g, 7 << 10 | T.gps_version);
+    const foot = decode(b.subarray(SND + SNDLEN, SND + SNDLEN + 12), 225); foot[0] = T.sound_version; out.set(encode(foot, 225), SND + SNDLEN + g);
+    return out;
+  }
+  return { build, check, sha256, decode, encode, Refused };
+})();
+if (typeof module !== 'undefined') module.exports = R7Installer;
+</script>
+<script>/* An old build out of Uniden's own file and the part we made. Uses the installer's core for the file checks. */
+const R7Rebuild = (() => {
+  const UI = 24, UILEN = 195072, UIFOOT = UI + UILEN, GPS = 309802, GPSLEN = 40960, SND = 350771, SNDLEN = 2097140, DB = 2447930;
+  const { check, decode, encode, sha256 } = R7Installer, put16 = (b, o, v) => { b[o] = v; b[o + 1] = v >> 8; };
+  function put(stock, len, p) {
+    const u = new Uint8Array(len), own = Uint8Array.from(atob(p.bytes), c => c.charCodeAt(0)); u.set(stock); let q = 0;
+    for (let i = 0; i < p.where.length; i += 2) { u.set(own.subarray(q, q + p.where[i + 1]), p.where[i]); q += p.where[i + 1]; }
+    for (let i = 0; i < p.copy.length; i += 3) u.set(stock.subarray(p.copy[i + 1], p.copy[i + 1] + p.copy[i + 2]), p.copy[i]);
+    return u;
+  }
+  async function unpack(data) { return JSON.parse(await new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream('gzip'))).text()); }
+  function build(b, T) {
+    check(b, T.grow ? T : { ...T, grow: 1024 }); const g = T.grow, out = new Uint8Array(b.length + g);
+    out.set(b.subarray(0, UI)); for (let i = 0; i < 4; i++) out[i] = T.head >>> i * 8;
+    out.set(encode(put(decode(b.subarray(UI, UIFOOT), 182), UILEN + g, T.parts.ui), 182), UI); out.set(b.subarray(UIFOOT), UIFOOT + g); put16(out, UIFOOT + g, T.footer[0]);
+    if (T.parts.gps) out.set(encode(put(decode(b.subarray(GPS, GPS + GPSLEN), 183), GPSLEN, T.parts.gps), 183), GPS + g); put16(out, GPS + GPSLEN + g, T.footer[1]);
+    if (T.parts.snd) out.set(encode(put(decode(b.subarray(SND, SND + SNDLEN), 225), SNDLEN, T.parts.snd), 225), SND + g);
+    const foot = decode(b.subarray(SND + SNDLEN, SND + SNDLEN + 12), 225); foot[0] = T.sound_version; out.set(encode(foot, 225), SND + SNDLEN + g);
+    if (sha256(out.subarray(0, DB + g)) !== T.result_sha256) throw Error('The file didn’t come out right, so nothing was saved.');
+    return out;
+  }
+  const test = b => check(b, { grow: 1024, front_sha256: 'bc1f42b896a580497d7ef1bef637d5599b0679234cf2bb7c69cee68f2845d647', back_size: 2464862, back_sha256: '3634a39bbd773ac1590b1d592e54d6a17cbd348bb244978c50b7e0ba65901748' });
+  return { unpack, build, test };
+})();
+if (typeof module !== 'undefined') module.exports = R7Rebuild;
+</script>
+<script>
+const LIST = [
+ {"f": "SHIMRADAR_SHARK_beta_0.1_build171", "t": "Beta 0.1: Shark Lite (build 171)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_SHARK_beta_0.2_build172", "t": "Beta 0.2: Full Shark (build 172)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_SHARK_beta_0.3_build173", "t": "Beta 0.3: The name SHIMRADAR (build 173)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_SHARK_beta_0.4_build174", "t": "Beta 0.4: Full-screen ocean (build 174)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_SHARK_beta_0.5_build175", "t": "Beta 0.5: The shark is the signal (build 175)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_SHARK_beta_0.6_build176", "t": "Beta 0.6: Calmer sharks, more screens (build 176)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_SHARK_beta_0.7_build177", "t": "Beta 0.7: Reef life (build 177)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_SHARK_beta_0.8_build178", "t": "Beta 0.8: Boot sound, try A (build 178)", "w": "Changes the sound part of the firmware.", "s": 0}, 
+ {"f": "SHIMRADAR_SHARK_beta_0.9_build179", "t": "Beta 0.9: Boot sound, try B (build 179)", "w": "Changes the sound part of the firmware.", "s": 0}, 
+ {"f": "SHIMRADAR_SHARK_beta_0.10_build180", "t": "Beta 0.10: Boot sound, cleaned up (build 180)", "w": "Changes the sound part of the firmware.", "s": 0}, 
+ {"f": "SHIMRADAR_SHARK_beta_0.11_build181", "t": "Beta 0.11: Sonar and the last sound (build 181)", "w": "Changes the sound part of the firmware.", "s": 0}, 
+ {"f": "SHIMRADAR_SHARK_beta_0.12_build182", "t": "Beta 0.12: The last shark (build 182)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_beta_1.0_build190", "t": "Beta 1.0: The first jet (build 190)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_beta_1.1_build191", "t": "Beta 1.1: Real sky, first visitors (build 191)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_beta_1.2_build192", "t": "Beta 1.2: Start-up film fixed (build 192)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_beta_1.3_build193", "t": "Beta 1.3: The UFO takes the cow (build 193)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_build194", "t": "Build 194: Smoother alerts", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_beta_1.4_build195", "t": "Beta 1.4: Missile cam (build 195)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_beta_1.5_build196_screen_only", "t": "Beta 1.5: Level on straight roads (build 196), screen only", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_beta_1.5_build196_full", "t": "Beta 1.5: Level on straight roads (build 196), full file", "w": "It came in two files. The full one also changed the program of the GPS chip, and one of those broke turning on the road. Take the first download: it leaves the GPS chip alone.", "s": 1}, 
+ {"f": "SHIMRADAR_JET_beta_1.6_build197_screen_only", "t": "Beta 1.6: Polish (build 197), screen only", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_beta_1.6_build197_full", "t": "Beta 1.6: Polish (build 197), full file", "w": "It came in two files. The full one also changed the program of the GPS chip, and one of those broke turning on the road. Take the first download: it leaves the GPS chip alone.", "s": 1}, 
+ {"f": "SHIMRADAR_JET_beta_1.7_build198_screen_only", "t": "Beta 1.7: Older visitors redrawn (build 198), screen only", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_beta_1.7_build198_full", "t": "Beta 1.7: Older visitors redrawn (build 198), full file", "w": "It came in two files. The full one also changed the program of the GPS chip, and one of those broke turning on the road. Take the first download: it leaves the GPS chip alone.", "s": 1}, 
+ {"f": "SHIMRADAR_JET_beta_1.8_build199_screen_only", "t": "Beta 1.8: New rainbow (build 199), screen only", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_beta_1.8_build199_full", "t": "Beta 1.8: New rainbow (build 199), full file", "w": "The full file is most likely the build that broke turning on the road and lost GPS while driving. Take the first download: it leaves the GPS chip alone.", "s": 1}, 
+ {"f": "SHIMRADAR_JET_beta_1.9_build200", "t": "Beta 1.9: Turning repaired (build 200)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_beta_1.10_build201", "t": "Beta 1.10: Sharper HUD (build 201)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_beta_1.11_build202", "t": "Beta 1.11: Softer leans (build 202)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_beta_1.12_build203", "t": "Beta 1.12: Radar scope and night sky (build 203)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_beta_1.13_build204", "t": "Beta 1.13: CLEAR every time (build 204)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_beta_1.14_build205", "t": "Beta 1.14: Alert page lined up (build 205)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_beta_1.15_build206", "t": "Beta 1.15: Clean explosion (build 206)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_beta_1.16_build207", "t": "Beta 1.16: Shuffled visitors (build 207)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_beta_1.17_build208", "t": "Beta 1.17: Mute On card (build 208)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_build209", "t": "Build 209: Audit, fixes only", "w": "A signal during the WEAPONS CHECK card could wait up to 0.6 seconds.", "s": 0}, 
+ {"f": "SHIMRADAR_JET_build211", "t": "Build 211: Audit, with additions", "w": "Before the last check for beta 2.0.", "s": 0}, 
+ {"f": "SHIMRADAR_JET_beta_2.0_build212", "t": "Beta 2.0: The audit (build 212)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_beta_2.1_build213", "t": "Beta 2.1: A real shuffle (build 213)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_beta_2.2_build214", "t": "Beta 2.2: Self test turns (build 214)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_build215", "t": "Build 215: Snow on the peaks", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_build216", "t": "Build 216: Second review", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_beta_2.3_build217", "t": "Beta 2.3: Snow and second review (build 217)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_build218", "t": "Build 218: Mute screen fixed", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_build219", "t": "Build 219: Steadier jet", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_build220", "t": "Build 220: Marked spots once", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_beta_2.4_build221", "t": "Beta 2.4: The jet always leaves (build 221)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_build222", "t": "Build 222: Working number", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_build223", "t": "Build 223: Test of the extra storage", "w": "A test of the storage for a parked car, not a version to drive with.", "s": 1}, 
+ {"f": "SHIMRADAR_JET_build224", "t": "Build 224: New visitors on the old hills", "w": "It can freeze until the detector restarts itself, and there are no alerts during that time. Never drive with it. Fixed in beta 3.2.", "s": 1}, 
+ {"f": "SHIMRADAR_JET_beta_3.0_build225", "t": "Beta 3.0: Four horizons (build 225)", "w": "It can freeze until the detector restarts itself, and there are no alerts during that time. Never drive with it. Fixed in beta 3.2.", "s": 1}, 
+ {"f": "SHIMRADAR_JET_beta_3.1_build226", "t": "Beta 3.1: Airliner fixed (build 226)", "w": "It can freeze until the detector restarts itself, and there are no alerts during that time. Never drive with it. Fixed in beta 3.2.", "s": 1}, 
+ {"f": "SHIMRADAR_JET_beta_3.2_build227", "t": "Beta 3.2: The roadside (build 227)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_beta_3.3_build228", "t": "Beta 3.3: Smooth start (build 228)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_beta_3.4_build229", "t": "Beta 3.4: Street race fixed (build 229)", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_build230", "t": "Build 230: Memory test", "w": "A memory test for a parked car. Never drive with it.", "s": 1}, 
+ {"f": "SHIMRADAR_JET_beta_3.4_build231", "t": "Beta 3.4 again, build 231: The same with a higher number", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_beta_3.4_build232", "t": "Beta 3.4 again, build 232: From the first installer", "w": "", "s": 0}, 
+ {"f": "SHIMRADAR_JET_beta_3.5_build233", "t": "Beta 3.5: The last beta (build 233)", "w": "Some roadside things have the wrong colors.", "s": 0}, 
+ {"f": "SHIMRADAR_JET_beta_3.5_build234", "t": "Beta 3.5 again, build 234: From the installer", "w": "Some roadside things have the wrong colors.", "s": 0}, 
+ {"f": "SHIMRADAR_JET_build235", "t": "Build 235: Preview 1 of 1.0", "w": "A preview for the bench or a parked car, not for driving. Some roadside things have the wrong colors.", "s": 0}, 
+ {"f": "SHIMRADAR_JET_build236", "t": "Build 236: Preview 2 of 1.0", "w": "A preview for the bench or a parked car, not for driving. Some roadside things have the wrong colors.", "s": 0}, 
+ {"f": "SHIMRADAR_JET_build237", "t": "Build 237: Preview 3 of 1.0", "w": "A preview for the bench or a parked car, not for driving. Some roadside things have the wrong colors.", "s": 0}];
+const $ = id => document.getElementById(id); let stock = null, own = null;
+const say = (t, c) => { $('msg').className = 'msg ' + (c || ''); $('msg').textContent = t; };
+for (const x of LIST) $('pick').append(new Option(x.t, x.f));
+function show() { const x = LIST.find(x => x.f === $('pick').value); $('warn').hidden = !x.w; $('warn').textContent = x.w; $('warn').className = 'warn' + (x.s ? ' stop' : ''); $('go').className = x.s ? 'red' : ''; $('go').textContent = x.s ? 'Save the .bin anyway' : 'Save the .bin'; }
+const want = new URLSearchParams(location.search).get('file'); if (LIST.some(x => x.f === want)) $('pick').value = want; show();
+$('pick').onchange = () => { own = null; say(''); show(); };
+async function take(files) {
+  for (const f of files) try {
+    const b = new Uint8Array(await f.arrayBuffer());
+    if (b[0] === 31 && b[1] === 139) { const x = LIST.find(x => f.name.startsWith(x.f)); if (!x) throw Error('This part is not from this page, or it was renamed.'); $('pick').value = x.f; own = b; show(); say('Part loaded: ' + x.t + '.', 'good'); }
+    else { R7Rebuild.test(b); stock = b; $('dropn').textContent = f.name; $('dropt').textContent = 'Uniden’s 1.53 is ready'; say('This is the right file.', 'good'); }
+  } catch (e) { say(e.message, 'bad'); }
+}
+$('go').onclick = async () => {
+  if (!stock) return say('Choose Uniden’s file first.', 'bad'); if (!$('agree').checked) return say('Tick the box first.', 'bad');
+  const n = $('pick').value; say('Working…');
+  try {
+    let p = own; if (!p) { const r = await fetch('parts/' + n + '.r7part').catch(() => 0); if (!r || !r.ok) throw Error('This version couldn’t be loaded. Check your connection and try again.'); p = new Uint8Array(await r.arrayBuffer()); }
+    const out = R7Rebuild.build(stock, await R7Rebuild.unpack(p)), a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([out], { type: 'application/octet-stream' })); a.download = n + '_OLD_TEST_VERSION.bin'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+    say('Saved. The file was checked and is complete.', 'good');
+  } catch (e) { say(e.message, 'bad'); }
+};
+$('file').onchange = e => { take([...e.target.files]).then(() => { e.target.value = ''; }); };
+for (const t of ['dragover', 'dragleave', 'drop']) $('drop').addEventListener(t, e => { e.preventDefault(); $('drop').classList.toggle('over', t === 'dragover'); if (t === 'drop') take([...e.dataTransfer.files]); });
+</script>
+</body>
+</html>

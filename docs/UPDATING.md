@@ -10,6 +10,7 @@ The pages follow the finished versions of the theme.
 | `media/` | Filmed again when a version changes how something looks |
 | `installer/index.html` | A new page for every version, checked for Uniden code before it goes in |
 | [Releases](https://github.com/shimbimmy/uniden-r7-jet-firmware/releases) | One for every version from 1.0 on, with that version's installer. The betas are not there |
+| `docs/VERSION_HISTORY.md`, `history/` | When a version is finished: its entry, a moving picture, and our part of it. Linked from the changelog only |
 | `bench/index.html` | When the bench itself changes |
 | `firmware/`, `docs/BUILDING.md` | When a version is finished. The source here has to build the same theme, and the guide is tried on an empty computer |
 
@@ -35,6 +36,7 @@ GitHub adds two "Source code" files to every release by itself. They are a copy 
 ## Pictures and videos
 - **Only recordings of a real build** in the emulator. Say which build. A mockup must be labeled as one.
 - **Clips:** animated WebP without loss, 3 times the real size without smoothing, 20 pictures a second like the theme, best under 0.5 MB. The banner and `media/watch/` are GIFs. **Videos:** MP4 under 16 MB.
+- **`history/`:** `films/` are clips of each build, `originals/` pictures and videos made at the time, `parts/` our bytes of each version and nothing of Uniden's. `history/index.html` puts a part and Uniden's own 1.53 file together.
 - **No photos or videos of the owner's real detector.** Banner clips show LOOK AT THE ROAD.
 - GitHub does not play the videos in `media/video/` on its pages. Show a GIF from `media/watch/` and link the video only as a download (`?raw=true`).
 - `media/social-preview.png` is the picture for shared links, 1280 x 640. After changing it, upload it again in the repository's settings.

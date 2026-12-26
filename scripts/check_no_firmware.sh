@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Fails if a file that git tracks, or would add, looks like firmware.
-# media/ may hold bigger files, but only real pictures and videos.
+# media/ and the pictures in history/ may be bigger, but only real pictures and videos.
+# history/parts/ holds our own bytes of each version, so those stay small.
 set -euo pipefail
 cd "$(git rev-parse --show-toplevel)"
 bad=0
@@ -13,7 +14,7 @@ while IFS= read -r -d '' f; do
     */stock/*|*/ref/*|*/release/*) why="folder" ;;
   esac
   limit=3000000
-  if [ -z "$why" ] && [[ "$low" == media/* ]]; then
+  if [ -z "$why" ] && [[ "$low" =~ ^(media|history/(films|originals|thumbs))/ ]]; then
     limit=16000000
     head="$(head -c 12 "$f" | od -An -tx1 | tr -d ' \n')"
     case "$low:$head" in
@@ -21,6 +22,7 @@ while IFS= read -r -d '' f; do
       *) why="not a real picture or video" ;;
     esac
   fi
+  [[ "$low" != *.r7part ]] || limit=200000
   [ -n "$why" ] || [ "$(wc -c < "$f")" -le "$limit" ] || why="too large"
   [ -z "$why" ] || { echo "NOT ALLOWED ($why): $f"; bad=1; }
 done < <(git ls-files -z --cached --others --exclude-standard)

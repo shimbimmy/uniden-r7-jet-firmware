@@ -4,6 +4,8 @@
 
 **1.0 is the first public release.** Everything before it was a beta that only ran on the owner's own detector. Those keep their numbers, with "beta" in front.
 
+Every version with moving pictures, what it changed and a file to try it: **[version history](VERSION_HISTORY.md)**.
+
 ## How the numbers work
 
 | Change | Number | Example |
