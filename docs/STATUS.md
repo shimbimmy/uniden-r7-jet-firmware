@@ -8,7 +8,7 @@ _Last updated December 26, 2026._
 | --- | --- |
 | **Version 1.0** (build 238) | Finished. In the emulator, 133 of 137 tests ended clean and four could not run |
 | **1.0 on a real R7** | **Driven by the owner on December 25, 2026. It went great** |
-| **The installer** | Makes 1.0, as build 239. Tested in the emulator. Not on a real R7 yet |
+| **The installer** | Makes 1.0, as build 239. **Driven by the owner on December 25, 2026, with options of their own. Everything worked** |
 
 "Emulator" means the real firmware file running on an emulated R7 processor. It cannot prove how the detector behaves on the road. Only the owner's own report counts as tried on a real R7.
 
@@ -31,6 +31,7 @@ How fast alerts are next to Uniden's firmware is on the [performance page](PERFO
 ## What the owner's own R7 has shown
 | Version | Build | Result |
 | --- | --- | --- |
+| **1.0 from the installer** | 239 | **Driven, with real alerts. "Alerts were great, everything worked".** Options in that file: HUD color, start-up name, banner texts, fewer visitors, one fixed background and always day. The snow option and picking an area were not mentioned |
 | **1.0** | 238 | **Driven, "it was perfect".** Visitors behaved correctly and the horizons worked. Alerts were clear, mute and unmute worked, and so did a marked spot. The messages had the right background behind them |
 | beta 3.4 | 232 | Made with the first installer, the one without options. **Driven, works** |
 | Test build | 230 | Parked. Found 64 KB of working memory and chip ID 44209. No problem in 7 minutes, and unplugging and replugging went fine |
@@ -45,5 +46,4 @@ How fast alerts are next to Uniden's firmware is on the [performance page](PERFO
 | beta 1.4 | 195 | Driven. Leaned on straight roads |
 
 ## Next
-1. The owner loads a file from the installer on the R7 once.
-2. The owner tries going back to Uniden's file once, parked at home. This is a suggestion, not agreed yet. The steps are in [FLASHING.md](FLASHING.md).
+The owner tries going back to Uniden's file once, parked at home. This is a suggestion, not agreed yet. The steps are in [FLASHING.md](FLASHING.md).

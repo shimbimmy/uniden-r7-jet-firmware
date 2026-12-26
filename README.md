@@ -85,7 +85,7 @@ Done with the installer? Load the file you just saved into the [**bench**](https
 
 **[Open the bench](https://shimbimmy.github.io/uniden-r7-jet-firmware/bench/)** · [What it can do](docs/BENCH.md)
 
-> The owner has driven version 1.0 on a real R7. The installer's own files, with your options, were tested in the emulator only.
+> The owner has driven with a file from this installer on a real R7, with their own options and real alerts. [What was tried, and what was not](docs/INSTALLER.md#what-was-tested)
 
 ## Four horizons
 
@@ -289,7 +289,7 @@ Six HUD colors are in the [installer](docs/INSTALLER.md#hud-color). The colors o
 | --- | --- |
 | **Version 1.0** | Finished. 133 of 137 tests in the emulator ended clean, the other four could not run |
 | **On a real R7** | The owner has driven with 1.0, and it went great |
-| **The installer** | Makes 1.0 with your own options. Its files were tested in the emulator, but not on a real R7 yet |
+| **The installer** | Makes 1.0 with your own options. The owner has driven with a file from it, and everything worked |
 
 What was tested, and the known limits: [docs/STATUS.md](docs/STATUS.md).
 

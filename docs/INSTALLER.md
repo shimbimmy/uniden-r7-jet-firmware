@@ -10,7 +10,7 @@
 > **At your own risk.** This is a hobby project, not made, approved or supported by Uniden. Modified firmware can leave your R7 unusable, and the ways to rescue it or to go back are [**untested**](FLASHING.md#what-has-been-tried). It may affect the warranty. If losing the detector is not acceptable, do not flash.
 
 > [!NOTE]
-> **It makes version 1.0 (build 239).** The owner has driven 1.0 on a real R7 as build 238. This installer's own file is the same theme with your options. It was tested in the emulator only.
+> **It makes version 1.0 (build 239).** The owner has driven with a file from this installer on a real R7, with real alerts, and everything worked. [Which options were in it](#what-was-tested)
 
 **On this page:** [Use it](#use-it) · [Play around with it first](#play-around-with-it-first) · [Options](#options) · [Good to know](#good-to-know) · [What was tested](#what-was-tested) · [Risks](#risks)
 
@@ -80,6 +80,8 @@ The first text comes about half of the time. Leave all three empty and the plane
 
 36 boxes cover all 42 visitors, because six boxes hold a pair, such as falcon and eagle. At least 4 by day and 4 by night have to stay. What each one looks like is on the [visitors page](VISITORS.md).
 
+**Leaving some out does not change how often something passes by.** It stays about every 42 seconds. The ones you keep just come back sooner: with only four, you see the same one again after about 3 minutes.
+
 ### Build number
 Uniden's update tool skips a file whose number is not higher than the one on the detector. So when you change your mind later, type in the number the detector shows now.
 
@@ -95,9 +97,10 @@ _Clips on this page: version 1.0 (build 239) in the emulator, from files this in
 
 ## What was tested
 **On the real R7**
+- ✅ A file from this installer (build 239): the owner drove with it, got real alerts, and everything worked. It had another HUD color, start-up name and banner texts, fewer visitors, one fixed background and always day.
 - ✅ Version 1.0 itself (build 238): the owner drove with it and it went great.
 - ✅ Beta 3.4 (build 232), a file from an earlier installer without options: driven, works.
-- ❌ A file from this installer (build 239) and the options: not tried yet.
+- ❔ The snow option, and day and night by the area you pick: no report yet.
 
 **In the emulator**
 - Every option, 62 checks, all good.
