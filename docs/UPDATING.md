@@ -9,6 +9,7 @@ The pages follow the finished versions of the theme.
 | `README.md`, `WARNINGS.md`, `docs/` | When a version, feature, test result or rule changes |
 | `media/` | Filmed again when a version changes how something looks |
 | `installer/index.html` | A new page for every version, checked for Uniden code before it goes in |
+| [Releases](https://github.com/shimbimmy/uniden-r7-jet-firmware/releases) | One for every version from 1.0 on, with that version's installer. The betas are not there |
 | `bench/index.html` | When the bench itself changes |
 | `firmware/`, `docs/BUILDING.md` | When a version is finished. The source here has to build the same theme, and the guide is tried on an empty computer |
 
@@ -18,6 +19,18 @@ The pages follow the finished versions of the theme.
 3. Update [FEATURES.md](FEATURES.md) and the gallery if something new can be seen.
 4. Describe the theme as it is. No "new in" marks: what changed belongs in the changelog only.
 5. Run `bash scripts/check_no_firmware.sh`, pull, commit and push to `main`.
+6. Make its [release](#the-release).
+
+## The release
+Every version from 1.0 on has its own, so people can always get an older one again.
+
+1. Copy `installer/index.html` and name it after the version, such as `SHIMRADAR_installer_1.1.html`. **That is the only file to attach.** Never a `.bin`, Uniden's or a themed one.
+2. On GitHub, open **Releases**, **Draft a new release**. The tag is `v` and the version, such as `v1.1`, on the newest commit of `main`. The title is `SHIMRADAR JET 1.1`.
+3. In the text: what changed, what was tested in the emulator and what on a real R7, how to use the file, and the note about your own risk. The text of 1.0 is a good start.
+4. Attach the file, tick **Set as the latest release** and publish.
+5. Download the file from the release, open it and make a themed file with it. It has to be the same as the one from the web page.
+
+GitHub adds two "Source code" files to every release by itself. They are a copy of this repository, so `check_no_firmware.sh` covers them.
 
 ## Pictures and videos
 - **Only recordings of a real build** in the emulator. Say which build. A mockup must be labeled as one.

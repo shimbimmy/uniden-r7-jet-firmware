@@ -3,7 +3,7 @@
 This is the home of the SHIMRADAR JET theme for the Uniden R7. Use they/them for the owner.
 
 - Never commit firmware: no `.bin`, nothing cut out of stock, no design kit files. Run `bash scripts/check_no_firmware.sh` before every push.
-- Never create a release with a firmware file. Settings of the repository are the owner's.
+- Every version from 1.0 on gets a release (owner, December 26, 2026), with only its installer page attached. The steps are in `docs/UPDATING.md`. No betas. Never create a release with a firmware file. Settings of the repository are the owner's.
 - `firmware/` is made by an export script from the source of a finished build, so do not edit it here. Nothing of Uniden's in it. `docs/BUILDING.md` belongs to it.
 - When the version, a feature, a test result or a rule changes, update the matching page in the same turn and push to `main`. Pull first. Never force-push. The steps are in `docs/UPDATING.md`.
 - The finished build is 1.0, the first public release. Versions before it are betas, such as beta 3.5 (build 233). A small update is +0.1. The rules are at the top of `docs/CHANGELOG.md`.

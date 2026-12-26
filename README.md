@@ -50,7 +50,7 @@ Longer versions to download, because GitHub can't play them here: [tour](media/v
 
 The [**installer**](https://shimbimmy.github.io/uniden-r7-jet-firmware/installer/) is a web page. Drop in Uniden's own file, pick your options, watch the preview and save the themed file. It all happens in your browser, and nothing is uploaded.
 
-**[Open the installer](https://shimbimmy.github.io/uniden-r7-jet-firmware/installer/)** · [How to use it](docs/INSTALLER.md)
+**[Open the installer](https://shimbimmy.github.io/uniden-r7-jet-firmware/installer/)** · [How to use it](docs/INSTALLER.md) · [Every version, to download](https://github.com/shimbimmy/uniden-r7-jet-firmware/releases)
 
 > [!CAUTION]
 > **At your own risk.** This is not made, approved or supported by Uniden. Putting modified firmware on your R7 can break it, and the way to rescue one that no longer starts [has not been tested](docs/FLASHING.md#what-has-been-tried). It may also affect the warranty. If you can't afford to lose the detector, enjoy the pictures and the [bench](docs/BENCH.md) instead.
@@ -305,7 +305,7 @@ What was tested, and the known limits: [docs/STATUS.md](docs/STATUS.md).
 | [PERFORMANCE](docs/PERFORMANCE.md) | Alert speed, beeps, drawing speed, memory and how it is tested |
 | [FEATURES](docs/FEATURES.md) | Everything the theme does |
 | [STATUS](docs/STATUS.md) | What was tested, where, and the known limits |
-| [CHANGELOG](docs/CHANGELOG.md) | Version numbers and the history of the betas |
+| [CHANGELOG](docs/CHANGELOG.md) · [Releases](https://github.com/shimbimmy/uniden-r7-jet-firmware/releases) | Version numbers and the history of the betas · the installer of each version |
 | [WARNINGS](WARNINGS.md) · [FLASHING](docs/FLASHING.md) | Read before putting anything on a detector: flashing, going back and recovery |
 | [BENCH](docs/BENCH.md) | An R7 in your browser: try a file before it goes on a detector |
 | [BUILDING](docs/BUILDING.md) | The source code: build it, change it, test it |
