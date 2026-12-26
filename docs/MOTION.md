@@ -4,7 +4,7 @@
 
 The scanning screen is not a loop. It takes your speed, direction and altitude from the GPS and flies along.
 
-> Filmed from build 237 running in the emulator, at the 20 pictures a second the theme really draws. The colors of the real screen look a little different.
+> Filmed from version 1.0 (build 238) running in the emulator, at the 20 pictures a second the theme really draws. The colors of the real screen look a little different.
 
 <img src="../media/moves/a-short-drive.webp" alt="A short drive: starting, a turn, faster and uphill, and a stop" width="100%">
 

@@ -6,7 +6,7 @@ One of four is picked by chance every time the detector starts. It stays until y
 
 The big landmark comes round about once a minute at 62 mph. The light follows the real time and date.
 
-> Filmed from build 237 running in the emulator, at the 20 pictures a second the theme really draws. The colors of the real screen look a little different.
+> Filmed from version 1.0 (build 238) running in the emulator, at the 20 pictures a second the theme really draws. The colors of the real screen look a little different.
 
 ![Every horizon by day, at sunset and at night](../media/horizons-poster.png)
 

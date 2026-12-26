@@ -4,7 +4,7 @@ This is the home of the SHIMRADAR JET theme for the Uniden R7. Use they/them for
 
 - Never commit firmware: no `.bin`, nothing cut out of stock, no design kit files. Run `bash scripts/check_no_firmware.sh` before every push.
 - Only the owner changes who can see the repository or turns on GitHub Pages. Never create a release with a firmware file.
-- **Source code hold (owner, December 25, 2026):** do not copy or push the theme's source yet. The owner wants it in (December 25, 2026), but from the finished 1.0, build 238 or higher, and cleaned first: no personal texts, places or notes. After that, `firmware/` is a copy made by `scripts/sync_firmware.sh`; do not edit it here.
+- `firmware/` is a clean copy of the firmware chat's source of a finished build. **No personal texts, places or notes in it**, and nothing of Uniden's. It is made by the export script in the project files (`github-page-tools/source-export/`), so do not edit it here. `docs/BUILDING.md` belongs to it.
 - When a chat changes the version, a feature, a test result or a rule, update the matching page in the same turn and push to `main`. Pull first; other chats push here too. Never force-push. The steps are in `docs/UPDATING.md`.
 - The finished build is 1.0, the first public release. Versions before it are betas, such as beta 3.5 (build 233). A small update is +0.1. The rules are at the top of `docs/CHANGELOG.md`.
 - Pages describe the theme as it is: no "new in 1.1", no "coming" (owner, December 25, 2026). What changed goes in the changelog only.

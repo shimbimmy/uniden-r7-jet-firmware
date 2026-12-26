@@ -75,7 +75,7 @@ Many are solid 3D models. They leave trails, light up the road, reflect in it an
 - A GPS search screen and cards for GPS found and lost.
 
 ## Make it yours
-The [installer](INSTALLER.md) changes eight things without touching the code: HUD color, start-up name, banner texts, background, sky, snow, visitors and build number.
+The [installer](INSTALLER.md) changes eight things without touching the code: HUD color, start-up name, banner texts, background, sky, snow, visitors and build number. For anything else there is the [source code](BUILDING.md).
 
 ## Kept as Uniden made it
 - Every beep, voice and volume step.
@@ -85,4 +85,4 @@ The [installer](INSTALLER.md) changes eight things without touching the code: HU
 ## Under the hood
 - About 20 pictures a second. All the numbers are in [PERFORMANCE.md](PERFORMANCE.md).
 - The picture shifts slightly over time to protect the OLED from burn-in.
-- The extra memory is checked at every start. If it is damaged, the theme falls back to the plain hills and the older visitors, and alerts keep working.
+- The extra memory is checked at every start. If it is damaged, the theme falls back to plain hills and leaves some visitors out, and alerts keep working.

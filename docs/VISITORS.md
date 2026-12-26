@@ -10,7 +10,7 @@ Something passes by about every 42 seconds and stays for up to 18. About one tur
 - **An alert ends them at once.** So does a menu or a button card.
 - **They light up the scene.** Headlights, fire, meteors and the black hole shine on the road and the hills, cars and saucers leave trails, and hot engines make the air shimmer.
 
-> Filmed from build 237 running in the emulator, at the 20 pictures a second the theme really draws. The colors of the real screen look a little different.
+> Filmed from version 1.0 (build 238) running in the emulator, at the 20 pictures a second the theme really draws. The colors of the real screen look a little different.
 
 <img src="../media/visitors-poster.png" alt="The visitors" width="100%">
 

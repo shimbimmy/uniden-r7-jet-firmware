@@ -8,7 +8,7 @@
 | `media/` | Filmed again from the new build | When a version changes how something looks |
 | `installer/index.html` | Handed over by the firmware chat, finished and tested. Check it for Uniden code before adding it | When a new version is ready for the installer |
 | `bench/index.html` | One page made from the firmware chat's bench, without personal banner texts. Check it for Uniden code before adding it | When the firmware chat changes its bench |
-| `firmware/` | Copied with `scripts/sync_firmware.sh` | **On hold** until the finished 1.0 |
+| `firmware/`, `docs/BUILDING.md` | A clean copy of the firmware chat's source, without personal texts and places. Made by a script, not edited here. The copy has to build the same theme as the finished build, and the guide is tried on an empty computer | When a new version is finished |
 
 GitHub does not see the chats. A change shows up here only after one of these updates runs.
 
@@ -31,7 +31,7 @@ GitHub does not see the chats. A change shows up here only after one of these up
 The installer and the bench are opened through GitHub Pages: [https://shimbimmy.github.io/uniden-r7-jet-firmware/installer/](https://shimbimmy.github.io/uniden-r7-jet-firmware/installer/) and [https://shimbimmy.github.io/uniden-r7-jet-firmware/bench/](https://shimbimmy.github.io/uniden-r7-jet-firmware/bench/). Pages serves the files of `main` as they are, so a push updates them after a minute or two. `index.html` in the main folder is the small start page, and `.nojekyll` keeps GitHub from rebuilding anything.
 
 ## Going public
-Only the owner does this. The links to the installer and the bench do not open before step 2. Before that, 1.0 has to pass its test round, and the older installer files come out of the history, after a private backup.
+Only the owner does this. The links to the installer and the bench do not open before step 2.
 1. **Settings**, **General**, at the bottom: **Change repository visibility**, **Public**.
 2. **Settings**, **Pages**: under **Branch** choose `main` and `/ (root)`, then **Save**.
 3. **Settings**, **General**, **Social preview**, **Edit**: upload `media/social-preview.png`.

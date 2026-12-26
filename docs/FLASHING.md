@@ -7,7 +7,7 @@
 
 **On this page:** [Before](#before-you-start) · [Flash](#flash-a-new-version) · [Check](#check-it-while-parked) · [Go back](#go-back-to-an-older-version-or-to-unidens) · [It will not start](#if-the-detector-does-not-start) · [Tool problems](#if-the-tool-does-not-see-the-detector)
 
-You make your own file from Uniden's own file with the [installer](INSTALLER.md).
+You make your own file from Uniden's own file with the [installer](INSTALLER.md), or [build it from the source](BUILDING.md).
 
 ## What has been tried
 The owner has flashed many builds on their own R7, so flashing itself works. Which buttons they used was never written down. The steps below come from [Uniden's guide](https://support.uniden.com/support/solutions/articles/153000192832-updating-an-r-series-radar-detector) and from the flashing page of [r7-theme-kit](https://github.com/Pubbb/r7-theme-kit/blob/main/docs/FLASHING.md), another project for the same detector.
@@ -61,7 +61,7 @@ If your settings are gone afterwards, open the saved file in **User Setting** an
 - turns go the wrong way or come late
 - GPS gets lost in the open
 
-Write down what happened, with the time and speed. It decides what [STATUS.md](STATUS.md) may claim.
+Write down what happened, with the time and speed, and put it in a [bug report](../../../issues/new?template=bug_report.yml).
 
 ## Go back to an older version, or to Uniden's
 > **Untested.** The owner has never done this on their R7. Do it at home the first time, parked, and not when you need the detector that day.

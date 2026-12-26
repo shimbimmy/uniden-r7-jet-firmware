@@ -4,7 +4,7 @@
 
 **Alerts come first.** Any signal cuts off the start-up film, the self test, a visitor or a card at once. If looks and alerts ever compete, alerts win.
 
-> Filmed from build 237 running in the emulator, at the 20 pictures a second the theme really draws. The colors of the real screen look a little different.
+> Filmed from version 1.0 (build 238) running in the emulator, at the 20 pictures a second the theme really draws. The colors of the real screen look a little different.
 
 <img src="../media/watch/alerts.gif" alt="Radar, laser, camera and speed alerts" width="100%">
 

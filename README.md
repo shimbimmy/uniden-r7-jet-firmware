@@ -9,7 +9,7 @@
 <img src="media/badges/version.svg" alt="version: 1.0">
 <img src="media/badges/build.svg" alt="build: 238">
 <img src="media/badges/base.svg" alt="based on: stock 153.150.127">
-<img src="media/badges/tested.svg" alt="1.0: in final testing">
+<img src="media/badges/tested.svg" alt="1.0: driven on a real R7">
 <img src="media/badges/unofficial.svg" alt="unofficial: not by Uniden">
 
 [**Installer**](docs/INSTALLER.md) · [**Horizons**](docs/HORIZONS.md) · [**Visitors**](docs/VISITORS.md) · [**It moves with you**](docs/MOTION.md) · [**Alerts and screens**](docs/ALERTS.md) · [**Roadside**](docs/ROADSIDE.md) · [**All features**](docs/FEATURES.md) · [**Performance**](docs/PERFORMANCE.md) · [**Questions**](#questions) · [**Warnings**](WARNINGS.md)
@@ -85,7 +85,7 @@ Done with the installer? Load the file you just saved into the [**bench**](https
 
 **[Open the bench](https://shimbimmy.github.io/uniden-r7-jet-firmware/bench/)** · [What it can do](docs/BENCH.md)
 
-> The installer makes version 1.0. That version and the options were tested in the emulator only, not on a real R7 yet.
+> The owner has driven version 1.0 on a real R7. The installer's own files, with your options, were tested in the emulator only.
 
 ## Four horizons
 
@@ -194,14 +194,17 @@ The round scope in the middle says where the signal is and how strong it is:
 
 ## Built for speed
 
-| | Uniden's firmware | SHIMRADAR JET |
-| --- | --- | --- |
-| Signal to first beep | 1 ms | under 1 ms |
-| Signal to alert on the screen | 13 ms | 20 ms |
-| Beeps on a steady signal | 100% | 98 to 100% |
-| Pictures a second | about 12 | about 20 |
+| | |
+| --- | --- |
+| **First beep, one signal** | Within 1 ms of Uniden's own firmware, in 201 simulated drives |
+| **First alert picture starts** | Within 1 ms of Uniden's, in the same drives |
+| **Whole alert picture on the screen** | 21 to 22 ms, Uniden's 13 to 14 |
+| **Beeps on a steady signal** | The same number as Uniden's |
+| **Pictures a second** | About 20, Uniden's about 12 |
 
-Measured from the home screen in the emulator, not on a real R7. These are numbers of a beta. They are measured again on the finished 1.0. With several signals at once, the first beep can be up to 92 ms behind Uniden's. [**All the numbers →**](docs/PERFORMANCE.md)
+**Two exceptions.** When two signals come in the same instant, the first beep can be later: by 5 to 61 ms in 2 of 16 simulated drives, depending on how fast the GPS chip answers. Camera and speed warnings start up to 21 ms later. 1 ms is a thousandth of a second.
+
+All of it was measured on 1.0 in the emulator, not on a real R7. [**All the numbers →**](docs/PERFORMANCE.md)
 
 ## Features at a glance
 
@@ -229,13 +232,19 @@ The complete list is in [docs/FEATURES.md](docs/FEATURES.md).
 <details>
 <summary><b>Does it slow down the alerts?</b></summary>
 
-Alerts always come first: any signal cuts off whatever is on the screen, and the beep does not wait for the picture. What decides that something is a signal is still Uniden's own code. The numbers so far are [above](#built-for-speed), from the emulator. The final ones are measured on the finished 1.0.
+Alerts always come first: any signal cuts off whatever is on the screen, and the beep does not wait for the picture. What decides that something is a signal is still Uniden's own code. With one signal, the first beep came within 1 ms of Uniden's in the emulator. There are two exceptions, and they are [above](#built-for-speed).
 </details>
 
 <details>
 <summary><b>Isn't it distracting?</b></summary>
 
 It moves more than the normal screen, so that is for you to judge. Your speed stays big and in the same spot, and an alert clears everything else away. If you want it calmer, leave visitors out in the [installer](docs/INSTALLER.md#visitors), drop the banner plane or turn off the snow. Your eyes belong on the road.
+</details>
+
+<details>
+<summary><b>Why did the fireball come twice?</b></summary>
+
+It is meant to: one fireball visit shows two of them. An alert does not start a visitor over, it only pauses it. So the second one can also come after an alert.
 </details>
 
 <details>
@@ -278,9 +287,9 @@ Six HUD colors are in the [installer](docs/INSTALLER.md#hud-color). The colors o
 
 | | |
 | --- | --- |
-| **Version 1.0** | In its final round of tests in the emulator. After that it goes on a real R7 |
-| **On a real R7** | The owner has driven with betas, most recently beta 3.4, and it works. 1.0 has not been on a real R7 yet |
-| **The installer** | Makes 1.0. If the last tests find something, a new one replaces it |
+| **Version 1.0** | Finished. 133 of 137 tests in the emulator ended clean, the other four could not run |
+| **On a real R7** | The owner has driven with 1.0, and it went great |
+| **The installer** | Makes 1.0 with your own options. Its files were tested in the emulator, but not on a real R7 yet |
 
 What was tested, and the known limits: [docs/STATUS.md](docs/STATUS.md).
 
@@ -297,11 +306,13 @@ What was tested, and the known limits: [docs/STATUS.md](docs/STATUS.md).
 | [CHANGELOG](docs/CHANGELOG.md) | Version numbers and the history of the betas |
 | [WARNINGS](WARNINGS.md) · [FLASHING](docs/FLASHING.md) | Read before putting anything on a detector: flashing, going back and recovery |
 | [BENCH](docs/BENCH.md) | An R7 in your browser: try a file before it goes on a detector |
+| [BUILDING](docs/BUILDING.md) | The source code: build it, change it, test it |
 | [HARDWARE](docs/HARDWARE.md) | Screen, memory and time limits |
 | [DECISIONS](docs/DECISIONS.md) | The owner's design and safety rules |
 | [UPDATING](docs/UPDATING.md) | How this page stays up to date |
 
-The theme's source code is not here yet. It comes with the finished 1.0, together with a build guide, so that you can change and fix things yourself.
+## Change it yourself
+The theme's source is in [`firmware/`](firmware/README.md). [**BUILDING**](docs/BUILDING.md) shows how to turn it into a file, make a first change and test it. You need Ubuntu (or WSL on Windows) and Uniden's own file. If you only want another name, color or other visitors, the [installer](docs/INSTALLER.md) is easier.
 
 ## Something wrong?
 [Fill in the bug report](../../issues/new?template=bug_report.yml). It asks for your theme version, what you saw and how to make it happen again. **Never attach a firmware file**, Uniden's or a themed one.

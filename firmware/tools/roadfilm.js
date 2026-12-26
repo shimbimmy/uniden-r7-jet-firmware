@@ -1,0 +1,13 @@
+// roadfilm.js BENCH FW THING day|sunset|night OUT.raw : one thing beside the road comes closer and passes. THING: its number or name in road.h ("deer", "log cabin")
+// env SIDE=1 right, 0 left. SPD mph. LEAN -46..46. SNOW=940 thick snow. STOP=300: stand still when it is that far away (64 near to 3000 far). N: pictures. BG=0-3: background for things that stand anywhere
+const fs=require('fs'),vm=require('vm'),path=require('path');const [,,B,FW,TH,ND,OUT]=process.argv,E=process.env;
+const H=fs.readFileSync(path.join(__dirname,'../theme/road.h'),'utf8'), names={}; for(const m of H.matchAll(/#define RD_(\w+) (\d+)/g)) names[m[1]]=+m[2];
+const id=/^\d+$/.test(TH)?+TH:names[TH.toUpperCase().replace(/ /g,'_')], set=JSON.parse('['+H.match(/rd_set\[5\]\[8\]=\{(.*?)\};/)[1].replace(/\{/g,'[').replace(/\}/g,']')+']'), cnt=JSON.parse('['+H.match(/rd_n\[5\]=\{(.*?)\}/)[1]+']');
+const u=x=>x>>>0, mul=(a,b)=>u(Math.imul(a,b)), PL=names.CRASHED_PLANE, DT=names.DEAD_TREE;
+const what=(bg,S,N)=>{let h=u(mul(N,0x9E3779B1)+mul(S,0x85EBCA6B));h=u(h^h>>>15);h=mul(h,0x2C1B3C6D);h=u(h^h>>>13);let p=bg;if(!(h>>>9&3))p=4;let j=(mul(N,0x9E37)+S*77&0xffff)*cnt[p]>>16,i=set[p][j];const side=((N^S)&1)^(u(mul(N>>1,0x9E3779B1)+mul(S,0x1234567))>>>27&1);if(i===PL&&h>>>11&1)i=DT;return [i,side,2048*0+(h>>>4&511)]};
+let bg=set.findIndex(s=>s.includes(id)); if(bg===4||E.BG)bg=+(E.BG||0); const side=+(E.SIDE||1); let S,N,J; out: for(S=1;S<256;S++)for(N=8;N<24;N++){const r=what(bg,S,N);if(r[0]===id&&r[1]===side){J=r[2];break out}} if(S>255){console.log('not found');process.exit(1)}
+const ctx=vm.createContext({atob,performance,WebAssembly,console,module:{}});vm.runInContext(fs.readFileSync(path.join(B,'cpu.js'),'utf8')+fs.readFileSync(path.join(B,'engine.js'),'utf8')+';globalThis.R7=R7',ctx);const R7=ctx.R7;
+(async()=>{const b=await R7.Bench.make();b.load(R7.parse(new Uint8Array(fs.readFileSync(FW))));Object.assign(b.s,{min:{day:780,sunset:980,night:1290}[ND],speed:+(E.SPD||62),alt:846,deg:45,exact:true,m:12});b.play('live');b.step(13000);const o=[];
+const at=N*2048+J+64, go=i=>Math.max(at-3000+Math.round(i*(E.SPD||62)*.875),0), P=0x20001fd0; let sw=0;
+for(let i=0;i<+(E.N||70);i++){sw=Math.min(go(i),E.STOP?at-E.STOP:1e9);b.w8(0x20001f02,128|bg<<4);b.w8(0x20001fc4,96);b.w16(0x20001f04,(E.SNOW?+E.SNOW:3600)+i);b.w16(0x20001f06,sw&65535);b.w8(P+9,S);b.w8(P+10,sw>>11&31);b.w8(P+11,0);if(E.LEAN)b.w8(0x20001fdc,+E.LEAN&255,+E.LEAN&255);b.step(50);if(b.err){console.log('ERR',i,JSON.stringify(b.err));process.exit(1)}o.push(Buffer.from(new Uint8Array(b.shown.buffer).slice()))}
+fs.writeFileSync(OUT,Buffer.concat(o));console.log(OUT,'thing',id,'shuffle',S,'place',N,o.length,'pictures')})();

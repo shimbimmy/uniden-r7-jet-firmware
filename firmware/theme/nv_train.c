@@ -1,0 +1,15 @@
+/* ------------------------------------------------------------------ trains, by night. approved mockup of Dec 25, 2026. 26 cars of 17 dots, 11 rows high, in the order they always had: freight (box, container, tank and open cars) or passenger. ex&1: to the right. only with the extra memory */
+#include "train.h"
+/* one dot of the train. j: its row, 0 the roof, which is in the row of the horizon */
+HF void t_one(int x,int j,int c){ if((unsigned)x<CW) cp(x,CHZ[x]+j,c); }
+/* n columns of a car or engine from tr_row[o] on, its wheels (wh: a bit where one begins). m: the colours. mirrored if the nose is to the left */
+HF void t_car(int x,const u8*q,int n,int fl,const u8*m,u32 wh,int T){ look(); for(int i=0;i<n;i++){ int X=x+(fl?i:n-1-i); u32 c=tr_col[q[i]]; for(int j=0;j<8;j++,c>>=4) if(c&15) t_one(X,j,m[c&15]); t_one(x+i,8,E1); if(wh>>i&1) for(int j=0;j<3;j++){ t_one(x+i+j,9,j==1?E5:T&2?E3:E1); if(j==1){ t_one(x+i+1,8,T&2?E1:E3); t_one(x+i+1,10,T&2?E1:E3); } } } }
+HF void c_train(World*w){ HI_ static const u8 wt_[4]={STEEL,E5,T1,WHT}, cc[8][4]={{RD3,GD2,CARG1,GD1},{WA0,CYD,WA1,GB1},{CB1,B2,CB0,B1},{GF2,CC1,CC4,CC3},{HC4,GF1,GF0,F2},{G4,G3,G2,GE1},{E3,STEEL,T2,E5},{GC2,PRP,GC1,GC0}}, hv[8]={F2,RED,CY,F1,B0,F2,CY,RED};
+  int u=w->eu, ex=w->ex, fl=ex&1, g=fl?1:-1, ps=(ex>>2&3)==1, X=fl?u*2-88:264-u*2, nose=fl?X+23:X, T=w->t; u8 m[16]={0,0,0,0,0,E3,E4,E5,T1,E1,HC3,HC5,hv[ps?1+(ex>>4&3):ex>>4&7],T1,CY,CYD};
+  for(int x=0;x<CW;x++){ if(!(x&15)) look(); int e=(x-nose)*g; if((x*7&15)*2<ends(u)){ t_one(x,11,E3); if(!(x+T*3&3)) t_one(x,12,E2); }
+    if(e>0&&e<74) for(int j=3;j<18;j++){ int y=CHZ[x]+j, a=ab(j*8-86-e/6), k=j>5?(74-e)*4-a*9+(e<5?e*30-150:0):0, z=clv(k,by(x,y)); if(z>0) cp(x,y,z>3?HC3:z>2?F1:LT+z); else if(by(x,y)*(9+e/2)<(74-e)*2-ab(j*8-48-e/4)*3) cp(x,y,e<26?HC5:HLT); }          /* the headlight: on the rails and the ground, and a thin beam in the air */
+    int q=(x-X-(fl?-1:4)&3)<2&&(ps?e<0&&e>-466:e<-7&&e>-13); if(q) for(int j=11;j<19;j++){ int a=x-g*(j-9)*3/8, y=CHZ[clampi(a,0,CW-1)]+j; if((unsigned)a<CW&&(unsigned)y<CH){ int z=clv((19-j)*30,by(a,y)); if(z>0) CV[y*CW+a]=LT-1+z; } } }          /* window light slides over the ground beside the train */
+  for(int k=0;k<26;k++){ int x=X+(fl?-17:24)-g*k*17, h=noise[(k*29+ex*5)&255], n=(h>>1)%5; if(x>=CW||x+17<0)continue; *(u32*)(m+1)=*(const u32*)(ps?wt_:cc[h>>4&7]); if(n==2) *(u32*)(m+5)=*(const u32*)cc[(h>>4)+3&7]; t_one(x+16,7,E1); t_one(x-1,7,E1); t_car(x,tr_row+(ps?4:n>1?n-1:0)*16,16,1,m,2050,T); *(u32*)(m+5)=E3|E4<<8|E5<<16|T1<<24;
+    if(k==25&&T&8){ int z=clampi(fl?x:x+15,0,CW-1); t_one(z,4,RED); c_lamp(z*16+8,(CHZ[z]+4)*16+8,90,160,RED,RDD); } }
+  if(X<-30||X>180)return; *(u32*)(m+1)=*(const u32*)wt_; t_car(X,tr_row+(ps?104:80),24,fl,m,ps?0x88044:0x222222,T); { int x=clampi(nose,0,CW-1); c_lamp(nose*16+8,(CHZ[x]+(ps?5:4))*16,80,200,WHT,HC3); cp(nose-g,CHZ[x]+(ps?4:3),WHT); }
+  if(!ps){ c_nosmoke(); for(int j=0;j<16;j++){ int x=X*16+(fl?96:288)-g*j*42; c_puff(x,hzn(x)-16-j*9-nz(j*34+u*2)/6,26+j*5,150-j*9); } c_smoke(STEEL,T3,E2,u,240,99); } }

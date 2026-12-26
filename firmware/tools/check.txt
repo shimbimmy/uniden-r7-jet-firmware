@@ -1,0 +1,15 @@
+duel1|tools|python3 duel.py single 0 12
+duel2|tools|python3 duel.py single 1 12 automute
+duel3|tools|python3 duel.py multi 201 16
+duel4|tools|python3 duel.py gps 203 8
+sense|tools|for s in 100 101 102; do python3 sense.py ours $s 200 $O || exit 1; done
+midalert|tools|node midalert.js $FW 6
+midbeep|tools|python3 midbeep.py $H 0 2 100
+restart|tools|node restart.js $FW
+highguard|tools|node highguard.js $FW
+setup|tools|node setup.js $FW 5
+statecheck|theme|python3 ../tools/statecheck.py 1000
+time_home|tools|node screentime.js $FW 0 9
+time_night|tools|node screentime.js $FW 1 9
+time_alerts|tools|node screentime.js $FW 2 9
+time_other|tools|node screentime.js $FW 3 9

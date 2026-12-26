@@ -21,7 +21,7 @@ body:
     attributes:
       label: Theme version
       description: The name of the file you flashed, or the number the detector shows.
-      placeholder: "1.0, build 238"
+      placeholder: "1.0, build 239"
     validations:
       required: true
   - type: dropdown

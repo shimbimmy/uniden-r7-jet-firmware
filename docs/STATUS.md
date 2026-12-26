@@ -2,22 +2,27 @@
 
 [← Back to the front page](../README.md)
 
-_Last updated December 25, 2026._
+_Last updated December 26, 2026._
 
 | | |
 | --- | --- |
-| **Version 1.0** (build 238) | Finished, and going through its full test round in the emulator. If a test finds something, the build number goes up |
-| **1.0 on a real R7** | Not yet |
-| **The installer** | Makes 1.0, as build 239. If a test changes the build, a new installer replaces it |
-| **Last driven on a real R7** | Beta 3.4 (build 232). It works |
+| **Version 1.0** (build 238) | Finished. In the emulator, 133 of 137 tests ended clean and four could not run |
+| **1.0 on a real R7** | **Driven by the owner on December 25, 2026. It went great** |
+| **The installer** | Makes 1.0, as build 239. Tested in the emulator. Not on a real R7 yet |
 
 "Emulator" means the real firmware file running on an emulated R7 processor. It cannot prove how the detector behaves on the road. Only the owner's own report counts as tried on a real R7.
 
-What was tested on each beta is in the [changelog](CHANGELOG.md#what-was-tested-on-the-betas).
+## Tested in the emulator
+The full round on 1.0 was 137 tests.
+- **133 ended clean.** No crash, freeze, restart or missed alert was found.
+- **4 could not run.** They compare the look of the black hole, shark fin, sandstorm and stampede with older recordings that no longer exist. They would have shown a change in how those four look. They do not test alerts. The tests for speed, crashes and making way for a signal did cover those four visitors.
+
+How fast alerts are next to Uniden's firmware is on the [performance page](PERFORMANCE.md). What was tested on each beta is in the [changelog](CHANGELOG.md#what-was-tested-on-the-betas).
 
 ## Known limits
-- **The busiest scenes can miss a beat.** A picture is due every 50 ms. In the police chase, street race, black hole, jet formation and rocket launch some take 53 to 56, and up to 69 for a moment after an alert while the jet flies off. You would see a picture come late. Alerts still cut in at once.
-- **Wrong colors beside the road in beta 3.5 (builds 233 to 237).** The log cabin has a purple roof, the radio tower's red lamps are missing, and the water tower turns white and red at sunset. It changes nothing about alerts. Fixed in 1.0. Most clips on these pages still show it, until they are filmed again.
+- **Two signals at the same instant can beep late.** In 2 of 16 simulated drives the first beep came 5 to 61 ms after Uniden's. It depends on how fast the GPS chip answers, and nobody has measured that on a real R7. [More](PERFORMANCE.md#two-signals-at-the-same-instant)
+- **Camera and speed warnings** start up to 21 ms after Uniden's.
+- **The busiest scenes can miss a beat.** A picture is due every 50 ms. In the police chase, street race, black hole, jet formation and rocket launch the slowest take 50 to 56, and up to 69 for a moment after an alert while the jet flies off. You would see a picture come late. Alerts still cut in at once.
 - A sharp S bend can still announce a marked spot twice.
 - After you press MARK, new signals wait about 3.6 seconds. Uniden's firmware waits about 3.3.
 - On a road that runs right between two compass directions, the ground can lean although you drive straight. The owner chose to leave turning alone.
@@ -26,6 +31,7 @@ What was tested on each beta is in the [changelog](CHANGELOG.md#what-was-tested-
 ## What the owner's own R7 has shown
 | Version | Build | Result |
 | --- | --- | --- |
+| **1.0** | 238 | **Driven, "it was perfect".** Visitors behaved correctly and the horizons worked. Alerts were clear, mute and unmute worked, and so did a marked spot. The messages had the right background behind them |
 | beta 3.4 | 232 | Made with the first installer, the one without options. **Driven, works.** No details yet |
 | Test build | 230 | Parked. Found 64 KB of working memory and chip ID 44209. No problem in 7 minutes, and unplugging and replugging went fine |
 | Test build | 223 | Extra memory reported HIGH OK through several restarts and power cuts |
@@ -39,7 +45,5 @@ What was tested on each beta is in the [changelog](CHANGELOG.md#what-was-tested-
 | beta 1.4 | 195 | Driven. Leaned on straight roads |
 
 ## Next
-1. 1.0 finishes its test round. Then the owner takes it for a drive.
-2. Speed and alert numbers of 1.0 go on the [performance page](PERFORMANCE.md), and the clips with roadside things are filmed again.
-3. The source code is added here, with a build guide.
-4. The owner tries going back to Uniden's file once, parked at home. This is a suggestion, not agreed yet. The steps are in [FLASHING.md](FLASHING.md).
+1. The owner loads a file from the installer on the R7 once.
+2. The owner tries going back to Uniden's file once, parked at home. This is a suggestion, not agreed yet. The steps are in [FLASHING.md](FLASHING.md).

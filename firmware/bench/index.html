@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>R7 firmware bench</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root,:root[data-theme]{color-scheme:dark;--dash:#64191c;--dash2:#4a1013;--bg:#1a1312;--card:#271d1b;--line:#46332f;--ink:#fbf1e4;--dim:#cbb5a6;--cream:#f8e9d2;--dark:#241614;--hot:#ff5a36}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:260px}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.45 system-ui,sans-serif;overflow-x:clip}
+h1,h2,p{margin:0}button,input,select{font:inherit;color:inherit}[hidden]{display:none!important}
+.wrap{max-width:900px;margin:0 auto;padding-inline:16px}
+button{min-height:44px;padding:8px 15px;border:1px solid var(--line);border-radius:9px;background:var(--card);cursor:pointer}
+button[aria-pressed=true],button.go{background:var(--cream);color:var(--dark);border-color:var(--cream);font-weight:600}
+button:disabled{opacity:.45;cursor:default}:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+select,input[type=number],input[type=date],input[type=text]{min-height:44px;width:100%;padding:8px 11px;border:1px solid var(--line);border-radius:9px;background:var(--dark);font-size:16px}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--hot)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#stage{position:sticky;top:0;z-index:5;background:linear-gradient(var(--dash),var(--dash2));padding:14px 0 12px;border-bottom:3px solid #2c0a0c;box-shadow:0 8px 18px #0009}
+.unit{position:relative;max-width:620px;margin:0 auto;padding:13px 15px;border-radius:17px;background:linear-gradient(#3a3b3e,#1c1d1f 22%,#121314);box-shadow:0 2px 0 #55575b inset,0 -3px 0 #000 inset,0 9px 16px #0008}
+#lcd{display:block;width:100%;aspect-ratio:176/60;background:#000;border-radius:4px;image-rendering:pixelated;box-shadow:0 0 0 3px #000}
+#msg{position:absolute;inset:13px 15px;display:grid;place-content:center;gap:4px;text-align:center;border-radius:4px;background:#000;padding:8px;font-size:17px}
+#msg small{color:var(--dim);font-size:14px}#msg.err{background:#3b0606ee}
+.bar{display:flex;align-items:center;gap:7px;max-width:620px;margin:10px auto 0}
+.bar p{flex:1;font-size:14px;line-height:1.25;color:#f3d9c9}.bar p b{display:block;color:var(--ink);font-size:16px;font-weight:600}
+.bar button{background:#0004;border-color:#fff3;padding-inline:12px}.bar button[aria-pressed=true]{background:var(--cream)}
+@media(max-width:420px){.bar button{padding-inline:9px}}
+</style>
+<header id="stage"><div class="wrap">
+ <div class="unit"><canvas id="lcd" width="176" height="60" role="img" aria-label="Detector screen"></canvas>
+  <div id="msg"><span id="msgt">Starting the emulator…</span><small id="msgs"></small></div></div>
+ <div class="bar"><p><b id="phase">No firmware loaded</b><span id="stat">&nbsp;</span></p>
+  <button id="pause" aria-pressed="false">Pause</button><button id="stepb" title="Pause and move one frame">Frame</button><button id="speed" title="Playback speed">1×</button></div>
+</div></header>
+<style>
+main section{padding-block:16px}h1{font-size:24px;line-height:1.1;font-weight:700}h2{font-size:19px;font-weight:600;margin-bottom:9px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.top{justify-content:space-between;margin-bottom:12px}
+#files{display:flex;gap:8px;overflow-x:auto;padding:3px}#files button{flex:none}#curf{display:flex;align-items:center;gap:10px;margin-top:4px;font-size:14px;color:var(--dim)}#curf span{flex:1;overflow-wrap:anywhere}#curf button{background:none;border:0;text-decoration:underline;padding-inline:6px}
+.note{color:var(--dim);font-size:15px;max-width:66ch}
+#tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}#tabs button{padding-inline:2px;font-size:15px}
+</style>
+<main class="wrap">
+<section><div class="row top"><h1>R7 firmware bench</h1><button class="go" id="add">Load firmware</button><input type="file" id="pick" multiple hidden></div>
+ <div id="files"></div><div id="curf" hidden><span id="curn"></span><button id="rm">Remove</button></div><p class="note" id="hint">Choose any R7 firmware .bin based on version 153.150.127, stock or modified. It stays in this browser and runs on an emulated R7 processor, so you see what the file really does.</p></section>
+<nav id="tabs" aria-label="What to test"></nav>
+<style>
+.pane{display:grid;gap:18px}.pane>div{background:var(--card);border-radius:13px;padding:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px 18px}.grid label,label.f{display:grid;gap:3px;font-size:15px;color:var(--dim)}
+label output{float:inline-end;color:var(--ink);font-weight:600;font-size:17px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.two button{text-align:start;line-height:1.25}.two small{display:block;font-size:14px;font-weight:500;opacity:.75}
+#lvl{height:52px}.ticks{display:grid;grid-template-columns:repeat(8,1fr);gap:4px}.ticks button{padding:0;font-weight:600;min-height:44px}
+.big{font-size:19px;color:var(--ink)}
+</style>
+<section class="pane" id="p-startup"><div><h2>Turn it on</h2><div class="two" id="starts"></div></div>
+ <div><h2>GPS</h2><div class="row" id="gps"></div><p class="note" style="margin-top:9px">Searching shows the GPS scan screen. Off is what you get with GPS switched off in the menu.</p></div></section>
+<section class="pane" id="p-scanning" hidden>
+ <div><h2>Time of day</h2><label class="f"><span><output id="tout"></output>Clock</span><input type="range" id="min" min="0" max="1439" step="1"></label>
+  <div class="row" id="times"></div><div class="grid" style="margin-top:12px"><label>Date<input type="date" id="date" min="2025-01-01" max="2049-12-31"></label><label>Run the day<button id="lapse" aria-pressed="false">Play a whole day</button></label></div>
+  <p class="note" style="margin-top:10px">Build 191 and later match the sky to this clock, and it takes a moment to catch up, like in the car. Earlier versions run their own sky.</p></div>
+ <div><h2>Driving</h2><div class="grid"><label><span><output id="sout"></output>Speed</span><input type="range" id="spd" min="0" max="140"></label><label><span><output id="hout"></output>Heading</span><input type="range" id="head" min="0" max="359"></label><label><span><output id="aout"></output>Altitude</span><input type="range" id="alt" min="0" max="9000" step="1"></label></div></div>
+ <div id="bgw" hidden><h2>Background</h2><div class="row" id="bgs"></div><div class="row" style="margin-top:9px"><button id="mark">Bring the landmark</button><p class="note">The detector picks one at random every time it is switched on. Here you can change it while driving.</p></div></div>
+ <div id="v193"><h2>Turns, hills and visitors</h2><div class="row" id="moves"></div><label class="f" style="margin-top:12px">Heading from the GPS chip (builds 196 to 199 only)<select id="exact"><option value="360">Exact, GPS chip updated</option><option value="8">Eight directions, stock GPS chip</option></select></label><label class="f" style="margin-top:12px">Show a visitor<select id="visit"></select></label><div id="which" style="margin-top:12px" hidden><p class="note" style="margin-bottom:9px">Which one: <b id="whichn"></b></p><div class="row" id="vars"></div><div class="row" id="vdir" style="margin-top:12px"></div></div><p class="note" style="margin-top:10px">SHIMRADAR build 193 and later. Picking a visitor changes the clock if it only comes out by day or by night. It shows up once the sky has caught up. With build 202 and later you can also pick which version of it comes.</p></div>
+ <div><h2>Settings</h2><div class="grid"><label>Road mode<select id="road"><option value="hwy">Highway</option><option value="city">City</option><option value="adv">Advanced</option></select></label><label>Info display<select id="disp"><option value="4">Speed</option><option value="5">Speed and compass</option><option value="3">Compass</option><option value="1">Altitude</option><option value="2">Battery voltage</option><option value="0">Off</option></select></label><label>Units<select id="mph"><option value="1">mph, feet</option><option value="0">km/h, meters</option></select></label></div>
+  <div class="row" style="margin-top:12px" id="skipw" hidden><button id="skip">Skip to the next visitor</button><button id="snow" hidden>Make it snow</button><p class="note">Jumps the scenery ahead. About 1 in 5 slots is empty.</p></div></div></section>
+<section class="pane" id="p-alerts" hidden>
+ <div><h2>Signal</h2><div class="row" id="types"></div></div>
+ <div id="lvlw"><label class="f"><span class="big"><output id="lout"></output>Intensity</span><input type="range" id="lvl" min="1" max="8"></label><div class="ticks" id="ticks"></div>
+  <div class="row" style="margin-top:12px"><button id="pass">Drive past it</button><button id="scope" hidden>Show the radar</button><p class="note">Drive past builds from 1 to 8, then fades out and clears.<span id="scopen" hidden> Show the radar does it slowly: front, side, rear. The sweep speeds up with the signal.</span></p></div></div>
+ <div id="opts"><h2>Details</h2><div class="grid"><label id="o-dir">Direction<select id="dir"><option value="1">Front</option><option value="3">Side</option><option value="2">Rear</option></select></label><label id="o-freq">Frequency, GHz<input type="number" id="freq" step="0.001" inputmode="decimal"></label><label id="o-gun">Laser gun<select id="gun"></select></label><label id="o-dist"><span><output id="dout"></output>Distance</span><input type="range" id="dist" min="0" max="900" step="10"></label><label id="o-mute">Mute<select id="mute"><option value="">Not muted</option><option value="plain">Muted by hand</option><option value="auto">Auto mute memory</option><option value="memory">Mute memory</option><option value="quiet">Quiet ride</option></select></label><label id="o-pack">Other signals<select id="pack"><option value="0">Just this one</option><option value="1">One more</option><option value="2">Two more</option></select></label></div><p class="note" id="overn">Uses the speed set on the Scanning tab.</p></div></section>
+<section class="pane" id="p-messages" hidden>
+ <div><h2>Messages</h2><div class="two" id="msgsb"></div><label class="f" style="margin-top:12px">Any other message<select id="other"></select></label></div>
+ <div><label class="f"><span class="big"><output id="vout"></output>Volume screen</span><input type="range" id="vol" min="0" max="8" value="5"></label></div></section>
+<section><p class="note">The emulator matches a reference ARM emulator pixel for pixel on stock and Shimradar builds. Drawing speed is an estimate for the R7’s 50 MHz chip. It can’t check sound, buttons, real radar reception, the update process, or how the colors look on the real screen.</p></section>
+</main>
+<script src="cpu.js"></script><script src="engine.js"></script><script src="app.js"></script></body></html>

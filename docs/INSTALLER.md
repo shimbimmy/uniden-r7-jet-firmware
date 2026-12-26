@@ -10,7 +10,7 @@
 > **At your own risk.** This is a hobby project, not made, approved or supported by Uniden. Modified firmware can leave your R7 unusable, and the ways to rescue it or to go back are [**untested**](FLASHING.md#what-has-been-tried). It may affect the warranty. If losing the detector is not acceptable, do not flash.
 
 > [!NOTE]
-> **It makes version 1.0 (build 239).** That version and the options were tested in the emulator only. An earlier beta has been driven on a real R7. If the last tests of 1.0 find something, a new installer replaces this one.
+> **It makes version 1.0 (build 239).** The owner has driven 1.0 on a real R7 as build 238. This installer's own file is the same theme with your options. It was tested in the emulator only.
 
 **On this page:** [Use it](#use-it) · [Play around with it first](#play-around-with-it-first) · [Options](#options) · [Good to know](#good-to-know) · [What was tested](#what-was-tested) · [Risks](#risks)
 
@@ -95,12 +95,13 @@ _Clips on this page: version 1.0 (build 239) in the emulator, from files this in
 
 ## What was tested
 **On the real R7**
-- ✅ Beta 3.4 (build 232) from an earlier installer, without options: the owner drove with it and it works.
-- ❌ 1.0 and the options: not tried yet.
+- ✅ Version 1.0 itself (build 238): the owner drove with it and it went great.
+- ✅ Beta 3.4 (build 232), a file from an earlier installer without options: driven, works.
+- ❌ A file from this installer (build 239) and the options: not tried yet.
 
 **In the emulator**
 - Every option, 62 checks, all good.
-- The full test round of the build behind it is still running, without an error so far. More is on the [status page](STATUS.md).
+- The build behind it went through the full test round. 133 of 137 tests ended clean, and four could not run. More is on the [status page](STATUS.md#tested-in-the-emulator).
 
 **Checked again before it was added here**
 - It refused a damaged file, an incomplete file and two that already had the theme.

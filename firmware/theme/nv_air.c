@@ -1,0 +1,13 @@
+/* ------------------------------------------------------------------ hot air, and the trail of the jet that leaves after an alert. approved effects of Dec 25, 2026. only at home (scan1): nothing of this in an alert, in menus or in the self test. needs no extra memory */
+/* the air shakes: the dots of this row slide a little sideways, before anything else is drawn over them. A: how far, 1/16 dot. ry: 0: hot ground, strongest at the horizon and gone 20 rows up; else an oval round cx, cy */
+HQ void shimmer(World*w,int y,int cx,int cy,int rx,int ry,int A){ int x0=60, x1=176, u=w->t, dy=y-cy; if(ry){ if(ab(dy)>=ry*2)return; if(cx-rx*2>60)x0=cx-rx*2&~3; if(cx+rx*2<176)x1=cx+rx*2&~3; } else if(ab(w->hy-(y<<8))>ab(w->tr)*88+5500)return;
+  u8 b[176]; for(int x=x0;x<x1;x+=4) *(u32*)(b+x)=*(u32*)(LINE+x); int s1=y*204-u*122+x0*8, s2=y*98+u*81+x0*21, q=w->hy-(y<<8)+(x0-86)*w->tr, ix=256*256/(rx*rx+!rx), yy=ry?dy*dy*256/(ry*ry):0; u32 dw=dit[y&3];
+  for(int x=x0;x<x1;x+=4,s1+=32,s2+=84,q+=w->tr*4){ int a, h=q>>8; if(ry){ int e=((x-cx)*(x-cx)*ix>>8)+yy; a=e<1024?((1024-e)*(1024-e)>>12)*A>>8:0; } else a=h>=0?h<20?(20-h)*(20-h)*14>>8:0:h>-7?14+h*2:0;          /* four dots at a time */
+    if(!a)continue; int d=((Q(s1)*11+Q(s2)*8)*a>>11)+x*16; for(int i=0;i<4;i++){ int X=d+(dw>>i*4&15)>>4; d+=16; if(X>=x0&&X<x1) LINE[x+i]=b[X]; }
+    if(!ry&&h<-1&&h>-5){ int g=Q(x*34+u*5)+Q(x*14-u*8)*4/5>>4; for(int i=0;i<4;i++) if(g>(int)(dw>>i*4&15)+(h==-3?0:4)) LINE[x+i]=2; } } }          /* the wet look far off */
+/* the trail: a ribbon from each engine along the path it flew, worked out again for every picture. q: pictures since the jet turned up */
+typedef struct{ s16 x,y; u8 r,k,c,c2; } Trl;
+#define LEFT 20                       /* pictures the trail lives */
+HF_ void jetat(int b,int*x,int*y,int*s,int*r){ *x=1600+b*b*56/(FLY*FLY*16); *y=880-b*46/FLY; *s=236-b*12/16; *r=b<64?0:clampi((b-48)*22/16,0,150); }          /* b, x, y: 1/16 */
+HF int trail(Trl*t,int kind,int q){ int n=0; for(int b=q>LEFT?(q-LEFT)*16:0;b<=(q<FLY?q*16:FLY*16-8);b+=4){ int x,y,s,r, a=q*16-b, f=(320-a)*16/320; static const u8 en[3]={25,0,14}; if(f<=0)continue; jetat(b,&x,&y,&s,&r); for(int g=-1;g<2;g+=2){ int e=g*en[kind]*s>>6; Trl*p=t+n++; p->x=x+(e*Q(r+256)>>7); p->y=y+(e*Q(r)>>7)+((kind==1?8:4)*s>>6)+a/10; p->r=(26*s>>8)+a/14+4; p->k=a<112?16:f+f/2; p->c=a<40?F1:a<112?F2:a<200?F3:F4; p->c2=a<40?F0:a<112?F1:F3; if(kind==1)break; } } return n; }
+HF_ void trailrow(const Trl*t,int n,int y){ for(y=y*16+8;n--;t++){ int d=ab(y-t->y), v=t->r-d; if(v<=0)continue; int m=t->x>>4, h=(v+8)>>4; for(int x=m-h;x<=m+h;x++) if((unsigned)x<176&&by(x,y>>4)<t->k) LINE[x]=d<6&&x==m?t->c2:t->c; } }

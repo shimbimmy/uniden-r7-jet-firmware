@@ -8,7 +8,7 @@
 ## Your detector
 - Modified firmware can leave an R7 unusable. **The recovery steps are untested.** The owner has never used them on their R7. They come from another project and are in [docs/FLASHING.md](docs/FLASHING.md). They may not work.
 - It may affect the warranty. Ask Uniden if that matters to you.
-- A file named `UNTESTED` has only run in an emulator.
+- A file you [build yourself](docs/BUILDING.md) is named `UNTESTED`. It stays that until you have tried it.
 - Keep Uniden's own file, and any version you trust, before you try a new one.
 
 ## While driving

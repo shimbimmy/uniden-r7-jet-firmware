@@ -10,9 +10,7 @@
 - They pass in front of or behind ground visitors by their real distance.
 - None show in menus, on cards or during alerts.
 
-> Filmed from build 237 running in the emulator, at the 20 pictures a second the theme really draws. The colors of the real screen look a little different.
->
-> **Some colors in these clips are wrong.** The build they were filmed from has a [color fault beside the road](STATUS.md#known-limits), such as the purple roof of the log cabin. It is fixed in 1.0, and the clips will be filmed again.
+> Filmed from version 1.0 (build 238) running in the emulator, at the 20 pictures a second the theme really draws. The colors of the real screen look a little different.
 
 <img src="../media/roadside-poster.png" alt="All 27 roadside things" width="100%">
 

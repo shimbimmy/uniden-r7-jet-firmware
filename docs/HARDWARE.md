@@ -10,12 +10,13 @@ These are findings from working on the theme, not Uniden's specifications.
 | Screen | OLED, 176 x 60, 16-bit color, drawn row by row without a picture memory |
 | Time per picture | 50 ms, 20 pictures a second. Uniden's own takes 80 ms |
 | Main code area | 33,630 bytes |
-| Extra flash | 65,024 bytes. The roadside takes about 7,300 of it |
-| Working memory (RAM) | 64 KB on the owner's real R7. The theme uses the first 8 KB and 24 KB more |
-| Colors | 228 of 256 used |
+| Extra flash | 65,024 bytes |
+| Working memory (RAM) | 64 KB on the owner's real R7. Uniden's firmware uses the first 8 KB, the theme the other 56 KB |
+| Free space | 88 bytes. The theme fills everything else that is its own, about 121,200 bytes |
+| Colors | 237 of 256 used |
 | Direction | The screen gets only 8 compass directions from the GPS chip, about once a second |
 
-**The two kinds of extra memory are different things.** The extra flash is storage for pictures and code. A test on the real R7 proved it. The extra working memory is scratch space while drawing. Another test on the real R7 found it. The theme uses 24 KB of it, after a check at every start. If the check fails, the theme runs the old way. Other R7s have not been checked.
+**The two kinds of extra memory are different things.** The extra flash is storage for pictures and code. A test on the real R7 proved it. The extra working memory is scratch space while drawing. Another test on the real R7 found it. The theme checks it at every start. If the check fails, it runs without it and leaves some visitors out. Other R7s have not been checked.
 
 **The extra flash is checked at every start.** Nothing in it may run if the check fails. That is why alerts, the home screen and falling snow stay in the main area.
 

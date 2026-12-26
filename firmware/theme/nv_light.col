@@ -1,0 +1,8 @@
+# light that falls on the ground and the hills (nv_cv.c, lit[])
+LW0 40 28 14
+LW1 76 50 18
+LW2 80 130 62
+LW3 142 166 70
+LW4 78 64 56
+LC1 28 56 84
+LN1 20 80 46

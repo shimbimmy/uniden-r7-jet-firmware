@@ -1,0 +1,15 @@
+# Uniden's file, what is taken out of it, and everything the build makes
+stock/
+ref/
+release/
+out/
+*.bin
+*.raw
+*.o
+*.elf
+__pycache__/
+theme/l.ld
+theme/assets.h
+theme/boom.h
+installer/out/
+bench/R7_bench.html

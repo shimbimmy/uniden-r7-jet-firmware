@@ -17,12 +17,12 @@ The second number simply counts up, so 1.10 comes after 1.9.
 **Every version also has a build number**, and that is the number the detector shows. Uniden's updater reads it. It is a whole number that goes up every time, or the updater skips the file. So 1.0 is build 238, although beta 3.5 was build 233.
 
 ## 1.0
-Build 238, or a higher one if its last tests find something. It is going through its full test round in the emulator now. Everything it does is on the [features page](FEATURES.md), and what was tested on the [status page](STATUS.md). The [installer](INSTALLER.md) makes the same thing as build 239, without the owner's own settings.
+Build 238, December 25, 2026. **Driven** by the owner, who called it perfect. Everything it does is on the [features page](FEATURES.md), and what was tested on the [status page](STATUS.md). The [installer](INSTALLER.md) makes the same thing as build 239, without the owner's own settings.
 
 ## Beta 3.x: the world
 | Version | Build | Date | What changed | On the real R7 |
 | --- | --- | --- | --- | --- |
-| **beta 3.5** | 233 | Dec 25, 2026 | Same look as beta 3.4. Uses 24 KB of the extra working memory: more room to spare, and an alert picture with four signals is drawn in 25 ms instead of 29. [Installer](INSTALLER.md) with options. Some roadside things have [wrong colors](STATUS.md#known-limits) | No report yet |
+| **beta 3.5** | 233 | Dec 25, 2026 | Same look as beta 3.4. Uses 24 KB of the extra working memory: more room to spare, and an alert picture with four signals is drawn in 25 ms instead of 29. [Installer](INSTALLER.md) with options. Some roadside things have the wrong colors, such as a purple roof on the log cabin. Fixed in 1.0 | No report yet |
 | **beta 3.4** | 229 | Dec 25, 2026 | The cars of the street race are always drawn, also when the detector starts without the boot film. The same for the airliner and the tornado | **Driven**, works, as build 232 from the installer |
 | beta 3.3 | 228 | Dec 25, 2026 | After a start, the compass and skyline swing to the first direction instead of jumping | No report yet |
 | beta 3.2 | 227 | Dec 25, 2026 | 27 roadside things, reflectors, lava cracks. **Fixes the freeze of beta 3.0 and 3.1** | No report yet |

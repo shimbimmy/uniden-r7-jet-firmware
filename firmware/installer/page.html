@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline' 'wasm-unsafe-eval'; img-src data: blob:">
+<title>SHIMRADAR JET installer</title>
+<style>
+:root{--bg:#070b0a;--panel:#0d1412;--line:#21362d;--ink:#e9f5ee;--dim:#9db3a8;--hud:#3cff82;--amber:#ffb428;--red:#ff6a5e}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:40px 20px 72px}
+h1{font-size:clamp(28px,6vw,42px);line-height:1.1;margin:0 0 12px;letter-spacing:-.01em}
+h2{font-size:22px;line-height:1.25;margin:0 0 10px}
+p{margin:0 0 14px;max-width:66ch}
+a{color:var(--hud)}
+.lead{color:var(--dim);font-size:18px}
+.screen{display:block;width:100%;image-rendering:pixelated;border:1px solid var(--line);border-radius:6px;background:#000}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:26px 0 8px}
+.shots .big{grid-column:1/-1}
+.cap{color:var(--dim);font-size:14px;margin:0 0 36px}
+section{border-top:1px solid var(--line);padding:30px 0 22px}
+.drop{display:block;border:2px dashed #3a5c4c;border-radius:10px;background:var(--panel);padding:34px 20px;text-align:center;cursor:pointer}
+.drop:hover,.drop.over{border-color:var(--hud);background:#10201a}
+.drop strong{display:block;font-size:19px;margin-bottom:4px}
+.drop span{color:var(--dim);font-size:15px;overflow-wrap:anywhere}
+.drop:focus-within{outline:3px solid var(--hud);outline-offset:3px}
+input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
+.msg{margin:14px 0 0;padding:12px 14px;border-radius:8px;background:var(--panel);border:1px solid var(--line)}
+.msg.good{border-color:var(--hud)}.msg.bad{border-color:var(--red)}
+.msg:empty{display:none}
+fieldset{border:0;margin:0 0 26px;padding:0;min-width:0}legend{font-weight:600;font-size:18px;padding:0;margin:0 0 8px}
+.hint{color:var(--dim);font-size:15px;margin:0 0 10px}
+input[type=text],input[type=number],select{font:inherit;color:var(--ink);background:var(--panel);border:1px solid #3a5c4c;border-radius:7px;padding:10px 12px;min-height:46px;width:100%;max-width:340px}
+input:focus-visible,select:focus-visible{outline:3px solid var(--hud);outline-offset:2px}
+.rows{display:grid;gap:10px}.warn{color:var(--red);font-size:15px;margin:6px 0 0}.warn:empty{display:none}
+.pick{display:flex;flex-wrap:wrap;gap:10px}.pick label{display:flex;align-items:center;gap:9px;border:1px solid #3a5c4c;border-radius:8px;padding:9px 14px;min-height:46px;cursor:pointer;background:var(--panel)}
+.pick label:has(:checked){border-color:var(--ink);background:#15241d}.pick input,.vis input{width:19px;height:19px;margin:0;accent-color:var(--hud);flex:none}
+.sw{width:18px;height:18px;border-radius:4px}
+.vis{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:2px 16px}.vis label{display:flex;align-items:center;gap:10px;min-height:38px;cursor:pointer}
+h3{font-size:15px;color:var(--dim);margin:14px 0 4px;font-weight:600}
+.mini{font-size:15px;font-weight:600;color:var(--ink);background:var(--panel);border:1px solid #3a5c4c;padding:9px 14px;min-height:42px}
+.mini[aria-pressed=true]{border-color:var(--hud);background:#15241d}
+#pv{position:sticky;top:0;background:var(--bg);padding:10px 0 12px;z-index:2}#pv canvas{aspect-ratio:176/60}
+#pv .pick{margin-top:10px}#pv[hidden]{display:none}
+.two{display:flex;gap:10px;flex-wrap:wrap}.two input{max-width:165px}
+ul,ol{margin:0 0 16px;padding-left:24px;max-width:66ch}li{margin:0 0 9px}
+.agree{display:flex;gap:12px;align-items:flex-start;margin:18px 0;cursor:pointer}
+.agree input{width:22px;height:22px;margin:2px 0 0;flex:none;accent-color:var(--hud)}
+button{font-family:inherit;font-size:18px;font-weight:600;line-height:1.2;color:#04140b;background:var(--hud);border:0;border-radius:8px;padding:15px 24px;cursor:pointer;min-height:50px}
+button:disabled{background:#1f2b26;color:#8ba094;cursor:not-allowed}
+button:focus-visible,a:focus-visible,.agree input:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.tag{color:var(--amber);font-size:14px;white-space:nowrap}
+summary{cursor:pointer;font-weight:600;padding:6px 0}
+code{font:14px/1.5 ui-monospace,Consolas,Menlo,monospace;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);padding-top:22px;color:var(--dim);font-size:14px}
+@media(max-width:520px){.shots{grid-template-columns:1fr}main{padding-top:26px}button{width:100%}}
+</style>
+</head>
+<body>
+<main>
+<h1>SHIMRADAR JET for the Uniden R7</h1>
+<p class="lead">Choose Uniden’s own R7 firmware file and this page gives you a copy with the theme in it. It all happens in your browser: the file is never uploaded, and the page works offline.</p>
+<div class="shots">
+<img class="screen big" alt="The theme’s home screen at night: speed 62, a compass, and a neon city on the horizon" src="data:image/png;base64,@@IMG0@@">
+<img class="screen" alt="The home screen by day with snowy mountains" src="data:image/png;base64,@@IMG1@@">
+<img class="screen" alt="The home screen at night with an erupting volcano" src="data:image/png;base64,@@IMG2@@">
+</div>
+<p class="cap">Version @@VERSION@@, build @@BUILD@@. Pictures from an emulator, not a real detector.</p>
+
+<section>
+<h2>1. Get Uniden’s firmware</h2>
+<p>Download version <strong>1.53 for the R7</strong> from <a href="https://www.uniden.info/download/index.cfm?s=R7" rel="noreferrer">Uniden’s download page</a>. If it comes as a zip, unzip it. Keep this file: it’s also your way back to Uniden’s own screens.</p>
+</section>
+
+<section>
+<h2>2. Choose the file</h2>
+<label class="drop" id="drop"><input type="file" id="file" accept=".bin,application/octet-stream"><strong id="dropt">Drop the .bin file here, or click to choose it</strong><span id="dropn">US version 1.53, about 5 MB</span></label>
+<div class="msg" id="msg" role="status"></div>
+</section>
+
+<section id="opts">
+<h2>3. Make it yours</h2>
+<p>Pick your area. Everything else can stay as it is for the standard theme. Options change how the theme looks, never when or how an alert sounds. Alert colors stay the same with every HUD color.</p>
+<div id="pv" hidden>
+<canvas class="screen" id="cv" width="176" height="60" role="img" aria-label="Live preview of your theme"></canvas>
+<div class="pick" id="pvb"></div>
+</div>
+<p class="hint" id="pvh">A live preview of your own version shows here once you’ve chosen Uniden’s file in step 2.</p>
+<fieldset><legend>Sky and your area</legend><div class="pick" id="osky"></div><div id="place"><p class="hint" style="margin-top:12px"><strong>Pick your area.</strong> The theme needs it for sunrise and sunset. It stays on this page and in your file. The times are usually right to within about five minutes. In midwinter they can be off by 10 to 25 minutes near latitude 50, and by an hour or more near 60. The clock on the screen has its own time zone in the R7’s menu.</p><select id="oarea" aria-label="Your area: the nearest city"></select><div class="two" id="ll" hidden style="margin-top:10px"><input type="number" id="olat" step="0.01" min="-60" max="60" placeholder="Latitude, 41.88" aria-label="Latitude"><input type="number" id="olon" step="0.01" min="-180" max="180" placeholder="Longitude, -87.63" aria-label="Longitude, minus for west"></div><p class="warn" id="wplace" role="status"></p></div></fieldset>
+<fieldset><legend>Name in the start-up film</legend><p class="hint">Up to 9 letters.</p><input type="text" id="oname" maxlength="9" autocomplete="off" spellcheck="false" aria-label="Name in the start-up film"><p class="warn" id="wname" role="status"></p></fieldset>
+<fieldset><legend>Banner plane texts</legend><p class="hint">Up to three, 19 characters each. The first comes up about half of the time. Leave all three empty for no banner plane.</p><div class="rows" id="otexts"></div><p class="warn" id="wtext" role="status"></p></fieldset>
+<fieldset><legend>HUD color</legend><div class="pick" id="ohud"></div></fieldset>
+<fieldset><legend>Background</legend><p class="hint">“Surprise me” picks one of the four at every start.</p><div class="pick" id="oback"></div></fieldset>
+<fieldset><legend>Snow</legend><div class="pick" id="osnow"></div></fieldset>
+<fieldset><legend>Visitors</legend><p class="hint">Untick the ones you don’t want to see.</p><div id="ovis"></div><p class="warn" id="wvis" role="status"></p></fieldset>
+<fieldset><legend>Already have this theme on your detector?</legend><p class="hint">Uniden’s tool skips a file whose build number isn’t higher than the one installed. Type the build number you have now, and this file gets the next one. Leave it empty the first time.</p><input type="number" id="onum" min="1" max="999" step="1" placeholder="Build number, such as @@BUILD@@" aria-label="Build number on your detector now"></fieldset>
+<button type="button" class="mini" id="reset">Back to the standard theme</button>
+</section>
+
+<section>
+<h2>4. Read this first</h2>
+<ul>
+<li><strong>A bad flash can leave the detector unusable.</strong> Recovery isn’t guaranteed.</li>
+<li><strong>A mistake in the theme could delay or hide an alert.</strong> It’s compared with Uniden’s firmware in an emulator, which can’t prove how a real detector behaves.</li>
+<li><strong>It’s only for the R7.</strong> Uniden’s file also holds a screen program for R7s built with a different chip. The theme leaves that one alone, so nothing should change on those detectors. Nobody has tried one.</li>
+<li><strong>Your own mix of options is new.</strong> Options were tested in an emulator, and nobody can try every mix on a real R7.</li>
+<li>It may affect your warranty, and radar detectors are restricted in some places. Check your local rules.</li>
+</ul>
+<label class="agree"><input type="checkbox" id="agree"><span>I understand the risks, and I’m doing this to my own detector.</span></label>
+</section>
+
+<section>
+<h2>5. Download the themed file</h2>
+<p id="why">Choose Uniden’s file and tick the box above first.</p>
+<button id="go" disabled>Download the themed file</button>
+<div class="msg" id="done" role="status"></div>
+<p id="try" hidden>Want to try your file first? Open the <a href="../bench/">bench</a>, an R7 screen in your browser, and drop the file there.</p>
+</section>
+
+<section>
+<h2>6. Put it on the detector</h2>
+<p>You need a Windows PC with Uniden’s R Series Tool, from the same download page, and a USB cable that carries data.</p>
+<ol>
+<li>Unplug the power cord from the detector’s RJ11 port. Connect the detector to the PC by USB. The display stays dark.</li>
+<li>Open the tool. Save your settings: <strong>User Setting</strong>, <strong>Load from unit</strong>, <strong>Save file</strong>. <span class="tag">Not confirmed by us</span></li>
+<li>Go to <strong>Download Files</strong>, click <strong>Open</strong> and choose the themed file.</li>
+<li>Click <strong>Start Download</strong>. Don’t touch the detector, the cable or the PC until the tool says it’s finished.</li>
+<li>Start the detector while parked. Check the voice, beeps, buttons and GPS before you drive with it.</li>
+</ol>
+<p>Don’t use the tool’s <strong>Update</strong> tab for this. It puts Uniden’s newest firmware on the detector instead.</p>
+<details>
+<summary>Going back to Uniden’s firmware</summary>
+<p><span class="tag">Untested by us.</span> In <strong>Download Files</strong>, choose Uniden’s own 1.53 file, tick <strong>Recovery Mode</strong> and click <strong>Start Download</strong>. Save your settings first, because this can reset them.</p>
+</details>
+<details>
+<summary>If the detector doesn’t start</summary>
+<p><span class="tag">Untested by us.</span> Unplug USB and power. Hold <strong>VOL-</strong> and <strong>VOL+</strong> while you plug the USB cable in. Then flash Uniden’s own file with <strong>Recovery Mode</strong> ticked, as above.</p>
+</details>
+</section>
+
+<section>
+<h2>What it changes</h2>
+<p>Only the screen program. The radar program, GPS program, sounds and camera list stay Uniden’s, apart from two version numbers that Uniden’s tool reads. This page holds none of Uniden’s firmware, which is why you have to bring the file.</p>
+</section>
+<footer>
+<p>Not made, approved or supported by Uniden. Uniden and R7 are their names. The theme and this page are under the MIT license and come without any warranty.</p>
+<p>Flashing steps follow Uniden’s guide and the notes of the <a href="https://github.com/Pubbb/r7-theme-kit" rel="noreferrer">r7-theme-kit</a> project.</p>
+</footer>
+</main>
+<script>
+@@CPU@@
+@@ENGINE@@
+</script>
+<script>
+@@OPTIONS@@
+</script>
+<script>
+@@CORE@@
+</script>
+<script>
+const THEME = @@THEME@@;
+@@APP@@
+</script>
+</body>
+</html>
