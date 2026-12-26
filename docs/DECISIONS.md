@@ -14,7 +14,7 @@ Rules the owner has set. A newer message from the owner wins over this page.
 - An aggressive fighter-jet HUD. Not cute, cartoonish, retro or cluttered.
 - No custom sounds.
 - Eclipses stay rare.
-- Snow on the peaks only.
+- The mountains themselves have snow on the peaks only, not all over.
 - The jet flies away after every alert, weak ones too.
 - The street race never leaves skid marks. By day it has no underglow, headlights or tinted smoke.
 - Ka in the self test is not shortened.
