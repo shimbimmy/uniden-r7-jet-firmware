@@ -65,11 +65,11 @@ If your settings are gone afterwards, open the saved file in **User Setting** an
 Write down what happened, with the time and speed, and put it in a [bug report](../../../issues/new?template=bug_report.yml).
 
 ## Go back to an older version, or to Uniden's
-> **The owner has gone back to Uniden's 1.53 on their R7, and it works.** They did not tick Recovery Mode. Going back to an older themed version is untested. Do it at home the first time, parked, and not when you need the detector that day.
+> **The owner has gone back to Uniden's 1.53 on their R7, and it works.** They did not tick Recovery Mode, and their settings were still there afterwards. Going back to an older themed version is untested. Do it at home the first time, parked, and not when you need the detector that day.
 
 Leave **Recovery Mode** unticked. The owner did not need it, and Uniden's own guide for going back does not mention it.
 
-1. Save your settings first.
+1. Save your settings first, to be safe.
 2. Open **Download Files**, click **Open** and choose the older file, or Uniden's 1.53.
 3. Click **Start Download** and wait until the tool says it is finished.
 4. Start the detector and [check it while parked](#check-it-while-parked). With Uniden's file you see Uniden's own screens again.

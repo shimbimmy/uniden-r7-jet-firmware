@@ -270,7 +270,7 @@ No, only on the Uniden R7. The installer refuses other files. Do not try to forc
 <details>
 <summary><b>How do I go back to Uniden's firmware?</b></summary>
 
-Put Uniden's own 1.53 back on with Uniden's update tool. **The owner has done it on their R7, and it works**, without Recovery Mode. The steps are in [FLASHING.md](docs/FLASHING.md#go-back-to-an-older-version-or-to-unidens). Keep Uniden's file, and save your settings first.
+Put Uniden's own 1.53 back on with Uniden's update tool. **The owner has done it on their R7, and it works**, without Recovery Mode and with their settings kept. The steps are in [FLASHING.md](docs/FLASHING.md#go-back-to-an-older-version-or-to-unidens). Keep Uniden's file, and save your settings first to be safe.
 </details>
 
 <details>
