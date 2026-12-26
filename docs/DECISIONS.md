@@ -28,7 +28,7 @@ Rules the owner has set. A newer message from the owner wins over this page.
 
 ## Versions
 - A small update is a 0.1 step. 1.0 is the first public release, and the versions before it are betas. See [CHANGELOG.md](CHANGELOG.md).
-- Every version from 1.0 on is on the Releases page with its installer, without Uniden's code. The betas are not.
+- Every version from 1.0 on goes on the Releases page with its installer, without Uniden's code. The betas do not.
 
 ## This repository
 - The license is MIT.
