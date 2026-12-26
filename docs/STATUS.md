@@ -52,6 +52,7 @@ It is 3.2 with one change to how the compass starts. The owner asked for a short
 - **First beep:** within 2 ms of Uniden's firmware with one signal. With several at once up to 92 ms later, about 14 on average.
 
 ## Known limits
+- **Wrong colors beside the road, 3.5 and the 3.6 previews (builds 233 to 237).** Some roadside things point at the wrong colors: the log cabin has a purple roof, the radio tower's red lamps are missing, and the water tower turns white and red at sunset. 3.4 has the right colors. It changes nothing about alerts. Found in the emulator on December 25, 2026. A fix has been tried on a copy and passed on to the firmware chat.
 - In the very worst case (hard turn, night, snow, neon city), the street race and the formula car take 51 to 52 ms for a picture. The aim is 50.
 - A sharp S bend can still announce a marked spot twice.
 - After you press MARK, new signals wait about 3.6 seconds. Uniden's firmware waits about 3.3.

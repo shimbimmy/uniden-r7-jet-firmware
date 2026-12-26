@@ -11,6 +11,8 @@ New in version 3.2: 27 things beside the road, plus road reflectors and glowing 
 - None show in menus, on cards or during alerts.
 
 > Filmed from **preview build 237** running in the emulator, at the 20 pictures a second the theme really draws. This is how the coming version 3.6 looks. The colors of the real screen look a little different.
+>
+> **Some colors in these clips are wrong.** Builds 233 to 237 have a [color fault beside the road](STATUS.md#known-limits), such as the purple roof of the log cabin. The clips will be filmed again when it is fixed.
 
 <img src="../media/roadside-poster.png" alt="All 27 roadside things" width="100%">
 
