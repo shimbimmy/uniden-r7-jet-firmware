@@ -40,7 +40,7 @@ Without a version: builds 235 to 237 (previews of 1.0, for the bench or a parked
 ## Beta 2.x: the audit
 | Version | Build | Date | What changed | On the real R7 |
 | --- | --- | --- | --- | --- |
-| **beta 2.4** | 221 | Dec 25, 2026 | The jet leaves after every alert. Card for a deleted mute memory. Marked spots announced once. Steadier jet and bars. No stray frequency on the mute screen. | No report recorded |
+| **beta 2.4** | 221 | Dec 24, 2026 | The jet leaves after every alert. Card for a deleted mute memory. Marked spots announced once. Steadier jet and bars. No stray frequency on the mute screen. | No report recorded |
 | beta 2.3 | 217 | Dec 24, 2026 | Snow on the peaks only, frequencies in the self test, faster beeps during start-up, second round of review | **Driven.** The owner was very pleased and found the bugs fixed in beta 2.4 |
 | beta 2.2 | 214 | Dec 24, 2026 | Jets in the self test turn and leave as in a real alert | Not recorded |
 | beta 2.1 | 213 | Dec 24, 2026 | A really random visitor order at every start. The cow comes back | Not recorded |
@@ -55,7 +55,7 @@ Without a version: builds 209 to 211 (steps of the audit), 215, 216, and 218 to 
 | beta 1.16 | 207 | Visitors dealt from a shuffled deck, self test reaches full bars | |
 | beta 1.15 | 206 | Red clouds in the boot film fixed, snow timing | |
 | beta 1.14 | 205 | Alert page lined up, scope turns faster with the signal | |
-| beta 1.13 | 204 | CLEAR after every radar and laser alert | |
+| beta 1.13 | 204 | CLEAR after every radar and laser alert | **Driven**, worked great. No alert came up on that drive |
 | beta 1.12 | 203 | Radar scope, night sky, snow, speed on the laser page | |
 | beta 1.11 | 202 | Softer leans, visitor varieties, nose dip, speed streaks | Tried parked |
 | beta 1.10 | 201 | Shorter turns, sharper HUD, 7 second self test | **Driven**, leans a bit too steep |
@@ -68,9 +68,11 @@ Without a version: builds 209 to 211 (steps of the audit), 215, 216, and 218 to 
 | beta 1.3 | 193 | UFO and cow, leaning in turns, hills, GPS and mute cards | |
 | beta 1.2 | 192 | New boot film | |
 | beta 1.1 | 191 | Real sky by date and time, INBOUND and OUTBOUND, first visitors | |
-| beta 1.0 | 190 | The first JET | |
+| beta 1.0 | 190 | The first JET | Tried in the car. The owner loved it |
 
 All from December 22 to 24, 2026. An empty last column means nothing was recorded, not that it never ran.
+
+Without a version: build 194, a step between beta 1.3 and 1.4.
 
 ## Beta 0.x: the shark
 The theme started as a shark, builds 171 to 182. They are beta 0.1 to 0.12.
@@ -83,6 +85,8 @@ The theme started as a shark, builds 171 to 182. They are beta 0.1 to 0.12.
 | beta 0.5 and 0.6 | 175, 176 | New alert screens |
 | beta 0.2 to 0.4 | 172 to 174 | Full shark theme and full-screen home |
 | beta 0.1 | 171 | "Lite", the first try |
+
+The owner tried builds 171 to 176, 178 and 181 on their real R7. They ran, with a few screen bugs. The boot sound came out scratchy, so it was dropped.
 
 ## What was tested on the betas
 All of it in the emulator. What the owner's real R7 has shown is on the [status page](STATUS.md#what-the-owners-own-r7-has-shown).

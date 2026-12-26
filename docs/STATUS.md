@@ -40,8 +40,11 @@ How fast alerts are next to Uniden's firmware is on the [performance page](PERFO
 | beta 2.3 | 217 | Driven. Very pleased. Reported the mute, flare, bar and marked spot bugs that beta 2.4 fixes |
 | beta 2.0 | 212 | Parked. Boot film, self test and visitors looked right |
 | beta 1.17 | 208 | Driven, worked well |
+| beta 1.13 | 204 | Driven, worked great. No alert came up on that drive |
 | beta 1.11 | 202 | Tried parked |
 | beta 1.10 | 201 | Driven. Turn timing good, leans too steep (softened in beta 1.11) |
 | beta 1.9 | 200 | Driven. Turning fine |
 | beta 1.8 | 199, most likely | Turning broke on the road although the emulator showed it working |
 | beta 1.4 | 195 | Driven. Leaned on straight roads |
+| beta 1.0 | 190 | Tried in the car. The owner loved it |
+| beta 0.x, the shark | 171 to 176, 178, 181 | Tried. It ran, with a few screen bugs. The boot sound was scratchy and cut in and out, so it was dropped |
