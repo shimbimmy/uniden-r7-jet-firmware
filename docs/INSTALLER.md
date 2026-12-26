@@ -18,7 +18,7 @@
 1. Open the [**installer**](https://shimbimmy.github.io/uniden-r7-jet-firmware/installer/) in your browser.
 2. Get Uniden's firmware **1.53 for the R7**, US version, from [Uniden's download page](https://www.uniden.info/download/index.cfm?s=R7). Unzip it if needed. **Keep this file.** You need it to go back.
 3. Drop the `.bin` file on the installer page.
-4. **Pick your area.** It is the one thing you have to choose, for sunrise and sunset. It stays on the page and in your file.
+4. **Pick your area**, for sunrise and sunset. It is the one thing you have to choose, unless you want it to be always day or always night. It stays on the page and in your file.
 5. Pick your other options, or leave them as they are. The preview runs the very file you are about to save.
 6. Read the risks, tick the box and click **Download the themed file**.
 7. [Play around with it on the bench](#play-around-with-it-first) first.
@@ -70,7 +70,7 @@ The first text comes about half of the time. Leave all three empty and the plane
 ### Sky and your area
 <img src="../media/installer/sky.webp" alt="Daylight at 9:30 PM and night at 12:30 PM" width="100%">
 
-"Real day and night" follows the sunrise and sunset where you are. Pick the city nearest to you, or **Somewhere else** and type in latitude and longitude. No area is set for you, and without one the file can't be made. The clock on the screen is not affected.
+"Real day and night" follows the sunrise and sunset where you are. Pick the city nearest to you, or **Somewhere else** and type in latitude and longitude. No area is set for you, and without one this choice can't be saved. "Always day" and "always night" need none. The clock on the screen is not affected.
 
 ### Snow
 <img src="../media/installer/snow.webp" alt="The mountains with snow and without" width="100%">
@@ -104,7 +104,7 @@ _Clips on this page: version 1.0 (build 239) in the emulator, from files this in
 
 **Checked again before it was added here**
 - It refused a damaged file, an incomplete file and two that already had the theme.
-- It did not make a file before an area was picked.
+- With real day and night, it did not make a file before an area was picked.
 - It did not try to load anything from the internet, and it holds no Uniden code.
 - Two files it made, one standard and one with a new name, color, background and banner text, ran on the [bench](BENCH.md): start-up, all visitors, every kind of alert and every message.
 
