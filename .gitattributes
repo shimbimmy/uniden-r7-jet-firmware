@@ -1,2 +1,3 @@
-installer/*.html -text
-bench/*.html -text
+installer/*.html -text linguist-generated
+bench/*.html -text linguist-generated
+firmware/bench/cpu.js linguist-generated
