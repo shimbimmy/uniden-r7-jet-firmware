@@ -163,4 +163,4 @@ Download the longer videos: [in the sky](../media/video/visitors-sky.mp4?raw=tru
 </table>
 
 ## How they are counted
-38 different visitors. The falcon and the eagle count as two, and so do the two eclipses, the two dragons, and the two trains. Jet formations count as one, and colors do not count.
+42 different visitors. Falcon and eagle count as two, and so do bats and space station, the two eclipses, the two dragons, the two trains, and the two UFO visits. The [installer](INSTALLER.md) has one box for each of these pairs, so it shows 36. Helicopters, street races and jet formations count as one each, and colors do not count.

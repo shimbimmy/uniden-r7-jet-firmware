@@ -2,6 +2,8 @@
 
 [← Back to the front page](../README.md)
 
+**Made your own theme with the [installer](INSTALLER.md)? Play around with it here.**
+
 The bench is an R7 in your browser. Give it a firmware file and it runs the real program on an emulated R7 processor, so you see what that file does **before** it goes on a detector.
 
 <img src="../media/bench/bench.png" alt="The bench with preview build 237: a dragon passes, with sliders for time, speed, heading and altitude below" width="100%">
@@ -31,9 +33,9 @@ Sound, buttons, radar reception, the update itself, and how the colors look on t
 
 ## What was tested
 In Chromium, offline, from an empty folder with only this file in it:
-- Uniden's file, build 234 from the installer, and preview build 237 all loaded and ran: start, driving, a Ka alert and a message. The two themed files also showed visitors.
+- Uniden's file, build 234 from the installer (standard, and with a new name, color, background and banner text), and preview build 237 all loaded and ran: start, driving, a Ka alert and a message. The two themed files also showed visitors.
 - It refused a file that is not firmware.
 - It loaded nothing from the internet and reported no errors.
-- It holds no piece of Uniden's file of 16 bytes or more.
+- It holds none of Uniden's program or pictures. The only matches of 16 letters or more are names from the menu, such as "Auto Mute Memory".
 
 The clips in this repository were filmed with the same emulator.

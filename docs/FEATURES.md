@@ -39,7 +39,7 @@ One is picked by chance at every start and stays on every screen until power-off
 27 things in five sets, plus reflectors and lava cracks. They sit on both sides in random order and pass at your real speed.
 
 ## Visitors
-38 visitors with varieties, dealt from a shuffled deck about every 42 seconds.
+42 visitors with varieties, dealt from a shuffled deck about every 42 seconds.
 
 🆕 Many are [drawn again](VISITORS.md#what-36-draws-better), with trails, light on the road, reflections and shimmering hot air.
 

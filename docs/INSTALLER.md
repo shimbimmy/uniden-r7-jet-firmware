@@ -9,7 +9,7 @@ The themed firmware contains Uniden's code, so it cannot be shared. The installe
 >
 > It moves to 3.6, the version in most pictures of this repository, after the owner has driven with that one.
 
-**On this page:** [Use it](#use-it) · [Options](#options) · [Good to know](#good-to-know) · [What was tested](#what-was-tested) · [Risks](#risks)
+**On this page:** [Use it](#use-it) · [Play around with it first](#play-around-with-it-first) · [Options](#options) · [Good to know](#good-to-know) · [What was tested](#what-was-tested) · [Risks](#risks)
 
 ## Use it
 1. Open [**SHIMRADAR_installer.html**](../installer/SHIMRADAR_installer.html) on GitHub and click **Download raw file**, the arrow at the top right of the file. GitHub shows only the code of the page, so it has to be on your computer.
@@ -18,8 +18,15 @@ The themed firmware contains Uniden's code, so it cannot be shared. The installe
 4. Drop the `.bin` file on the installer page.
 5. Pick your options, or leave everything as it is. The preview runs the very file you are about to save.
 6. Read the risks, tick the box and click **Download the themed file**.
-7. If you like, try the saved file on the [bench](BENCH.md) first: every visitor, every alert, any time of day.
+7. [Play around with it on the bench](#play-around-with-it-first) first.
 8. Put it on the detector. The steps are in [FLASHING.md](FLASHING.md).
+
+## Play around with it first
+The preview on the installer page shows only a few scenes. The [**bench**](BENCH.md) shows everything: load the file you just saved, then drive, turn, change the time of day, call up any visitor and set off every alert.
+
+<p align="center"><img src="../media/bench/your-theme.png" alt="The bench running a file from the installer: purple HUD, city at midnight, a street race passing" width="70%"></p>
+
+Not happy with something? Go back to the installer, change the option and save the file again.
 
 ## Options
 Eight things can be changed. Leave them alone and you get the standard theme.
@@ -66,7 +73,7 @@ The first text comes about half of the time. Leave all three empty and the plane
 ### Visitors
 <p align="center"><img src="../media/installer/visitors.png" alt="The list of visitors with boxes to tick" width="75%"></p>
 
-At least 4 by day and 4 by night have to stay. What each one looks like is on the [visitors page](VISITORS.md).
+36 boxes cover all 42 visitors, because six boxes hold a pair, such as falcon and eagle. At least 4 by day and 4 by night have to stay. What each one looks like is on the [visitors page](VISITORS.md).
 
 ### Build number
 Uniden's update tool skips a file whose number is not higher than the one on the detector. So when you change your mind later, type in the number the detector shows now.
@@ -78,6 +85,7 @@ _Clips on this page: version 3.5 (build 234) in the emulator, from files this in
 ## Good to know
 - **Sunrise and sunset** are usually right to about 5 minutes up to latitude 45. In midwinter they are 10 to 25 minutes off near latitude 50, and more than an hour near 60. Places beyond 60 cannot be chosen.
 - **The clock** is Uniden's own. Set its time zone in the R7's menu.
+- **Some colors beside the road are wrong** in 3.5, such as a purple roof on the log cabin. Alerts are not affected. The fix comes with 3.6.
 - **Snow** follows the northern winter, also in the southern half of the world.
 - **Only Uniden's untouched US file, version 1.53 for the R7,** is accepted. Any date of the camera list is fine.
 
@@ -95,6 +103,7 @@ _Clips on this page: version 3.5 (build 234) in the emulator, from files this in
 - With Uniden's file and no options, it made exactly the file that was tested.
 - It refused a damaged file, an incomplete file and one that already had the theme.
 - It worked offline and did not try to load anything from the internet.
+- A file it made with four options changed (name, color, background, banner texts) loaded and ran on the [bench](BENCH.md): start-up film, a visitor and a Ka alert.
 - It holds no piece of Uniden's file of 16 bytes or more, apart from plain filler where the same byte or two repeat.
 
 ## Risks

@@ -26,13 +26,14 @@ The owner approved the new look, and **builds 235, 236 and 237 are previews of i
 | **Visitors** | Police chase, street race, formula car, both dragons, tornado, rocket, black hole, both UFO visits, helicopters, jet formation, trains, fireball, comet, meteors, shooting stars and rainbow drawn again |
 | **Light and air** | Trails, light on the road and the hills, reflections at night, shimmering hot air |
 | **Start-up film** | A new one, still 2.7 seconds |
+| **Fixed** | The [wrong colors](STATUS.md#known-limits) beside the road, which came in with 3.5. Fixed in build 238, not in the previews |
 
-Checked in the emulator only, and still in review. The pictures on these pages are from build 237. Speed and alert numbers follow with the finished build.
+Checked in the emulator only. Build 238 is going through the full test round now. The pictures on these pages are from build 237. Speed and alert numbers follow with the finished build.
 
 ## 3.x: the world
 | Version | Build | Date | What changed | On the real R7 |
 | --- | --- | --- | --- | --- |
-| **3.5** | 233 | Dec 25, 2026 | Same look as 3.4. Uses 24 KB of the extra working memory: more room to spare, and an alert picture with four signals is drawn in 25 ms instead of 29. [Installer](INSTALLER.md) with options | No report yet |
+| **3.5** | 233 | Dec 25, 2026 | Same look as 3.4. Uses 24 KB of the extra working memory: more room to spare, and an alert picture with four signals is drawn in 25 ms instead of 29. [Installer](INSTALLER.md) with options. Some roadside things have [wrong colors](STATUS.md#known-limits) | No report yet |
 | **3.4** | 229 | Dec 25, 2026 | The cars of the street race are always drawn, also when the detector starts without the boot film. The same for the airliner and the tornado | **Driven**, works, as build 232 from the installer |
 | 3.3 | 228 | Dec 25, 2026 | After a start, the compass and skyline swing to the first direction instead of jumping | No report yet |
 | 3.2 | 227 | Dec 25, 2026 | 27 roadside things, reflectors, lava cracks. **Fixes the freeze of 3.0 and 3.1** | No report yet |

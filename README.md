@@ -59,7 +59,7 @@ The [**installer**](docs/INSTALLER.md) is a web page that you open on your own c
 | **Background** | A surprise at every start, or always the same one of the four |
 | **Sky** | The real day and night of your area (33 US cities, or your own spot on the map), always day, or always night |
 | **Snow** | From December to February, or never |
-| **Visitors** | Tick the ones you want: 36 boxes, by day, by night and for special days |
+| **Visitors** | Tick the ones you want: 36 boxes for all 42, by day, by night and for special days |
 | **Build number** | So Uniden's update tool accepts the file when you change your mind later |
 
 <table>
@@ -73,6 +73,13 @@ The [**installer**](docs/INSTALLER.md) is a web page that you open on your own c
 </table>
 
 [**All options with pictures, and how to use it →**](docs/INSTALLER.md)
+
+### Then play around with it
+Done with the installer? Load the file you just saved into the [**bench**](docs/BENCH.md), an R7 that runs in your browser. Drive at any speed, turn, climb, change the time of day, call up any visitor and set off every alert. It is your own theme, before it goes anywhere near your detector.
+
+<p align="center"><img src="media/bench/your-theme.png" alt="The bench running a file from the installer: purple HUD, city at midnight, a street race passing" width="70%"><br><sub>A file from the installer on the bench: purple HUD, always the city</sub></p>
+
+[**Get the bench →**](docs/BENCH.md)
 
 > The installer makes version 3.5 for now. It moves to 3.6 after the owner has driven with that one. The options were tested in the emulator only, not on a real R7 yet.
 
@@ -93,7 +100,7 @@ One is picked by chance every time you switch on. It stays for the whole drive, 
 
 Each one has its own day, sunset, night and snow. [**See them all →**](docs/HORIZONS.md)
 
-## 38 visitors
+## 42 visitors
 
 About every 42 seconds something passes by. They are dealt like a deck of cards, so you see each one before any comes back, in a new order after every start.
 
@@ -116,7 +123,7 @@ About every 42 seconds something passes by. They are dealt like a deck of cards,
 </tr>
 </table>
 
-[**See all 38 with their varieties →**](docs/VISITORS.md)
+[**See all 42 with their varieties →**](docs/VISITORS.md)
 
 ## It moves with you
 
@@ -195,7 +202,7 @@ Measured from the home screen in the emulator, not on a real R7. The new visuals
 | **Real sky** | Day, sunset, night and moon phase from the GPS date and time |
 | **4 horizons** | Mountains, city, neon city, volcano, each with a landmark |
 | **27 roadside things** | Deer, cabins, cranes, billboards, robots, lava pools, sorted by horizon |
-| **38 visitors** | Many with varieties: car colors, liveries, dragons, train types, jet tricks |
+| **42 visitors** | Many with varieties: car colors, liveries, dragons, train types, jet tricks |
 | **Winter** | Snow from December to February, settling on everything |
 | **Radar alerts** | X, K, Ka, MRCD, Gatso RT3 and RT4, POP. X, K and Ka each have their own jet and color |
 | **Other alerts** | Laser with gun name, speed cameras, red light cameras, overspeed, marked spots |
