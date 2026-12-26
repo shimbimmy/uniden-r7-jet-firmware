@@ -31,7 +31,7 @@ GitHub does not see the chats. A change shows up here only after one of these up
 The installer and the bench are opened through GitHub Pages: [https://shimbimmy.github.io/uniden-r7-jet-firmware/installer/](https://shimbimmy.github.io/uniden-r7-jet-firmware/installer/) and [https://shimbimmy.github.io/uniden-r7-jet-firmware/bench/](https://shimbimmy.github.io/uniden-r7-jet-firmware/bench/). Pages serves the files of `main` as they are, so a push updates them after a minute or two. `index.html` in the main folder is the small start page, and `.nojekyll` keeps GitHub from rebuilding anything.
 
 ## Going public
-Only the owner does this. The links to the installer and the bench do not open before step 2. Before that, the installer for 1.0 has to be in, and the older installer files come out of the history, after a private backup.
+Only the owner does this. The links to the installer and the bench do not open before step 2. Before that, 1.0 has to pass its test round, and the older installer files come out of the history, after a private backup.
 1. **Settings**, **General**, at the bottom: **Change repository visibility**, **Public**.
 2. **Settings**, **Pages**: under **Branch** choose `main` and `/ (root)`, then **Save**.
 3. **Settings**, **General**, **Social preview**, **Edit**: upload `media/social-preview.png`.

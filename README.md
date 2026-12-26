@@ -61,7 +61,7 @@ The [**installer**](https://shimbimmy.github.io/uniden-r7-jet-firmware/installer
 | **Start-up name** | Your own, up to 9 letters |
 | **Banner plane** | Up to three texts of your own, or no plane at all |
 | **Background** | A surprise at every start, or always the same one of the four |
-| **Sky** | The real day and night of your area (33 US cities, or your own spot on the map), always day, or always night |
+| **Sky** | The real day and night of your area, always day, or always night. You pick one of 33 US cities or type in your own spot |
 | **Snow** | From December to February, or never |
 | **Visitors** | Tick the ones you want: 36 boxes for all 42, by day, by night and for special days |
 | **Build number** | So Uniden's update tool accepts the file when you change your mind later |
@@ -85,7 +85,7 @@ Done with the installer? Load the file you just saved into the [**bench**](https
 
 **[Open the bench](https://shimbimmy.github.io/uniden-r7-jet-firmware/bench/)** · [What it can do](docs/BENCH.md)
 
-> The file here still makes **beta 3.5**: the same screens and visitors, with simpler drawings than in these pictures. The one for 1.0 replaces it. The options were tested in the emulator only, not on a real R7 yet.
+> The installer makes version 1.0. That version and the options were tested in the emulator only, not on a real R7 yet.
 
 ## Four horizons
 
@@ -280,7 +280,7 @@ Six HUD colors are in the [installer](docs/INSTALLER.md#hud-color). The colors o
 | --- | --- |
 | **Version 1.0** | In its final round of tests in the emulator. After that it goes on a real R7 |
 | **On a real R7** | The owner has driven with betas, most recently beta 3.4, and it works. 1.0 has not been on a real R7 yet |
-| **The installer** | Still makes beta 3.5, until the one for 1.0 is ready |
+| **The installer** | Makes 1.0. If the last tests find something, a new one replaces it |
 
 What was tested, and the known limits: [docs/STATUS.md](docs/STATUS.md).
 

@@ -37,7 +37,8 @@ Sound, buttons, radar reception, the update itself, and how the colors look on t
 
 ## What was tested
 In Chromium, offline, from an empty folder with only this file in it:
-- Uniden's file, a file from the installer (build 234, standard and with a new name, color, background and banner text) and build 237 all loaded and ran: start, driving, a Ka alert and a message. The two themed files also showed visitors.
+- **Version 1.0:** build 238 and two files from the installer (build 239, standard and with a new name, color, background and banner text) all ran: the four kinds of start, all visitors, every kind of alert and every message.
+- Uniden's own file and a beta file loaded and ran too.
 - It refused a file that is not firmware.
 - It loaded nothing from the internet and reported no errors.
 
