@@ -180,6 +180,12 @@ The round scope in the middle says where the signal is and how strong it is:
 
 **And your own speed?** The scope follows the signal, not the car. Your speed stays in the small box at the bottom left, and the road under the jet keeps running as fast as you drive.
 
+### And when it is gone
+
+<img src="media/alerts/clear-slow.webp" alt="The Ka jet, the K jet and the X jet flying away at the same time, slowed down" width="100%">
+
+**CLEAR.** The jet of that band pulls up and flies away. Here are all three, slowed down. [More about it →](docs/ALERTS.md#clear-the-jet-flies-away)
+
 [**See every alert, card and screen →**](docs/ALERTS.md)
 
 ## Built for speed

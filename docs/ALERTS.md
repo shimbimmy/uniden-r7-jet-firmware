@@ -10,7 +10,7 @@
 
 [Download the longer video](../media/video/alerts.mp4?raw=true) · [How fast alerts are](PERFORMANCE.md) · [How the screen reacts to driving](MOTION.md)
 
-**On this page:** [The parts of an alert](#the-parts-of-an-alert) · [The radar scope](#the-radar-scope) · [From first contact to CLEAR](#from-first-contact-to-clear) · [Several signals](#several-signals-at-once) · [Bands](#radar-bands) · [Laser, cameras and speed](#laser-cameras-and-speed) · [Quiet signals](#quiet-signals) · [Cards](#cards) · [Start-up](#start-up-and-driving)
+**On this page:** [The parts of an alert](#the-parts-of-an-alert) · [The radar scope](#the-radar-scope) · [From first contact to CLEAR](#from-first-contact-to-clear) · [CLEAR](#clear-the-jet-flies-away) · [Several signals](#several-signals-at-once) · [Bands](#radar-bands) · [Laser, cameras and speed](#laser-cameras-and-speed) · [Quiet signals](#quiet-signals) · [Cards](#cards) · [Start-up](#start-up-and-driving)
 
 ## The parts of an alert
 
@@ -57,11 +57,36 @@ The round scope in the middle answers two questions at a glance: **where** is it
 2. **The bars** show the strength, from 1 to 8. One bar always stays lit while it beeps.
 3. **LOCKED** at six bars and up. The sky turns red. At eight bars the whole frame flashes.
 4. **OUTBOUND.** The signal has been dropping for about a second. The jet turns away, lights its burners and drops flares.
-5. **CLEAR.** The jet flies off after every alert, weak ones too, with a trail behind it.
+5. **CLEAR.** The signal is gone and [the jet flies away](#clear-the-jet-flies-away).
 
 <img src="../media/alerts/outbound.webp" alt="The jet turns away with flares, then flies off after the alert" width="100%">
 
 _New in 3.6: the slow turn, the burners, the flares and the trail._
+
+## CLEAR: the jet flies away
+The signal is gone. You are back on the road at once, and the jet that was guarding you pulls up past your speed and away to the right, burners lit. **CLEAR** opens behind it.
+
+<img src="../media/alerts/clear-slow.webp" alt="The Ka jet, the K jet and the X jet flying away at the same time, slowed down" width="100%">
+
+_The three jets side by side, three times slower than real._
+
+<table>
+<tr>
+<td width="50%" align="center"><img src="../media/alerts/clear-ka.webp" alt="The Ka jet flies away" width="100%"><br><b>The Ka jet</b><br><sub>Two tails, two burners. Also after MRCD, Gatso RT3 and Gatso RT4</sub></td>
+<td width="50%" align="center"><img src="../media/alerts/clear-k.webp" alt="The K jet flies away" width="100%"><br><b>The K jet</b><br><sub>One tail, one big burner, one trail. Also after POP</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="../media/alerts/clear-x.webp" alt="The X jet flies away" width="100%"><br><b>The X jet</b><br><sub>Wide wings, two small burners</sub></td>
+<td width="50%" align="center"><img src="../media/alerts/clear-laser.webp" alt="CLEAR after a laser alert" width="100%"><br><b>Laser</b><br><sub>No jet here, only CLEAR</sub></td>
+</tr>
+</table>
+
+- **It is the jet of the band you just had,** and it leaves after every radar alert. One bar gets the same exit as eight.
+- **It is quick.** The jet is gone in under a second, and CLEAR stays for a little over one. The trail behind it glows out.
+- **It never holds up a new signal.** If something comes back while the jet is still leaving, the alert is on the screen again right away.
+- Speed cameras, red light cameras and overspeed end without CLEAR.
+
+_New in 3.6: the trail._
 
 ## Several signals at once
 

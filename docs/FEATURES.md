@@ -56,6 +56,7 @@ One is picked by chance at every start and stays on every screen until power-off
 - **Radar scope:** an arrow for front, side or rear, a dot that slides in as the signal grows, and a beam that turns faster. [How to read it](ALERTS.md#the-radar-scope).
 - 🆕 The jet turns away in full 3D with burners and flares, and leaves a trail when it flies off.
 - **INBOUND, LOCKED, OUTBOUND and CLEAR** tell you which way it is going.
+- **CLEAR:** when the signal is gone, [the jet of that band flies away](ALERTS.md#clear-the-jet-flies-away).
 - **Several signals:** the strongest gets the big jet, the others a list with band, direction and strength.
 - **Laser** with the name of the gun and your speed.
 - **Speed and red light cameras** with the distance.

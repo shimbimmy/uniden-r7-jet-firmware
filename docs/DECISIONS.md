@@ -40,4 +40,5 @@ Rules the owner has set. A newer message from the owner wins over this page.
 - December 25, 2026: the recovery steps go in the docs, marked as untested.
 - December 25, 2026: the source code goes in, so that people can modify and fix it. It comes from the finished build.
 - December 25, 2026: the README explains the radar scope and how the screen moves with speed, turns and altitude. The bench goes into the repository, and the installer section invites people to play around with their own theme on it.
+- December 25, 2026: the alerts page gets a section on the CLEAR animation, with all the jets.
 - Keep it private, with no `.bin` files or Uniden code in it.
