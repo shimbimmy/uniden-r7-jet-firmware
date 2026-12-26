@@ -10,7 +10,7 @@
 <img src="media/badges/build.svg" alt="build: 238">
 <img src="media/badges/base.svg" alt="based on: stock 153.150.127">
 <img src="media/badges/tested.svg" alt="1.0: in final testing">
-<img src="media/badges/unofficial.svg" alt="unofficial: personal use">
+<img src="media/badges/unofficial.svg" alt="unofficial: not by Uniden">
 
 [**Installer**](docs/INSTALLER.md) · [**Horizons**](docs/HORIZONS.md) · [**Visitors**](docs/VISITORS.md) · [**It moves with you**](docs/MOTION.md) · [**Alerts and screens**](docs/ALERTS.md) · [**Roadside**](docs/ROADSIDE.md) · [**All features**](docs/FEATURES.md) · [**Performance**](docs/PERFORMANCE.md) · [**Questions**](#questions) · [**Warnings**](WARNINGS.md)
 

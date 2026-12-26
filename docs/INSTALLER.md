@@ -23,7 +23,7 @@
 6. [Play around with it on the bench](#play-around-with-it-first) first.
 7. Put it on the detector. The steps are in [FLASHING.md](FLASHING.md). This part needs a Windows PC.
 
-_No internet later? Save the page in your browser and open it from your computer. It works the same._
+_For later without internet: save the page from your browser as "HTML only" and open that file. It works the same._
 
 ## Play around with it first
 The preview on the installer page shows only a few scenes. The [**bench**](https://shimbimmy.github.io/uniden-r7-jet-firmware/bench/) shows everything: load the file you just saved, then drive, turn, change the time of day, call up any visitor and set off every alert.

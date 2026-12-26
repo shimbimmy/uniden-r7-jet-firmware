@@ -17,7 +17,7 @@ The bench is an R7 in your browser. Give it a firmware file and it runs the real
 
 Your files stay in your browser and nothing is uploaded.
 
-_No internet later? Save the page in your browser and open it from your computer. It works the same._
+_For later without internet: save the page from your browser as "HTML only" and open that file. It works the same._
 
 ## What you can try
 | Tab | What it does |
