@@ -94,7 +94,7 @@ footer{border-top:1px solid var(--line);padding-top:22px;color:var(--dim);font-s
 <fieldset><legend>Background</legend><p class="hint">“Surprise me” picks one of the four at every start.</p><div class="pick" id="oback"></div></fieldset>
 <fieldset><legend>Snow</legend><div class="pick" id="osnow"></div></fieldset>
 <fieldset><legend>Visitors</legend><p class="hint">Untick the ones you don’t want to see.</p><div id="ovis"></div><p class="warn" id="wvis" role="status"></p></fieldset>
-<fieldset><legend>Already have this theme on your detector?</legend><p class="hint">Uniden’s tool skips a file whose build number isn’t higher than the one installed. Type the build number you have now, and this file gets the next one. Leave it empty the first time.</p><input type="number" id="onum" min="1" max="999" step="1" placeholder="Build number, such as @@BUILD@@" aria-label="Build number on your detector now"></fieldset>
+<fieldset><legend>Already have this theme on your detector?</legend><p class="hint">Uniden’s tool may skip a file whose build number isn’t higher than the one installed. Type the build number you have now, and this file gets the next one. Leave it empty the first time.</p><input type="number" id="onum" min="1" max="999" step="1" placeholder="Build number, such as @@BUILD@@" aria-label="Build number on your detector now"></fieldset>
 <button type="button" class="mini" id="reset">Back to the standard theme</button>
 </section>
 
@@ -131,11 +131,11 @@ footer{border-top:1px solid var(--line);padding-top:22px;color:var(--dim);font-s
 <p>Don’t use the tool’s <strong>Update</strong> tab for this. It puts Uniden’s newest firmware on the detector instead.</p>
 <details>
 <summary>Going back to Uniden’s firmware</summary>
-<p><span class="tag">Untested by us.</span> In <strong>Download Files</strong>, choose Uniden’s own 1.53 file, tick <strong>Recovery Mode</strong> and click <strong>Start Download</strong>. Save your settings first, because this can reset them.</p>
+<p>Save your settings first. In <strong>Download Files</strong>, choose Uniden’s own 1.53 file and click <strong>Start Download</strong>. We’ve done this on a real R7, and it works without <strong>Recovery Mode</strong>.</p>
 </details>
 <details>
 <summary>If the detector doesn’t start</summary>
-<p><span class="tag">Untested by us.</span> Unplug USB and power. Hold <strong>VOL-</strong> and <strong>VOL+</strong> while you plug the USB cable in. Then flash Uniden’s own file with <strong>Recovery Mode</strong> ticked, as above.</p>
+<p><span class="tag">Untested by us.</span> Unplug USB and power. Hold <strong>VOL-</strong> and <strong>VOL+</strong> while you plug the USB cable in. Then flash Uniden’s own file in <strong>Download Files</strong>, with <strong>Recovery Mode</strong> ticked.</p>
 </details>
 </section>
 

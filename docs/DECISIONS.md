@@ -33,6 +33,6 @@ Rules the owner has set. A newer message from the owner wins over this page.
 - The license is MIT.
 - The source code is here so that people can modify and fix it.
 - The installer has the options that need no other firmware code.
-- The recovery steps are in the docs, marked as untested.
+- The recovery steps are in the docs, and what nobody has tried is marked as untested.
 - No `.bin` files and no Uniden code.
 - No photos of the owner's detector. Every picture is the theme running in the emulator.

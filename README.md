@@ -53,7 +53,7 @@ The [**installer**](https://shimbimmy.github.io/uniden-r7-jet-firmware/installer
 **[Open the installer](https://shimbimmy.github.io/uniden-r7-jet-firmware/installer/)** · [How to use it](docs/INSTALLER.md)
 
 > [!CAUTION]
-> **At your own risk.** This is not made, approved or supported by Uniden. Putting modified firmware on your R7 can break it, and the ways to rescue it [have not been tested](docs/FLASHING.md#what-has-been-tried). It may also affect the warranty. If you can't afford to lose the detector, enjoy the pictures and the [bench](docs/BENCH.md) instead.
+> **At your own risk.** This is not made, approved or supported by Uniden. Putting modified firmware on your R7 can break it, and the way to rescue one that no longer starts [has not been tested](docs/FLASHING.md#what-has-been-tried). It may also affect the warranty. If you can't afford to lose the detector, enjoy the pictures and the [bench](docs/BENCH.md) instead.
 
 | You can change | Choices |
 | --- | --- |
@@ -270,7 +270,7 @@ No, only on the Uniden R7. The installer refuses other files. Do not try to forc
 <details>
 <summary><b>How do I go back to Uniden's firmware?</b></summary>
 
-Uniden's update tool should put its own 1.53 back on. The steps are in [FLASHING.md](docs/FLASHING.md#go-back-to-an-older-version-or-to-unidens), but **they are untested**: the owner has never gone back or used Recovery Mode. Keep Uniden's file.
+Put Uniden's own 1.53 back on with Uniden's update tool. **The owner has done it on their R7, and it works**, without Recovery Mode. The steps are in [FLASHING.md](docs/FLASHING.md#go-back-to-an-older-version-or-to-unidens). Keep Uniden's file, and save your settings first.
 </details>
 
 <details>

@@ -14,7 +14,7 @@
 
 The second number simply counts up, so 1.10 comes after 1.9.
 
-**Every version also has a build number**, and that is the number the detector shows. Uniden's updater reads it. It is a whole number that goes up every time, or the updater skips the file. So 1.0 is build 238, although beta 3.5 was build 233.
+**Every version also has a build number**, and that is the number the detector shows. Uniden's updater reads it. It is a whole number that goes up every time, or the updater may skip the file. So 1.0 is build 238, although beta 3.5 was build 233.
 
 ## 1.0
 Build 238, December 25, 2026. **Driven** by the owner, who called it perfect. Everything it does is on the [features page](FEATURES.md), and what was tested on the [status page](STATUS.md). The [installer](INSTALLER.md) makes the same theme as build 239, with your own options.

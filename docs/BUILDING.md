@@ -34,7 +34,7 @@ The build checks that your file is Uniden's own. At the end it checks that nothi
 Give the banner plane another text:
 
 1. In `theme/shark.c`, look for `NOT TODAY OFFICER` and type something else, up to 19 characters. Capital letters, numbers, space and `. : / -` work, and `;` gives an exclamation mark. The text is there twice, so it comes more often.
-2. In `theme/patch.py`, raise the number in `VER=`. **Every file you flash needs a higher number than the one on the detector**, or Uniden's tool skips it.
+2. In `theme/patch.py`, raise the number in `VER=`. **Every file you flash needs a higher number than the one on the detector**, or Uniden's tool may skip it.
 3. Run `bash build.sh`.
 4. Load the new file on the [bench](BENCH.md) and call up **Banner plane**.
 

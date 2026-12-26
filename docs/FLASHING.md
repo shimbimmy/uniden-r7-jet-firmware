@@ -16,7 +16,8 @@ The owner has flashed many builds on their own R7, so flashing itself works. Whi
 | --- | --- | --- |
 | Flash a build with a higher number | Uniden, r7-theme-kit | ✅ Builds were flashed. ❔ These exact clicks are not confirmed |
 | Save and restore the settings | r7-theme-kit | ❔ No report |
-| Go back to an older version or to Uniden's | Uniden, r7-theme-kit | ❌ **Untested** |
+| Go back to Uniden's 1.53, without Recovery Mode | Uniden | ✅ **Done, it works** |
+| Go back to an older themed version | r7-theme-kit | ❌ **Untested** |
 | Recovery Mode | r7-theme-kit | ❌ **Untested** |
 | Rescue a detector that does not start | r7-theme-kit | ❌ **Untested** |
 
@@ -29,7 +30,7 @@ The owner has flashed many builds on their own R7, so flashing itself works. Whi
 
 **Then**
 1. Look up the version in [STATUS.md](STATUS.md). Was it only tested in the emulator?
-2. Check that its **build number is higher** than the one on the detector. The tool skips a version that is not newer.
+2. Check that its **build number is higher** than the one on the detector. The tool may skip a version that is not newer.
 3. Try the file on the [bench](BENCH.md). Look at the start-up and the alerts.
 4. Unplug the power cord from the RJ11 port. Uniden warns that power there during an update can damage the unit.
 
@@ -64,15 +65,16 @@ If your settings are gone afterwards, open the saved file in **User Setting** an
 Write down what happened, with the time and speed, and put it in a [bug report](../../../issues/new?template=bug_report.yml).
 
 ## Go back to an older version, or to Uniden's
-> **Untested.** The owner has never done this on their R7. Do it at home the first time, parked, and not when you need the detector that day.
+> **The owner has gone back to Uniden's 1.53 on their R7, and it works.** They did not tick Recovery Mode. Going back to an older themed version is untested. Do it at home the first time, parked, and not when you need the detector that day.
 
-An older version has a lower build number, so the tool would normally skip it. According to r7-theme-kit, **Recovery Mode** makes it accept the file anyway. Uniden's own guide for going back does not mention that box.
+Leave **Recovery Mode** unticked. The owner did not need it, and Uniden's own guide for going back does not mention it.
 
-1. Save your settings first. Recovery Mode can reset them.
+1. Save your settings first.
 2. Open **Download Files**, click **Open** and choose the older file, or Uniden's 1.53.
-3. Tick **Recovery Mode**.
-4. Click **Start Download** and wait until the tool says it is finished.
-5. Start the detector and [check it while parked](#check-it-while-parked). With Uniden's file you see Uniden's own screens again.
+3. Click **Start Download** and wait until the tool says it is finished.
+4. Start the detector and [check it while parked](#check-it-while-parked). With Uniden's file you see Uniden's own screens again.
+
+If the tool skips the file because its number is lower, r7-theme-kit says that ticking **Recovery Mode** makes it accept the file. That is untested here, and it can reset your settings.
 
 ## If the detector does not start
 > **Untested.** The owner has never done this on their R7, and it is not in Uniden's guide. The r7-theme-kit authors write that other owners nearly always rescued a failed update this way, but that they know of no test with a badly broken theme. **Never break a detector on purpose to try this.**

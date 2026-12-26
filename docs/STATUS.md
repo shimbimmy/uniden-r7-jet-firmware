@@ -31,6 +31,7 @@ How fast alerts are next to Uniden's firmware is on the [performance page](PERFO
 ## What the owner's own R7 has shown
 | Version | Build | Result |
 | --- | --- | --- |
+| Uniden's own 1.53 | 153 | **Put back on after the theme, without Recovery Mode. It works.** |
 | **1.0 from the installer** | 239 | **Driven, with real alerts. "Alerts were great, everything worked".** Options in that file: HUD color, start-up name, banner texts, fewer visitors, one fixed background and always day. The snow option and picking an area were not mentioned |
 | **1.0** | 238 | **Driven, "it was perfect".** Visitors behaved correctly and the horizons worked. Alerts were clear, mute and unmute worked, and so did a marked spot. The messages had the right background behind them |
 | beta 3.4 | 232 | Made with the first installer, the one without options. **Driven, works** |

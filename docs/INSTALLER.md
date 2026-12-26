@@ -7,7 +7,7 @@
 ### [Open the installer →](https://shimbimmy.github.io/uniden-r7-jet-firmware/installer/)
 
 > [!CAUTION]
-> **At your own risk.** This is a hobby project, not made, approved or supported by Uniden. Modified firmware can leave your R7 unusable, and the ways to rescue it or to go back are [**untested**](FLASHING.md#what-has-been-tried). It may affect the warranty. If losing the detector is not acceptable, do not flash.
+> **At your own risk.** This is a hobby project, not made, approved or supported by Uniden. Modified firmware can leave your R7 unusable, and the way to rescue one that no longer starts is [**untested**](FLASHING.md#what-has-been-tried). It may affect the warranty. If losing the detector is not acceptable, do not flash.
 
 > [!NOTE]
 > **It makes version 1.0 (build 239).** The owner has driven with a file from this installer on a real R7, with real alerts, and everything worked. [Which options were in it](#what-was-tested)
@@ -83,7 +83,7 @@ The first text comes about half of the time. Leave all three empty and the plane
 **Leaving some out does not change how often something passes by.** It stays about every 42 seconds. The ones you keep just come back sooner: with only four, you see the same one again after about 3 minutes.
 
 ### Build number
-Uniden's update tool skips a file whose number is not higher than the one on the detector. So when you change your mind later, type in the number the detector shows now.
+Uniden's update tool may skip a file whose number is not higher than the one on the detector. So when you change your mind later, type in the number the detector shows now.
 
 _Clips on this page: version 1.0 (build 239) in the emulator, from files this installer made._
 
@@ -113,7 +113,7 @@ _Clips on this page: version 1.0 (build 239) in the emulator, from files this in
 - Two files it made, one standard and one with a new name, color, background and banner text, ran on the [bench](BENCH.md): start-up, all visitors, every kind of alert and every message.
 
 ## Risks
-- **A bad flash can leave the detector unusable.** Recovery is [untested](FLASHING.md#if-the-detector-does-not-start) and not guaranteed.
+- **A bad flash can leave the detector unusable.** Rescuing one that no longer starts is [untested](FLASHING.md#if-the-detector-does-not-start) and not guaranteed.
 - **A bug in the theme could delay or hide an alert.** An emulator cannot prove how a real detector behaves.
 - **Nobody can test every mix of options** on a real R7.
 - Uniden's file holds a second screen program for R7s with another chip. The theme leaves that one alone, so it should simply not show up on such an R7. Nobody has tested one.
