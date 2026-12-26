@@ -2,29 +2,33 @@
 
 [← Back to the front page](../README.md)
 
-The themed firmware contains Uniden's code, so it cannot be shared. The installer solves that: **you bring Uniden's own file, and it adds the theme on your computer.** Nothing is uploaded, and the page holds none of Uniden's firmware.
+**You bring Uniden's own file, and the installer adds the theme to it in your browser.** Nothing is uploaded, and the page holds no Uniden code.
 
-> [!WARNING]
-> **The installer makes version 3.5 (build 234). That version and its options were tested in the emulator only, not on a real R7 yet.** The first installer, without options, made 3.4 (build 232). The owner drove with that one and it works.
->
-> It moves to 3.6, the version in most pictures of this repository, after the owner has driven with that one.
+### [Open the installer →](https://shimbimmy.github.io/uniden-r7-jet-firmware/installer/)
+
+> [!CAUTION]
+> **At your own risk.** This is a hobby project, not made, approved or supported by Uniden. Modified firmware can leave your R7 unusable, and the ways to rescue it or to go back are [**untested**](FLASHING.md#what-has-been-tried). It may affect the warranty. If losing the detector is not acceptable, do not flash.
+
+> [!NOTE]
+> **The file here still makes beta 3.5 (build 234)**, with simpler drawings than most pictures of this repository. The one for 1.0 replaces it. Beta 3.5 and the options were tested in the emulator only. The beta before it has been driven on a real R7.
 
 **On this page:** [Use it](#use-it) · [Play around with it first](#play-around-with-it-first) · [Options](#options) · [Good to know](#good-to-know) · [What was tested](#what-was-tested) · [Risks](#risks)
 
 ## Use it
-1. Open [**SHIMRADAR_installer.html**](../installer/SHIMRADAR_installer.html) on GitHub and click **Download raw file**, the arrow at the top right of the file. GitHub shows only the code of the page, so it has to be on your computer.
-2. Open the downloaded file in your browser. It also works without internet.
-3. Get Uniden's firmware **1.53 for the R7**, US version, from [Uniden's download page](https://www.uniden.info/download/index.cfm?s=R7). Unzip it if needed. **Keep this file.** You need it to go back.
-4. Drop the `.bin` file on the installer page.
-5. Pick your options, or leave everything as it is. The preview runs the very file you are about to save.
-6. Read the risks, tick the box and click **Download the themed file**.
-7. [Play around with it on the bench](#play-around-with-it-first) first.
-8. Put it on the detector. The steps are in [FLASHING.md](FLASHING.md).
+1. Open the [**installer**](https://shimbimmy.github.io/uniden-r7-jet-firmware/installer/) in your browser.
+2. Get Uniden's firmware **1.53 for the R7**, US version, from [Uniden's download page](https://www.uniden.info/download/index.cfm?s=R7). Unzip it if needed. **Keep this file.** You need it to go back.
+3. Drop the `.bin` file on the installer page.
+4. Pick your options, or leave everything as it is. The preview runs the very file you are about to save.
+5. Read the risks, tick the box and click **Download the themed file**.
+6. [Play around with it on the bench](#play-around-with-it-first) first.
+7. Put it on the detector. The steps are in [FLASHING.md](FLASHING.md). This part needs a Windows PC.
+
+_No internet later? Save the page in your browser and open it from your computer. It works the same._
 
 ## Play around with it first
-The preview on the installer page shows only a few scenes. The [**bench**](BENCH.md) shows everything: load the file you just saved, then drive, turn, change the time of day, call up any visitor and set off every alert.
+The preview on the installer page shows only a few scenes. The [**bench**](https://shimbimmy.github.io/uniden-r7-jet-firmware/bench/) shows everything: load the file you just saved, then drive, turn, change the time of day, call up any visitor and set off every alert.
 
-<p align="center"><img src="../media/bench/your-theme.png" alt="The bench running a file from the installer: purple HUD, city at midnight, a street race passing" width="70%"></p>
+<p align="center"><img src="../media/bench/your-theme.webp" alt="The bench running a file from the installer with a purple HUD: a street race, then a Ka alert" width="60%"></p>
 
 Not happy with something? Go back to the installer, change the option and save the file again.
 
@@ -78,33 +82,33 @@ The first text comes about half of the time. Leave all three empty and the plane
 ### Build number
 Uniden's update tool skips a file whose number is not higher than the one on the detector. So when you change your mind later, type in the number the detector shows now.
 
-_Clips on this page: version 3.5 (build 234) in the emulator, from files this installer made._
+_Clips on this page: beta 3.5 (build 234) in the emulator, from files this installer made._
 
 **Alerts come first.** The colors of the alerts are the same with every HUD color, and the options are not meant to change when or how an alert sounds. They only change stored texts, colors and numbers, not the program itself.
 
 ## Good to know
 - **Sunrise and sunset** are usually right to about 5 minutes up to latitude 45. In midwinter they are 10 to 25 minutes off near latitude 50, and more than an hour near 60. Places beyond 60 cannot be chosen.
 - **The clock** is Uniden's own. Set its time zone in the R7's menu.
-- **Some colors beside the road are wrong** in 3.5, such as a purple roof on the log cabin. Alerts are not affected. The fix comes with 3.6.
+- **Some colors beside the road are wrong** in beta 3.5, such as a purple roof on the log cabin. Alerts are not affected. It is fixed in 1.0.
 - **Snow** follows the northern winter, also in the southern half of the world.
 - **Only Uniden's untouched US file, version 1.53 for the R7,** is accepted. Any date of the camera list is fine.
 
 ## What was tested
 **On the real R7**
-- ✅ 3.4 (build 232) from the first installer, without options: the owner drove with it and it works.
-- ❌ 3.5 and the options: not tried yet.
+- ✅ Beta 3.4 (build 232) from an earlier installer, without options: the owner drove with it and it works.
+- ❌ Beta 3.5 and the options: not tried yet.
 
 **In the emulator**
 - Every option.
 - Alerts with two mixes of options, 66 drives next to Uniden's firmware. 65 matched. In the other one, with two signals and mute on, the screen moved to the second signal about 0.1 seconds late. The options did not cause it.
-- The full test round of 3.5 was ended early. The numbers are in [STATUS.md](STATUS.md).
+- The full test round of beta 3.5 was ended early. The numbers are in the [changelog](CHANGELOG.md#what-was-tested-on-the-betas).
 
 **Checked again before it was added here**
 - With Uniden's file and no options, it made exactly the file that was tested.
 - It refused a damaged file, an incomplete file and one that already had the theme.
 - It worked offline and did not try to load anything from the internet.
 - A file it made with four options changed (name, color, background, banner texts) loaded and ran on the [bench](BENCH.md): start-up film, a visitor and a Ka alert.
-- It holds no piece of Uniden's file of 16 bytes or more, apart from plain filler where the same byte or two repeat.
+- It holds no Uniden code.
 
 ## Risks
 - **A bad flash can leave the detector unusable.** Recovery is [untested](FLASHING.md#if-the-detector-does-not-start) and not guaranteed.

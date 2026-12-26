@@ -6,13 +6,13 @@
 
 **A fighter-jet HUD for the Uniden R7 radar detector.**
 
-<img src="media/badges/version.svg" alt="version: 3.5">
-<img src="media/badges/build.svg" alt="build: 233">
+<img src="media/badges/version.svg" alt="version: 1.0">
+<img src="media/badges/build.svg" alt="build: 238">
 <img src="media/badges/base.svg" alt="based on: stock 153.150.127">
-<img src="media/badges/tested.svg" alt="3.5 tested in: emulator only">
+<img src="media/badges/tested.svg" alt="1.0: in final testing">
 <img src="media/badges/unofficial.svg" alt="unofficial: personal use">
 
-[**Installer**](docs/INSTALLER.md) · [**Horizons**](docs/HORIZONS.md) · [**Visitors**](docs/VISITORS.md) · [**It moves with you**](docs/MOTION.md) · [**Alerts and screens**](docs/ALERTS.md) · [**Roadside**](docs/ROADSIDE.md) · [**All features**](docs/FEATURES.md) · [**Performance**](docs/PERFORMANCE.md) · [**Versions**](docs/CHANGELOG.md) · [**Warnings**](WARNINGS.md)
+[**Installer**](docs/INSTALLER.md) · [**Horizons**](docs/HORIZONS.md) · [**Visitors**](docs/VISITORS.md) · [**It moves with you**](docs/MOTION.md) · [**Alerts and screens**](docs/ALERTS.md) · [**Roadside**](docs/ROADSIDE.md) · [**All features**](docs/FEATURES.md) · [**Performance**](docs/PERFORMANCE.md) · [**Questions**](#questions) · [**Warnings**](WARNINGS.md)
 
 </div>
 
@@ -42,14 +42,18 @@ The beeps, the voices and the GPS chip's own code stay as Uniden made them.
 </tr>
 </table>
 
-> [!NOTE]
-> **These pictures show the coming version 3.6**, filmed from preview build 237 in the emulator at the theme's real 20 pictures a second. The installer still makes 3.5, which has the same screens and visitors with simpler drawings. [What is new in 3.6 →](docs/CHANGELOG.md#in-the-works-36)
+Every picture on this page is the real firmware running in an emulator, at the theme's real 20 pictures a second.
 
 Longer versions to download, because GitHub can't play them here: [tour](media/video/tour.mp4?raw=true) · [driving](media/video/moves.mp4?raw=true) · [horizons](media/video/horizons.mp4?raw=true) · [sky](media/video/visitors-sky.mp4?raw=true) · [ground](media/video/visitors-ground.mp4?raw=true) · [alerts](media/video/alerts.mp4?raw=true)
 
 ## Make it yours
 
-The [**installer**](docs/INSTALLER.md) is a web page that you open on your own computer. Drop in Uniden's own file, pick your options, watch the preview and save the themed file. It never uploads anything and holds none of Uniden's firmware.
+The [**installer**](https://shimbimmy.github.io/uniden-r7-jet-firmware/installer/) is a web page. Drop in Uniden's own file, pick your options, watch the preview and save the themed file. It all happens in your browser, and nothing is uploaded.
+
+**[Open the installer](https://shimbimmy.github.io/uniden-r7-jet-firmware/installer/)** · [How to use it](docs/INSTALLER.md)
+
+> [!CAUTION]
+> **At your own risk.** This is not made, approved or supported by Uniden. Putting modified firmware on your R7 can break it, and the ways to rescue it [have not been tested](docs/FLASHING.md#what-has-been-tried). It may also affect the warranty. If you can't afford to lose the detector, enjoy the pictures and the [bench](docs/BENCH.md) instead.
 
 | You can change | Choices |
 | --- | --- |
@@ -75,13 +79,13 @@ The [**installer**](docs/INSTALLER.md) is a web page that you open on your own c
 [**All options with pictures, and how to use it →**](docs/INSTALLER.md)
 
 ### Then play around with it
-Done with the installer? Load the file you just saved into the [**bench**](docs/BENCH.md), an R7 that runs in your browser. Drive at any speed, turn, climb, change the time of day, call up any visitor and set off every alert. It is your own theme, before it goes anywhere near your detector.
+Done with the installer? Load the file you just saved into the [**bench**](https://shimbimmy.github.io/uniden-r7-jet-firmware/bench/), an R7 that runs in your browser. Drive at any speed, turn, climb, change the time of day, call up any visitor and set off every alert. It is your own theme, before it goes anywhere near your detector.
 
-<p align="center"><img src="media/bench/your-theme.png" alt="The bench running a file from the installer: purple HUD, city at midnight, a street race passing" width="70%"><br><sub>A file from the installer on the bench: purple HUD, always the city</sub></p>
+<p align="center"><img src="media/bench/your-theme.webp" alt="The bench running a file from the installer with a purple HUD: a street race, then a Ka alert" width="60%"><br><sub>A file from the installer on the bench, with a purple HUD</sub></p>
 
-[**Get the bench →**](docs/BENCH.md)
+**[Open the bench](https://shimbimmy.github.io/uniden-r7-jet-firmware/bench/)** · [What it can do](docs/BENCH.md)
 
-> The installer makes version 3.5 for now. It moves to 3.6 after the owner has driven with that one. The options were tested in the emulator only, not on a real R7 yet.
+> The file here still makes **beta 3.5**: the same screens and visitors, with simpler drawings than in these pictures. The one for 1.0 replaces it. The options were tested in the emulator only, not on a real R7 yet.
 
 ## Four horizons
 
@@ -190,14 +194,14 @@ The round scope in the middle says where the signal is and how strong it is:
 
 ## Built for speed
 
-| | Uniden's firmware | SHIMRADAR JET 3.3 |
+| | Uniden's firmware | SHIMRADAR JET |
 | --- | --- | --- |
 | Signal to first beep | 1 ms | under 1 ms |
 | Signal to alert on the screen | 13 ms | 20 ms |
 | Beeps on a steady signal | 100% | 98 to 100% |
 | Pictures a second | about 12 | about 20 |
 
-Measured from the home screen in the emulator, not on a real R7. The new visuals of 3.6 are not in these numbers yet: they are measured once that version is finished. With several signals at once, the first beep can be up to 92 ms behind Uniden's. [**All the numbers →**](docs/PERFORMANCE.md)
+Measured from the home screen in the emulator, not on a real R7. These are numbers of a beta. They are measured again on the finished 1.0. With several signals at once, the first beep can be up to 92 ms behind Uniden's. [**All the numbers →**](docs/PERFORMANCE.md)
 
 ## Features at a glance
 
@@ -220,20 +224,65 @@ Measured from the home screen in the emulator, not on a real R7. The new visuals
 
 The complete list is in [docs/FEATURES.md](docs/FEATURES.md).
 
+## Questions
+
+<details>
+<summary><b>Does it slow down the alerts?</b></summary>
+
+Alerts always come first: any signal cuts off whatever is on the screen, and the beep does not wait for the picture. What decides that something is a signal is still Uniden's own code. The numbers so far are [above](#built-for-speed), from the emulator. The final ones are measured on the finished 1.0.
+</details>
+
+<details>
+<summary><b>Isn't it distracting?</b></summary>
+
+It moves more than the normal screen, so that is for you to judge. Your speed stays big and in the same spot, and an alert clears everything else away. If you want it calmer, leave visitors out in the [installer](docs/INSTALLER.md#visitors), drop the banner plane or turn off the snow. Your eyes belong on the road.
+</details>
+
+<details>
+<summary><b>Can I leave out visitors I don't like?</b></summary>
+
+Yes. The [installer](docs/INSTALLER.md#visitors) has a box for each. At least 4 by day and 4 by night have to stay.
+</details>
+
+<details>
+<summary><b>Can I turn off the self test?</b></summary>
+
+Yes, in the detector's own settings, the same as before. The start-up film ends as soon as you press a button.
+</details>
+
+<details>
+<summary><b>Does it work on an R4, an R8 or a Cobra?</b></summary>
+
+No, only on the Uniden R7. The installer refuses other files. Do not try to force it onto another detector.
+</details>
+
+<details>
+<summary><b>How do I go back to Uniden's firmware?</b></summary>
+
+Uniden's update tool should put its own 1.53 back on. The steps are in [FLASHING.md](docs/FLASHING.md#go-back-to-an-older-version-or-to-unidens), but **they are untested**: the owner has never gone back or used Recovery Mode. Keep Uniden's file.
+</details>
+
+<details>
+<summary><b>Why can't I just download the firmware?</b></summary>
+
+This project contains no Uniden code, and a finished file does. So the installer adds the theme to the file you download from Uniden yourself.
+</details>
+
+<details>
+<summary><b>Can I change the colors, or the sounds?</b></summary>
+
+Six HUD colors are in the [installer](docs/INSTALLER.md#hud-color). The colors of the bands stay the same: Ka red, K amber, X green. The sounds are Uniden's. Custom ones were tried early on and did not work.
+</details>
+
 ## Where it stands
 
-| Version | Build | State |
-| --- | --- | --- |
-| 3.6, in the works | 235, 236, 237 | **Previews, for the bench or a parked car only.** The new look in the pictures on this page. Not finished |
-| **3.5** | 233, or 234 from the [installer](docs/INSTALLER.md) | **Newest finished version.** Looks like 3.4, more spare memory, installer with options. Emulator only, not yet on a real R7 |
-| **3.4** | 229, 231, 232 | **The newest the owner has driven with.** It works on their real R7, as build 232 from the first installer |
-| 3.3 | 228 | Emulator only, with a short test round. No report from a real R7 |
-| 3.2 | 227 | Full test round passed in the emulator. Not yet reported on a real R7 |
-| 3.0 and 3.1 | 225, 226 | ⛔ **Do not drive with these.** They can freeze |
-| **2.4** | 221 | **The version to go back to** |
-| 2.3 | 217 | Driven by the owner before that |
+| | |
+| --- | --- |
+| **Version 1.0** | In its final round of tests in the emulator. After that it goes on a real R7 |
+| **On a real R7** | The owner has driven with betas, most recently beta 3.4, and it works. 1.0 has not been on a real R7 yet |
+| **The installer** | Still makes beta 3.5, until the one for 1.0 is ready |
 
-Details and known limits: [docs/STATUS.md](docs/STATUS.md). How the numbers work: [docs/CHANGELOG.md](docs/CHANGELOG.md).
+What was tested, and the known limits: [docs/STATUS.md](docs/STATUS.md).
 
 ## Documentation
 
@@ -245,14 +294,26 @@ Details and known limits: [docs/STATUS.md](docs/STATUS.md). How the numbers work
 | [PERFORMANCE](docs/PERFORMANCE.md) | Alert speed, beeps, drawing speed, memory and how it is tested |
 | [FEATURES](docs/FEATURES.md) | Everything the theme does |
 | [STATUS](docs/STATUS.md) | What was tested, where, and the known limits |
-| [CHANGELOG](docs/CHANGELOG.md) | Version numbers and history |
+| [CHANGELOG](docs/CHANGELOG.md) | Version numbers and the history of the betas |
 | [WARNINGS](WARNINGS.md) · [FLASHING](docs/FLASHING.md) | Read before putting anything on a detector: flashing, going back and recovery |
 | [BENCH](docs/BENCH.md) | An R7 in your browser: try a file before it goes on a detector |
 | [HARDWARE](docs/HARDWARE.md) | Screen, memory and time limits |
 | [DECISIONS](docs/DECISIONS.md) | The owner's design and safety rules |
 | [UPDATING](docs/UPDATING.md) | How this page stays up to date |
 
-The theme's source code is not here yet. It comes with the finished 3.6, together with a build guide, so that you can change and fix things yourself.
+The theme's source code is not here yet. It comes with the finished 1.0, together with a build guide, so that you can change and fix things yourself.
+
+## Something wrong?
+[Fill in the bug report](../../issues/new?template=bug_report.yml). It asks for your theme version, what you saw and how to make it happen again. **Never attach a firmware file**, Uniden's or a themed one.
+
+## Credits
+This theme stands on work that other people shared.
+
+- **[uniden-firmware-tool](https://github.com/AngeloD2022/uniden-firmware-tool)** by AngeloD2022 and jevinskie. It worked out how Uniden's update files are packed.
+- **[Uniden R-series Firmware Toolkit](https://github.com/Ashwin-Iyer1/Uniden-Firmware-Decompilation-Tool)** by Ashwin-Iyer1, built on the one above. The theme was developed with it.
+- **[r7-theme-kit](https://github.com/Pubbb/r7-theme-kit)** by Pubbb, another way to make R7 themes. Its alert checker gave this theme a second opinion, and its flashing guide helped with [ours](docs/FLASHING.md).
+
+They have nothing to do with this theme, so please bring its bugs here and not to them.
 
 ## License
 

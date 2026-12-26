@@ -8,16 +8,13 @@ Something passes by about every 42 seconds and stays for up to 18. About one tur
 - **Varieties by chance.** Colors, liveries, teams and tricks change from one visit to the next.
 - **They know the time.** Some come only by day or by night, a few only on one date or at one hour.
 - **An alert ends them at once.** So does a menu or a button card.
-- **They light up the scene.** From 3.6 on, headlights, fire, meteors and the black hole shine on the road and the hills, cars and saucers leave trails, and hot engines make the air shimmer.
+- **They light up the scene.** Headlights, fire, meteors and the black hole shine on the road and the hills, cars and saucers leave trails, and hot engines make the air shimmer.
 
-> Filmed from **preview build 237** running in the emulator, at the 20 pictures a second the theme really draws. This is how the coming version 3.6 looks. The colors of the real screen look a little different.
+> Filmed from build 237 running in the emulator, at the 20 pictures a second the theme really draws. The colors of the real screen look a little different.
 
 <img src="../media/visitors-poster.png" alt="The visitors" width="100%">
 
 Download the longer videos: [in the sky](../media/video/visitors-sky.mp4?raw=true) · [on the ground](../media/video/visitors-ground.mp4?raw=true)
-
-## What 3.6 draws better
-**Drawn again as solid 3D models or with new light:** police chase, street race, formula car, dragon, wingless dragon, tornado, rocket launch, black hole, both UFO visits, helicopters, jet formation, trains, fireball, comet, meteor shower, shooting stars and rainbow. **New light and trails only:** wingman and dogfight. The others look the same as in 3.5.
 
 ## In the sky, by day
 
@@ -32,7 +29,7 @@ Download the longer videos: [in the sky](../media/video/visitors-sky.mp4?raw=tru
 </tr>
 <tr>
 <td width="50%" align="center"><img src="../media/visitors/geese.webp" alt="Geese" width="100%"><br><b>Geese</b></td>
-<td width="50%" align="center"><img src="../media/visitors/dogfight.webp" alt="Dogfight" width="100%"><br><b>Dogfight</b><br><sub>Two jets, now with flares and afterburners</sub></td>
+<td width="50%" align="center"><img src="../media/visitors/dogfight.webp" alt="Dogfight" width="100%"><br><b>Dogfight</b><br><sub>Two jets, with flares and afterburners</sub></td>
 </tr>
 <tr>
 <td width="50%" align="center"><img src="../media/visitors/jets-fan-out.webp" alt="Jet formation" width="100%"><br><b>Jet formation</b><br><sub>Fan out</sub></td>

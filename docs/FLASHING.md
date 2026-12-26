@@ -7,7 +7,7 @@
 
 **On this page:** [Before](#before-you-start) · [Flash](#flash-a-new-version) · [Check](#check-it-while-parked) · [Go back](#go-back-to-an-older-version-or-to-unidens) · [It will not start](#if-the-detector-does-not-start) · [Tool problems](#if-the-tool-does-not-see-the-detector)
 
-There is no firmware file in this repository. You make one from Uniden's own file with the [installer](INSTALLER.md). The firmware chat also hands builds to the owner directly.
+You make your own file from Uniden's own file with the [installer](INSTALLER.md).
 
 ## What has been tried
 The owner has flashed many builds on their own R7, so flashing itself works. Which buttons they used was never written down. The steps below come from [Uniden's guide](https://support.uniden.com/support/solutions/articles/153000192832-updating-an-r-series-radar-detector) and from the flashing page of [r7-theme-kit](https://github.com/Pubbb/r7-theme-kit/blob/main/docs/FLASHING.md), another project for the same detector.
@@ -25,7 +25,7 @@ The owner has flashed many builds on their own R7, so flashing itself works. Whi
 - a Windows PC with Uniden's R Series Tool, from [Uniden's download page for the R7](https://www.uniden.info/download/index.cfm?s=R7)
 - a USB cable that carries data, plugged straight into the PC and not into a hub
 - the file you want to flash
-- **two files to fall back on:** the go-back version named in [STATUS.md](STATUS.md), and Uniden's own version 1.53 (153.150.127)
+- **something to fall back on:** Uniden's own version 1.53 (153.150.127), and the last themed file that worked for you
 
 **Then**
 1. Look up the version in [STATUS.md](STATUS.md). Was it only tested in the emulator?
@@ -92,4 +92,4 @@ If that does not help, stop and contact Uniden.
 - In Device Manager under **Ports**, find **Silicon Labs CP210x USB to UART Bridge** and choose another COM port under **Properties**, **Advanced**.
 
 ## Did you try one of the untested steps?
-Tell the firmware chat what you clicked and what happened. The table at the top is then updated. Only the owner's own report counts as tried.
+[Say what you clicked and what happened](../../../issues/new?template=bug_report.yml). The table at the top says what the owner has tried on their own R7.

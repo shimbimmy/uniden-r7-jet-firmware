@@ -4,7 +4,7 @@
 
 **Alerts come first.** Any signal cuts off the start-up film, the self test, a visitor or a card at once. If looks and alerts ever compete, alerts win.
 
-> Filmed from **preview build 237** running in the emulator, at the 20 pictures a second the theme really draws. This is how the coming version 3.6 looks. The colors of the real screen look a little different.
+> Filmed from build 237 running in the emulator, at the 20 pictures a second the theme really draws. The colors of the real screen look a little different.
 
 <img src="../media/watch/alerts.gif" alt="Radar, laser, camera and speed alerts" width="100%">
 
@@ -61,8 +61,6 @@ The round scope in the middle answers two questions at a glance: **where** is it
 
 <img src="../media/alerts/outbound.webp" alt="The jet turns away with flares, then flies off after the alert" width="100%">
 
-_New in 3.6: the slow turn, the burners, the flares and the trail._
-
 ## CLEAR: the jet flies away
 The signal is gone. You are back on the road at once, and the jet that was guarding you pulls up past your speed and away to the right, burners lit. **CLEAR** opens behind it.
 
@@ -85,8 +83,6 @@ _The three jets side by side, three times slower than real._
 - **It is quick.** The jet is gone in under a second, and CLEAR stays for a little over one. The trail behind it glows out.
 - **It never holds up a new signal.** If something comes back while the jet is still leaving, the alert is on the screen again right away.
 - Speed cameras, red light cameras and overspeed end without CLEAR.
-
-_New in 3.6: the trail._
 
 ## Several signals at once
 
@@ -166,7 +162,7 @@ A spot you marked yourself shows a cyan pin, **MARKED SPOT** and the distance. I
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="../media/screens/boot-film.webp" alt="Start-up film" width="100%"><br><b>Start-up film</b><br><sub>2.7 seconds. New in 3.6</sub></td>
+<td width="50%" align="center"><img src="../media/screens/boot-film.webp" alt="Start-up film" width="100%"><br><b>Start-up film</b><br><sub>2.7 seconds</sub></td>
 <td width="50%" align="center"><img src="../media/screens/self-test.webp" alt="Self test" width="100%"><br><b>Self test</b><br><sub>About 7 seconds with voice</sub></td>
 </tr>
 <tr>

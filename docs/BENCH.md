@@ -2,18 +2,22 @@
 
 [← Back to the front page](../README.md)
 
-**Made your own theme with the [installer](INSTALLER.md)? Play around with it here.**
+**Made your own theme with the [installer](https://shimbimmy.github.io/uniden-r7-jet-firmware/installer/)? Play around with it here.**
+
+### [Open the bench →](https://shimbimmy.github.io/uniden-r7-jet-firmware/bench/)
 
 The bench is an R7 in your browser. Give it a firmware file and it runs the real program on an emulated R7 processor, so you see what that file does **before** it goes on a detector.
 
-<img src="../media/bench/bench.png" alt="The bench with preview build 237: a dragon passes, with sliders for time, speed, heading and altitude below" width="100%">
+<p align="center"><img src="../media/bench/bench.webp" alt="The bench: a dragon passes, then a laser alert" width="70%"></p>
 
-## Open it
-1. Open [**R7_bench.html**](../bench/R7_bench.html) on GitHub and click **Download raw file**, the arrow at the top right of the file. GitHub shows only the code of the page, so it has to be on your computer.
-2. Open the downloaded file in your browser. It also works without internet.
-3. Click **Load firmware** and choose a `.bin` file: the one the [installer](INSTALLER.md) saved for you, or Uniden's own.
+## Use it
+1. Open the [**bench**](https://shimbimmy.github.io/uniden-r7-jet-firmware/bench/) in your browser.
+2. Click **Load firmware** and choose a `.bin` file: the one the [installer](INSTALLER.md) saved for you, or Uniden's own.
+3. Go through the tabs below and try things.
 
-Your files stay in your browser. Nothing is uploaded, and the bench holds no firmware itself.
+Your files stay in your browser and nothing is uploaded.
+
+_No internet later? Save the page in your browser and open it from your computer. It works the same._
 
 ## What you can try
 | Tab | What it does |
@@ -33,9 +37,8 @@ Sound, buttons, radar reception, the update itself, and how the colors look on t
 
 ## What was tested
 In Chromium, offline, from an empty folder with only this file in it:
-- Uniden's file, build 234 from the installer (standard, and with a new name, color, background and banner text), and preview build 237 all loaded and ran: start, driving, a Ka alert and a message. The two themed files also showed visitors.
+- Uniden's file, a file from the installer (build 234, standard and with a new name, color, background and banner text) and build 237 all loaded and ran: start, driving, a Ka alert and a message. The two themed files also showed visitors.
 - It refused a file that is not firmware.
 - It loaded nothing from the internet and reported no errors.
-- It holds none of Uniden's program or pictures. The only matches of 16 letters or more are names from the menu, such as "Auto Mute Memory".
 
 The clips in this repository were filmed with the same emulator.

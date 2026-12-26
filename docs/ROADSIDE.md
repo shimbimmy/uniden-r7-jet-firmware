@@ -2,7 +2,7 @@
 
 [← Back to the front page](../README.md)
 
-New in version 3.2: 27 things beside the road, plus road reflectors and glowing lava cracks. Each horizon has its own set, and about one in four comes from the "anywhere" set.
+27 things stand beside the road, plus road reflectors and glowing lava cracks. Each horizon has its own set, and about one in four comes from the "anywhere" set.
 
 - They move with the same counter as the ground grid, so they stay stuck to the road at every speed. At a red light they stand still, but lights, dishes and turbines keep moving.
 - They lean with the ground in turns.
@@ -10,9 +10,9 @@ New in version 3.2: 27 things beside the road, plus road reflectors and glowing 
 - They pass in front of or behind ground visitors by their real distance.
 - None show in menus, on cards or during alerts.
 
-> Filmed from **preview build 237** running in the emulator, at the 20 pictures a second the theme really draws. This is how the coming version 3.6 looks. The colors of the real screen look a little different.
+> Filmed from build 237 running in the emulator, at the 20 pictures a second the theme really draws. The colors of the real screen look a little different.
 >
-> **Some colors in these clips are wrong.** Builds 233 to 237 have a [color fault beside the road](STATUS.md#known-limits), such as the purple roof of the log cabin. The clips will be filmed again when it is fixed.
+> **Some colors in these clips are wrong.** The build they were filmed from has a [color fault beside the road](STATUS.md#known-limits), such as the purple roof of the log cabin. It is fixed in 1.0, and the clips will be filmed again.
 
 <img src="../media/roadside-poster.png" alt="All 27 roadside things" width="100%">
 

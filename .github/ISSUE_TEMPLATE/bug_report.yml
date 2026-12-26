@@ -1,0 +1,60 @@
+name: Bug report
+description: Something looks wrong, sounds wrong or does not work
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping. Two things first:
+        - **If alerts are missing, late or wrong, or the detector restarts or freezes, stop driving with this theme** and go back to a version you trust.
+        - **Do not attach a firmware file**, Uniden's or a themed one. Everything you write here can be read by others, so leave out where you live or drive.
+  - type: input
+    id: detector
+    attributes:
+      label: Your detector
+      description: The theme is made for the Uniden R7 only.
+      placeholder: Uniden R7, bought in 2024
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Theme version
+      description: The name of the file you flashed, or the number the detector shows.
+      placeholder: "1.0, build 238"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did you see it?
+      options:
+        - On my R7 while driving
+        - On my R7 while parked
+        - While flashing, or the detector does not start
+        - In the installer
+        - On the bench
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you saw or heard, and what you expected instead. For an alert, add the band, the direction and what else was on the screen.
+    validations:
+      required: true
+  - type: textarea
+    id: again
+    attributes:
+      label: Can you make it happen again?
+      description: The steps, or "only once". Does it also happen on the bench with the same file?
+  - type: textarea
+    id: options
+    attributes:
+      label: Your installer options
+      description: HUD color, background, sky, snow, visitors you left out. Write "standard" if you changed nothing.
+  - type: textarea
+    id: extra
+    attributes:
+      label: Photo, video or anything else
+      description: Drag a photo or a short video in here. Never film while you are driving.

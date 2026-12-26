@@ -4,11 +4,11 @@
 
 How fast the theme is, how fast alerts come through, and what was tested. Looks are only allowed to use time that alerts do not need.
 
-> **All of this was measured in the emulator, not on a real R7.** The emulator runs the real firmware file and counts processor time from ARM's own tables. A real detector can be a little slower. Tables say which build they come from. **Nothing here is from the previews of 3.6 yet.** Their numbers are measured again on the finished build.
+> **All of this was measured in the emulator, not on a real R7.** The emulator runs the real firmware file and counts processor time from ARM's own tables. A real detector can be a little slower. **The numbers come from betas**, and each table says which one. They are measured again on the finished 1.0, which draws more and so needs longer for some pictures.
 
 ## The short version
 
-| | Uniden's firmware | SHIMRADAR JET 3.3 |
+| | Uniden's firmware | SHIMRADAR JET |
 | --- | --- | --- |
 | First beep after a signal arrives, on the home screen | 1 ms, 2 at worst | under 1 ms, 1 at worst |
 | Alert on the screen after a signal arrives | 13 ms, 14 at worst | 20 ms, 21 at worst |
@@ -21,9 +21,7 @@ How fast the theme is, how fast alerts come through, and what was tested. Looks 
 ## Alerts
 
 ### From signal to beep and picture
-The speed was not measured again for 3.4, which only fixes a drawing limit. In 3.5 an alert picture with four signals is drawn in 25 ms instead of 29. The other times on this page were not measured again.
-
-Measured on 3.3 (build 228), from the moment the radar board reports a signal. Average, with the worst case in brackets.
+Measured on beta 3.3 (build 228), from the moment the radar board reports a signal. Average, with the worst case in brackets.
 
 | When the signal arrives | Beep: Uniden | Beep: JET | Picture: Uniden | Picture: JET |
 | --- | --- | --- | --- | --- |
@@ -44,7 +42,7 @@ The picture comes about 7 ms later than Uniden's because the first one is alread
 | With the settings menu open | not until you leave it | the same |
 
 ### Beeps
-Five seconds of a steady signal on 3.3 (build 228), next to Uniden's firmware. The beeps speed up as the signal grows.
+Five seconds of a steady signal on beta 3.3 (build 228), next to Uniden's firmware. The beeps speed up as the signal grows.
 
 | Band | Weak | Medium | Strongest |
 | --- | --- | --- | --- |
@@ -53,7 +51,7 @@ Five seconds of a steady signal on 3.3 (build 228), next to Uniden's firmware. T
 | Ka | 22 of 22 | 34 of 34 | 49 of 49 |
 
 ### Several signals at once
-Measured on 3.2 (build 227). The first beep comes about 14 ms after Uniden's on average, and 92 ms at worst. This is the one place where the theme is measurably behind.
+Measured on beta 3.2 (build 227). The first beep comes about 14 ms after Uniden's on average, and 92 ms at worst. This is the one place where the theme is measurably behind.
 
 ### What keeps alerts fast
 - **Drawing stops for a signal.** The home screen gives up the picture it is drawing after the current row.
@@ -66,7 +64,7 @@ Measured on 3.2 (build 227). The first beep comes about 14 ms after Uniden's on 
 ## Drawing speed
 A picture is due every 50 ms, which gives 20 a second. Whatever is left over is spare time. Uniden's firmware draws one every 80 ms.
 
-### Alerts, on 3.3 (build 228)
+### Alerts, on beta 3.3 (build 228)
 Milliseconds for one picture, average and worst.
 
 | Alert | Mountains | City | Neon city | Volcano |
@@ -81,7 +79,7 @@ Milliseconds for one picture, average and worst.
 
 The slowest alert picture found was 36 ms, when a jet flies off at the end.
 
-### Home screen, on 3.3 (build 228), over the plain hills
+### Home screen, on beta 3.3 (build 228), over the plain hills
 | | Day | Night |
 | --- | --- | --- |
 | 62 mph | 15 / 16 | 20 / 21 |
@@ -91,7 +89,7 @@ The slowest alert picture found was 36 ms, when a jet flies off at the end.
 
 The four horizons add about 0.5 to 3 ms. A roadside thing right beside you adds 1 to 5.
 
-### The heaviest scenes, on 3.2 (build 227)
+### The heaviest scenes, on beta 3.2 (build 227)
 Everything at once: night, thick snow, a hard turn, a visitor and a roadside thing next to it.
 
 | Scene | Worst picture |
@@ -105,7 +103,7 @@ Everything at once: night, thick snow, a hard turn, a visitor and a roadside thi
 Two of them go a hair over 50 ms. You would see one picture come a moment late. An alert still cuts them off at once.
 
 ## Start-up
-- **Boot film:** 2.75 seconds. It was 8.2 before version 2.0.
+- **Boot film:** 2.75 seconds. It was 8.2 in the early betas.
 - **Self test:** 7 seconds with voice and 3.7 without, the same as Uniden's.
 - **GPS:** the chip runs Uniden's own code and searches just as long. Because the film is shorter, you see more of the search than before.
 
@@ -117,7 +115,7 @@ Two of them go a hair over 50 ms. You would see one picture come a moment late. 
 | Stack in the working memory, deepest found | 3,712 bytes | 4,096 |
 | Colors | 228 | 256 |
 
-Measured on 3.2 (build 227). 3.5 leaves about 3,000 bytes of the stack free. More about the hardware is in [HARDWARE.md](HARDWARE.md).
+Measured on beta 3.2 (build 227). 1.0 uses more. More about the hardware is in [HARDWARE.md](HARDWARE.md).
 
 ## How it is tested
 The tests run the finished firmware file on an emulated detector: the real main loop, radar messages, laser pulses, GPS data and button presses.
@@ -133,13 +131,13 @@ The tests run the finished firmware file on an emulated detector: the real main 
 | Memory | Does anything write where it should not? |
 | Looks | Do visitors and landmarks ever pop in or out? |
 
-The full round for 3.2 was 128 checks. What was run on which version is in [STATUS.md](STATUS.md).
+The full round for beta 3.2 was 128 checks. What was run on which version is in the [changelog](CHANGELOG.md#what-was-tested-on-the-betas).
 
 ### The alert checker
 A second opinion on the alerts. It plays the same fake signals to Uniden's firmware and to this theme, then compares the radar decisions, the sounds and the settings. The side by side test above asks the same questions. The difference is that **somebody else wrote this one**, for [r7-theme-kit](https://github.com/Pubbb/r7-theme-kit), with its own emulator. So it could catch a mistake that our own tests share.
 
-- **Run once so far:** the quick set on 3.3 (build 228), in the emulator. All 14 situations matched Uniden's firmware. The clock speed had to be corrected first, because the kit assumes 84 MHz and this theme's timing uses about 50.
-- **Not run:** the long set, and anything on 3.4 or 3.5.
+- **Run once so far:** the quick set on beta 3.3 (build 228), in the emulator. All 14 situations matched Uniden's firmware. The clock speed had to be corrected first, because the kit assumes 84 MHz and this theme's timing uses about 50.
+- **Not run:** the long set, and anything on a later build.
 - **Planned:** make it part of the full test round.
 - **It does not judge our pictures.** It looks for the kit's own lettering and layout, so our own tests keep doing that.
 

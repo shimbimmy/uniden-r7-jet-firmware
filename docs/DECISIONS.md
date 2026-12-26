@@ -29,6 +29,7 @@ Rules the owner has set. A newer message from the owner wins over this page.
 
 ## Versions
 - December 25, 2026: use conventional version numbers. A small update is a 0.1 step. See [CHANGELOG.md](CHANGELOG.md).
+- December 25, 2026: the finished build is 1.0, the first public release. The versions before it are betas, such as beta 3.5. The pages do not say "new in", because nobody has had the theme before.
 
 ## Repository
 - December 25, 2026: the owner asked for this repository, with all documentation and automatic updates.
@@ -41,4 +42,6 @@ Rules the owner has set. A newer message from the owner wins over this page.
 - December 25, 2026: the source code goes in, so that people can modify and fix it. It comes from the finished build.
 - December 25, 2026: the README explains the radar scope and how the screen moves with speed, turns and altitude. The bench goes into the repository, and the installer section invites people to play around with their own theme on it.
 - December 25, 2026: the alerts page gets a section on the CLEAR animation, with all the jets.
-- Keep it private, with no `.bin` files or Uniden code in it.
+- December 25, 2026: before it goes public, the page gets answers to common questions, credits, an own-risk note at the installer, a picture for shared links and a bug report form.
+- December 25, 2026: the installer and the bench open as web pages.
+- No `.bin` files or Uniden code in it. The owner decides when it goes public.

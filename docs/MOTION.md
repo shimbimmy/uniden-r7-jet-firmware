@@ -4,7 +4,7 @@
 
 The scanning screen is not a loop. It takes your speed, direction and altitude from the GPS and flies along.
 
-> Filmed from **preview build 237** running in the emulator, at the 20 pictures a second the theme really draws. This is how the coming version 3.6 looks. Speed, turns and altitude work the same way in 3.5.
+> Filmed from build 237 running in the emulator, at the 20 pictures a second the theme really draws. The colors of the real screen look a little different.
 
 <img src="../media/moves/a-short-drive.webp" alt="A short drive: starting, a turn, faster and uphill, and a stop" width="100%">
 

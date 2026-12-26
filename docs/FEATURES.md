@@ -2,7 +2,7 @@
 
 [← Back to the front page](../README.md)
 
-Everything in version 3.5 (build 233), plus what the coming 3.6 adds, marked 🆕. With the [installer](INSTALLER.md) you can change colors, texts, visitors and more. Pictures are in the galleries: [horizons](HORIZONS.md), [visitors](VISITORS.md), [roadside](ROADSIDE.md), [alerts and screens](ALERTS.md), [driving](MOTION.md).
+Everything the theme does. With the [installer](INSTALLER.md) you can change colors, texts, visitors and more. Pictures are in the galleries: [horizons](HORIZONS.md), [visitors](VISITORS.md), [roadside](ROADSIDE.md), [alerts and screens](ALERTS.md), [driving](MOTION.md).
 
 ## Driving view
 - Ground grid that moves at your real GPS speed and stops when you stop.
@@ -41,7 +41,7 @@ One is picked by chance at every start and stays on every screen until power-off
 ## Visitors
 42 visitors with varieties, dealt from a shuffled deck about every 42 seconds.
 
-🆕 Many are [drawn again](VISITORS.md#what-36-draws-better), with trails, light on the road, reflections and shimmering hot air.
+Many are solid 3D models. They leave trails, light up the road, reflect in it and make the hot air shimmer.
 
 | When | Visitors |
 | --- | --- |
@@ -54,7 +54,7 @@ One is picked by chance at every start and stays on every screen until power-off
 - **Radar:** X, K, Ka, MRCD, Gatso RT3, Gatso RT4 and POP, with frequency, strength and direction.
 - **A different jet for X, K and Ka.**
 - **Radar scope:** an arrow for front, side or rear, a dot that slides in as the signal grows, and a beam that turns faster. [How to read it](ALERTS.md#the-radar-scope).
-- 🆕 The jet turns away in full 3D with burners and flares, and leaves a trail when it flies off.
+- The jet turns away in full 3D with burners and flares, and leaves a trail when it flies off.
 - **INBOUND, LOCKED, OUTBOUND and CLEAR** tell you which way it is going.
 - **CLEAR:** when the signal is gone, [the jet of that band flies away](ALERTS.md#clear-the-jet-flies-away).
 - **Several signals:** the strongest gets the big jet, the others a list with band, direction and strength.
@@ -70,7 +70,7 @@ One is picked by chance at every start and stays on every screen until power-off
 - Two presses on a friendly signal delete it from the mute memory and bring the alert back.
 
 ## Start-up
-- A 2.7 second film with a jet, a galaxy and the SHIMRADAR name. Any signal or button ends it. 🆕 A new film with a take-off.
+- A 2.7 second film with a jet, a galaxy and the SHIMRADAR name. The jet takes off, and any signal or button ends it.
 - A self test that flies every band in and out, with Uniden's own sounds, voices and timing.
 - A GPS search screen and cards for GPS found and lost.
 
