@@ -234,12 +234,12 @@ Details and known limits: [docs/STATUS.md](docs/STATUS.md). How the numbers work
 | [STATUS](docs/STATUS.md) | What was tested, where, and the known limits |
 | [CHANGELOG](docs/CHANGELOG.md) | Version numbers and history |
 | [WARNINGS](WARNINGS.md) · [FLASHING](docs/FLASHING.md) | Read before putting anything on a detector: flashing, going back and recovery |
-| [BENCH](docs/BENCH.md) | Try a build in the browser |
+| [BENCH](docs/BENCH.md) | An R7 in your browser: try a file before it goes on a detector |
 | [HARDWARE](docs/HARDWARE.md) | Screen, memory and time limits |
 | [DECISIONS](docs/DECISIONS.md) | The owner's design and safety rules |
 | [UPDATING](docs/UPDATING.md) | How this page stays up to date |
 
-The theme's source code is not here yet. The owner adds it when the firmware is finished.
+The theme's source code is not here yet. It comes with the finished 3.6, together with a build guide, so that you can change and fix things yourself.
 
 ## License
 

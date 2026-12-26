@@ -18,7 +18,8 @@ The themed firmware contains Uniden's code, so it cannot be shared. The installe
 4. Drop the `.bin` file on the installer page.
 5. Pick your options, or leave everything as it is. The preview runs the very file you are about to save.
 6. Read the risks, tick the box and click **Download the themed file**.
-7. Put it on the detector. The steps are in [FLASHING.md](FLASHING.md).
+7. If you like, try the saved file on the [bench](BENCH.md) first: every visitor, every alert, any time of day.
+8. Put it on the detector. The steps are in [FLASHING.md](FLASHING.md).
 
 ## Options
 Eight things can be changed. Leave them alone and you get the standard theme.
