@@ -44,6 +44,3 @@ How fast alerts are next to Uniden's firmware is on the [performance page](PERFO
 | beta 1.9 | 200 | Driven. Turning fine |
 | beta 1.8 | 199, most likely | Turning broke on the road although the emulator showed it working |
 | beta 1.4 | 195 | Driven. Leaned on straight roads |
-
-## Next
-The owner tries going back to Uniden's file once, parked at home. This is a suggestion, not agreed yet. The steps are in [FLASHING.md](FLASHING.md).

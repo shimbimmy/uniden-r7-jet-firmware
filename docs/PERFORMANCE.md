@@ -101,7 +101,7 @@ Over whole visits, in milliseconds. After an alert, the visitor is back while th
 More about the hardware is in [HARDWARE.md](HARDWARE.md).
 
 ## How it is tested
-The tests run the finished firmware file on an emulated detector: the real main loop, radar messages, laser pulses, GPS data and button presses.
+The tests run the finished firmware file on an emulated detector: the real main loop, radar messages, laser pulses, GPS data and simulated button presses.
 
 | Kind of test | What it asks |
 | --- | --- |
@@ -115,6 +115,8 @@ The tests run the finished firmware file on an emulated detector: the real main 
 | Looks | Do visitors and landmarks ever pop in or out? |
 
 **The full round on 1.0 was 137 tests, and 133 ended clean.** No crash, freeze, restart or missed alert was found. The other four could not run: they compare the look of the black hole, shark fin, sandstorm and stampede with older recordings that no longer exist. They have nothing to do with alerts, and the tests for speed, crashes and making way for a signal did cover those four visitors.
+
+**Rough treatment on 1.0:** 48 power cuts and 16 rounds of scrambled data went without a problem. 62 kinds of broken memory were each found at the start, and the theme ran without that memory. 27 rounds of button mashing: no crash. In 5 of them the saved settings ended up different from those on Uniden's firmware.
 
 What was run on the betas is in the [changelog](CHANGELOG.md#what-was-tested-on-the-betas). You can run a part of these tests yourself: [BUILDING.md](BUILDING.md#test-it).
 

@@ -17,7 +17,7 @@ const tx = async (m, f) => { try { const d = await db(); return await new Promis
 
 function say(t, s = '', err) { $('msg').hidden = !t; $('msgt').textContent = t || ''; $('msgs').textContent = s; $('msg').className = err ? 'err' : ''; }
 function drawFiles() {
-  $('files').replaceChildren(...files.map(f => { const a = document.createElement('button'); a.textContent = `${f.fw.kind} v${f.fw.ver}`; a.title = f.name; a.setAttribute('aria-pressed', f === cur); a.onclick = () => use(f); return a; }));
+  $('files').replaceChildren(...files.map(f => { const a = document.createElement('button'); a.textContent = f.fw.ver === 153 ? 'Stock Uniden 1.53' : `${f.fw.kind.replace('Shimradar jet', 'SHIMRADAR JET')}, build ${f.fw.ver}`; a.title = f.name; a.setAttribute('aria-pressed', f === cur); a.onclick = () => use(f); return a; }));
   $('curf').hidden = !cur; if (cur) $('curn').textContent = cur.name; document.querySelector('#files [aria-pressed=true]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
   $('hint').hidden = files.length > 0; $('add').textContent = files.length ? 'Load another' : 'Load firmware';
 }
@@ -27,7 +27,7 @@ async function take(list) {
   files.sort((a, c) => c.fw.ver - a.fw.ver); drawFiles(); if (first) use(files.find(f => [...list].some(l => l.name === f.name))); if (bad) { if (first) $('phase').textContent = bad; else say('Couldn’t load that file', bad, true); }
 }
 function drop(f) { files = files.filter(o => o !== f); tx('readwrite', s => s.delete(f.name)); if (cur === f) { cur = null; b.gen = null; if (files[0]) use(files[0]); else { say('Load a firmware file to start'); $('phase').textContent = 'No firmware loaded'; $('stat').textContent = ''; } } drawFiles(); }
-function use(f) { cur = f; pass = 0; ui.file = f.name; keep(); b.load(f.fw); say(''); $('skipw').hidden = f.fw.ver < 171; $('v193').hidden = f.fw.ver < 193; $('snow').hidden = f.fw.ver < 203; $('bgw').hidden = f.fw.ver < 225; $('scope').hidden = $('scopen').hidden = f.fw.ver < 205; drawVars(); for (const o of $('visit').querySelectorAll('option')) { const n = +o.value.split('|')[1], old = V224.includes(n) ? f.fw.ver < 224 : n > 20 && f.fw.ver < 195; o.hidden = o.disabled = old; } $('visit').value = ''; drawFiles(); go(ui.tab === 'startup' ? 'boot' : 'live'); if (ui.tab === 'alerts') alert_(); }
+function use(f) { cur = f; pass = 0; ui.file = f.name; keep(); b.load(f.fw); say(''); $('skipw').hidden = f.fw.ver < 171; $('v193').hidden = f.fw.ver < 193; $('exactw').hidden = f.fw.ver < 196 || f.fw.ver > 199; $('snow').hidden = f.fw.ver < 203; $('bgw').hidden = f.fw.ver < 225; $('scope').hidden = $('scopen').hidden = f.fw.ver < 205; drawVars(); for (const o of $('visit').querySelectorAll('option')) { const n = +o.value.split('|')[1], old = V224.includes(n) ? f.fw.ver < 224 : n > 20 && f.fw.ver < 195; o.hidden = o.disabled = old; } $('visit').value = ''; drawFiles(); go(ui.tab === 'startup' ? 'boot' : 'live'); if (ui.tab === 'alerts') alert_(); }
 function go(kind, o) { if (!cur) return; say(''); if (kind !== 'live' && kind !== 'message' && kind !== 'volume') { b.s.alert = null; pass = 0; } b.play(kind, o); if (paused) setPause(false); sync(); }
 const live = () => { if (cur && (b.kind === 'message' || b.kind === 'volume' || b.err || !b.gen)) go('live'); };
 

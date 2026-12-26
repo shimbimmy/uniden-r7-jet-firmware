@@ -13,7 +13,7 @@
 
 ## While driving
 - Do not rely on this firmware as your only warning. An alert that works in the emulator is not proof that it works on the road.
-- Radar reception, sound and buttons cannot be tested in the emulator.
+- Radar reception, sound and real buttons cannot be tested in the emulator.
 - Do not flash, set up or film the detector while driving.
 - Radar detectors are restricted or illegal in some places and vehicles. Check the law where you drive.
 

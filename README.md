@@ -150,7 +150,9 @@ The view is not a loop. It follows your real speed, direction and altitude from 
 
 ## Alerts come first
 
-Any signal cuts off whatever is on the screen. The jet comes closer as the signal grows, locks on, then turns away with flares when it fades.
+Any signal cuts off the theme's pictures at once, whatever is on the screen. Only Uniden's own code can make a signal wait: while it shows certain messages, while you hold MARK and in the settings menu, [the same as without the theme](docs/PERFORMANCE.md#a-signal-in-the-middle-of-something).
+
+The jet comes closer as the signal grows, locks on, then turns away with flares when it fades.
 
 <table>
 <tr>
@@ -216,7 +218,7 @@ All of it was measured on 1.0 in the emulator, not on a real R7. [**All the numb
 | **4 horizons** | Mountains, city, neon city, volcano, each with a landmark |
 | **27 roadside things** | Deer, cabins, cranes, billboards, robots, lava pools, sorted by horizon |
 | **42 visitors** | Many with varieties: car colors, liveries, dragons, train types, jet tricks |
-| **Winter** | Snow from December to February, settling on everything |
+| **Winter** | Snow from December to February, settling on peaks, roofs and roadside things |
 | **Radar alerts** | X, K, Ka, MRCD, Gatso RT3 and RT4, POP. X, K and Ka each have their own jet and color |
 | **Other alerts** | Laser with gun name, speed cameras, red light cameras, overspeed, marked spots |
 | **Radar scope** | An arrow for front, side or rear, a dot that slides in as the signal grows, and a beam that turns faster |
@@ -232,7 +234,7 @@ The complete list is in [docs/FEATURES.md](docs/FEATURES.md).
 <details>
 <summary><b>Does it slow down the alerts?</b></summary>
 
-Alerts always come first: any signal cuts off whatever is on the screen, and the beep does not wait for the picture. What decides that something is a signal is still Uniden's own code. With one signal, the first beep came within 1 ms of Uniden's in the emulator. There are two exceptions, and they are [above](#built-for-speed).
+Alerts always come first: any signal cuts off the theme's pictures, and the beep does not wait for them. A signal can only wait where Uniden's own firmware makes it wait too, such as in the settings menu. What decides that something is a signal is still Uniden's own code. With one signal, the first beep came within 1 ms of Uniden's in the emulator. There are two exceptions, and they are [above](#built-for-speed).
 </details>
 
 <details>

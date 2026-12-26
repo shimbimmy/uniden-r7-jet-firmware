@@ -22,7 +22,7 @@
 5. Pick your other options, or leave them as they are. The preview runs the very file you are about to save.
 6. Read the risks, tick the box and click **Download the themed file**.
 7. [Play around with it on the bench](#play-around-with-it-first) first.
-8. Put it on the detector. The steps are in [FLASHING.md](FLASHING.md). This part needs a Windows PC.
+8. Put it on the detector. The steps are in [FLASHING.md](FLASHING.md). The steps there are for a Windows PC.
 
 _For later without internet: save the page from your browser as "HTML only" and open that file. It works the same._
 
@@ -120,4 +120,4 @@ _Clips on this page: version 1.0 (build 239) in the emulator, from files this in
 - It may affect the warranty, and radar detectors are restricted or illegal in some places.
 
 ## Not in it
-Your own mix of backgrounds needs a little new firmware code, and day and night on a timer needs more. Both are left out for now.
+Your own mix of backgrounds, and day and night on a timer. Both would need other firmware code. The [source](BUILDING.md) is here if you want to try.

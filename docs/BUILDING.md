@@ -15,6 +15,7 @@ Want to change or fix something the [installer](INSTALLER.md) has no option for?
 - **Uniden's firmware 1.53 for the R7**, US version, from [Uniden's download page](https://www.uniden.info/download/index.cfm?s=R7)
 
 ```bash
+sudo apt update
 sudo apt install git clang lld llvm binutils python3-venv nodejs
 git clone --depth 1 https://github.com/shimbimmy/uniden-r7-jet-firmware.git
 cd uniden-r7-jet-firmware/firmware

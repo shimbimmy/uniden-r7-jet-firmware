@@ -22,7 +22,7 @@ The owner has flashed many builds on their own R7, so flashing itself works. Whi
 
 ## Before you start
 **You need**
-- a Windows PC with Uniden's R Series Tool, from [Uniden's download page for the R7](https://www.uniden.info/download/index.cfm?s=R7)
+- a Windows PC with Uniden's R Series Tool, from [Uniden's download page for the R7](https://www.uniden.info/download/index.cfm?s=R7). There is also a tool for Mac, but these steps were not written for it and nobody has tried it with the theme
 - a USB cable that carries data, plugged straight into the PC and not into a hub
 - the file you want to flash
 - **something to fall back on:** Uniden's own version 1.53 (153.150.127), and the last themed file that worked for you

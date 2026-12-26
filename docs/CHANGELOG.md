@@ -17,15 +17,15 @@ The second number simply counts up, so 1.10 comes after 1.9.
 **Every version also has a build number**, and that is the number the detector shows. Uniden's updater reads it. It is a whole number that goes up every time, or the updater skips the file. So 1.0 is build 238, although beta 3.5 was build 233.
 
 ## 1.0
-Build 238, December 25, 2026. **Driven** by the owner, who called it perfect. Everything it does is on the [features page](FEATURES.md), and what was tested on the [status page](STATUS.md). The [installer](INSTALLER.md) makes the same thing as build 239, without the owner's own settings.
+Build 238, December 25, 2026. **Driven** by the owner, who called it perfect. Everything it does is on the [features page](FEATURES.md), and what was tested on the [status page](STATUS.md). The [installer](INSTALLER.md) makes the same theme as build 239, with your own options.
 
 ## Beta 3.x: the world
 | Version | Build | Date | What changed | On the real R7 |
 | --- | --- | --- | --- | --- |
-| **beta 3.5** | 233 | Dec 25, 2026 | Same look as beta 3.4. Uses 24 KB of the extra working memory: more room to spare, and an alert picture with four signals is drawn in 25 ms instead of 29. [Installer](INSTALLER.md) with options. Some roadside things have the wrong colors, such as a purple roof on the log cabin. Fixed in 1.0 | No report yet |
+| **beta 3.5** | 233 | Dec 25, 2026 | Same look as beta 3.4. Uses 24 KB of the extra working memory: more room to spare, and an alert picture with four signals is drawn in 25 ms instead of 29. [Installer](INSTALLER.md) with options. Some roadside things have the wrong colors, such as a purple roof on the log cabin. Fixed in 1.0 | No report |
 | **beta 3.4** | 229 | Dec 25, 2026 | The cars of the street race are always drawn, also when the detector starts without the boot film. The same for the airliner and the tornado | **Driven**, works, as build 232 from the installer |
-| beta 3.3 | 228 | Dec 25, 2026 | After a start, the compass and skyline swing to the first direction instead of jumping | No report yet |
-| beta 3.2 | 227 | Dec 25, 2026 | 27 roadside things, reflectors, lava cracks. **Fixes the freeze of beta 3.0 and 3.1** | No report yet |
+| beta 3.3 | 228 | Dec 25, 2026 | After a start, the compass and skyline swing to the first direction instead of jumping | No report |
+| beta 3.2 | 227 | Dec 25, 2026 | 27 roadside things, reflectors, lava cracks. **Fixes the freeze of beta 3.0 and 3.1** | No report |
 | beta 3.1 | 226 | Dec 25, 2026 | Airliner no longer flickers. ⛔ Can freeze | No report |
 | beta 3.0 | 225 | Dec 25, 2026 | Four horizons. New visitors: black hole, street race, sandstorm, shark fin, stampede. Seven visitors redrawn. ⛔ Can freeze | No report |
 
@@ -38,7 +38,7 @@ Without a version: builds 235 to 237 (previews of 1.0, for the bench or a parked
 ## Beta 2.x: the audit
 | Version | Build | Date | What changed | On the real R7 |
 | --- | --- | --- | --- | --- |
-| **beta 2.4** | 221 | Dec 25, 2026 | The jet leaves after every alert. Card for a deleted mute memory. Marked spots announced once. Steadier jet and bars. No stray frequency on the mute screen. The owner's version to fall back on | No report recorded |
+| **beta 2.4** | 221 | Dec 25, 2026 | The jet leaves after every alert. Card for a deleted mute memory. Marked spots announced once. Steadier jet and bars. No stray frequency on the mute screen. | No report recorded |
 | beta 2.3 | 217 | Dec 24, 2026 | Snow on the peaks only, frequencies in the self test, faster beeps during start-up, second round of review | **Driven.** The owner was very pleased and found the bugs fixed in beta 2.4 |
 | beta 2.2 | 214 | Dec 24, 2026 | Jets in the self test turn and leave as in a real alert | Not recorded |
 | beta 2.1 | 213 | Dec 24, 2026 | A really random visitor order at every start. The cow comes back | Not recorded |
@@ -94,7 +94,7 @@ It looks the same as beta 3.4. It uses 24 KB more working memory, after a check 
 - **Broken memory:** the theme fell back to the old way every time.
 - **Rough treatment:** power cuts, scrambled data and button mashing gave the same results as beta 3.4.
 - **Installer options:** every option was tried. Of 66 alert drives with two mixes of options, 65 matched Uniden's firmware. In one, with two signals and mute on, the screen moved to the second signal 97 ms late. The options did not cause it.
-- **Not on a real R7 yet.**
+- **On a real R7:** no report.
 
 ### Beta 3.4 (build 229)
 It is beta 3.3 with one fix. When the detector started without the boot film, parts of the street race, the airliner and the tornado could be missing. Uniden's firmware skips that film only after the detector has restarted itself, so a normal power-on was never affected. The owner saw it in clips for this page and on the bench. Nobody has reported it from a real R7.

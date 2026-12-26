@@ -2,7 +2,9 @@
 
 [← Back to the front page](../README.md)
 
-**Alerts come first.** Any signal cuts off the start-up film, the self test, a visitor or a card at once. If looks and alerts ever compete, alerts win.
+**Alerts come first.** Any signal cuts off the start-up film, the self test or a visitor. Only Uniden's own code can make a signal wait: while it shows certain messages, while you hold MARK and in the settings menu. [More about that](PERFORMANCE.md#a-signal-in-the-middle-of-something).
+
+If looks and alerts ever compete, alerts win.
 
 > Filmed from version 1.0 (build 238) running in the emulator, at the 20 pictures a second the theme really draws. The colors of the real screen look a little different.
 

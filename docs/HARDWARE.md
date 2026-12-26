@@ -12,7 +12,7 @@ These are findings from working on the theme, not Uniden's specifications.
 | Main code area | 33,630 bytes |
 | Extra flash | 65,024 bytes |
 | Working memory (RAM) | 64 KB on the owner's real R7. Uniden's firmware uses the first 8 KB, the theme the other 56 KB |
-| Free space | 88 bytes. The theme fills everything else that is its own, about 121,200 bytes |
+| Free space | 88 bytes. The theme fills everything else that is its own, about 121,200 bytes in the two areas above and in space it replaces inside Uniden's screen program |
 | Colors | 237 of 256 used |
 | Direction | The screen gets only 8 compass directions from the GPS chip, about once a second |
 

@@ -95,4 +95,4 @@ Dark rock with glowing cracks. The landmark is the volcano. It smokes, runs with
 ## Good to know
 - Snow falls from December to February by the date, not by the weather: about 60 seconds in every 10 minutes.
 - Sunrise and sunset are worked out for one fixed place, so far away from it the light comes a little early or late.
-- The horizons live in extra memory that the detector checks at every start. If that check fails, the plain hills of version 2 show instead.
+- The horizons live in extra memory that the detector checks at every start. If that check fails, plain hills show instead.
