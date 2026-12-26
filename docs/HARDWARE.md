@@ -7,12 +7,12 @@ From the firmware chat's working notes. These are findings, not Uniden's specifi
 | Part | Value |
 | --- | --- |
 | Screen processor | ARM Cortex-M4 at about 50 MHz. Chip ID 44209, which is Nuvoton's number for the NUC442VG8AE. Read on the owner's real R7 |
-| Screen | OLED, 176 x 60, 16-bit colour, drawn row by row without a picture memory |
+| Screen | OLED, 176 x 60, 16-bit color, drawn row by row without a picture memory |
 | Time per picture | 50 ms, 20 pictures a second. Uniden's own takes 80 ms |
 | Main code area | 33,630 bytes. 2,261 free in 3.2 |
 | Extra flash | 65,024 bytes. 3.2 uses 37,710, of which the roadside takes about 7,300 |
 | Working memory (RAM) | 64 KB on the owner's real R7. Up to 3.4 the theme used only the first 8 KB. 3.5 uses 24 KB more. In 3.2 the stack had 4,096 bytes, and the deepest use found was 3,712. In 3.5 about 3,000 bytes stay free |
-| Colours | 228 of 256 used |
+| Colors | 228 of 256 used |
 | Direction | The screen gets only 8 compass directions from the GPS chip, about once a second |
 
 The numbers were measured on 3.2 (build 227). 3.3 and 3.4 each make only a small fix.

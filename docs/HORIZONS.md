@@ -6,7 +6,7 @@ One of four is picked by chance every time the detector starts. It stays until y
 
 The big landmark comes round about once a minute at 62 mph. The light follows the real time and date.
 
-> Everything on this page was filmed from version 3.3 (build 228) running in the emulator. It looks the same in 3.4 and 3.5 after a normal start. The colours of the real screen look a little different. Most small clips show 7 or 10 pictures a second, so they look choppier than the theme, which draws about 20.
+> Filmed from **preview build 237** running in the emulator, at the 20 pictures a second the theme really draws. This is how the coming version 3.6 looks. The colors of the real screen look a little different.
 
 ![Every horizon by day, at sunset and at night](../media/horizons-poster.png)
 
@@ -20,16 +20,16 @@ Bare peaks above a green valley. The landmark is one big peak with a snow cap. M
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="../media/horizons/mountains-day.gif" alt="Day" width="100%"><br><b>Day</b></td>
-<td width="50%" align="center"><img src="../media/horizons/mountains-sunset.gif" alt="Sunset" width="100%"><br><b>Sunset</b></td>
+<td width="50%" align="center"><img src="../media/horizons/mountains-day.webp" alt="Day" width="100%"><br><b>Day</b></td>
+<td width="50%" align="center"><img src="../media/horizons/mountains-sunset.webp" alt="Sunset" width="100%"><br><b>Sunset</b></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="../media/horizons/mountains-night.gif" alt="Night" width="100%"><br><b>Night</b></td>
-<td width="50%" align="center"><img src="../media/horizons/mountains-full-day.gif" alt="A whole day in 15 seconds" width="100%"><br><b>A whole day in 15 seconds</b></td>
+<td width="50%" align="center"><img src="../media/horizons/mountains-night.webp" alt="Night" width="100%"><br><b>Night</b></td>
+<td width="50%" align="center"><img src="../media/horizons/mountains-full-day.webp" alt="A whole day in 15 seconds" width="100%"><br><b>A whole day in 15 seconds</b></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="../media/horizons/mountains-snow-day.gif" alt="Snow by day" width="100%"><br><b>Snow by day</b></td>
-<td width="50%" align="center"><img src="../media/horizons/mountains-snow-night.gif" alt="Snow by night" width="100%"><br><b>Snow by night</b></td>
+<td width="50%" align="center"><img src="../media/horizons/mountains-snow-day.webp" alt="Snow by day" width="100%"><br><b>Snow by day</b></td>
+<td width="50%" align="center"><img src="../media/horizons/mountains-snow-night.webp" alt="Snow by night" width="100%"><br><b>Snow by night</b></td>
 </tr>
 </table>
 
@@ -39,16 +39,16 @@ A downtown skyline. The landmark is a glass tower beside a cable bridge. Windows
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="../media/horizons/city-day.gif" alt="Day" width="100%"><br><b>Day</b></td>
-<td width="50%" align="center"><img src="../media/horizons/city-sunset.gif" alt="Sunset" width="100%"><br><b>Sunset</b></td>
+<td width="50%" align="center"><img src="../media/horizons/city-day.webp" alt="Day" width="100%"><br><b>Day</b></td>
+<td width="50%" align="center"><img src="../media/horizons/city-sunset.webp" alt="Sunset" width="100%"><br><b>Sunset</b></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="../media/horizons/city-night.gif" alt="Night" width="100%"><br><b>Night</b></td>
-<td width="50%" align="center"><img src="../media/horizons/city-full-day.gif" alt="A whole day in 15 seconds" width="100%"><br><b>A whole day in 15 seconds</b></td>
+<td width="50%" align="center"><img src="../media/horizons/city-night.webp" alt="Night" width="100%"><br><b>Night</b></td>
+<td width="50%" align="center"><img src="../media/horizons/city-full-day.webp" alt="A whole day in 15 seconds" width="100%"><br><b>A whole day in 15 seconds</b></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="../media/horizons/city-snow-day.gif" alt="Snow by day" width="100%"><br><b>Snow by day</b></td>
-<td width="50%" align="center"><img src="../media/horizons/city-snow-night.gif" alt="Snow by night" width="100%"><br><b>Snow by night</b></td>
+<td width="50%" align="center"><img src="../media/horizons/city-snow-day.webp" alt="Snow by day" width="100%"><br><b>Snow by day</b></td>
+<td width="50%" align="center"><img src="../media/horizons/city-snow-night.webp" alt="Snow by night" width="100%"><br><b>Snow by night</b></td>
 </tr>
 </table>
 
@@ -58,16 +58,16 @@ Signs, holograms, searchlights and flying traffic. The landmark is a pair of tow
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="../media/horizons/neon-city-day.gif" alt="Day" width="100%"><br><b>Day</b></td>
-<td width="50%" align="center"><img src="../media/horizons/neon-city-sunset.gif" alt="Sunset" width="100%"><br><b>Sunset</b></td>
+<td width="50%" align="center"><img src="../media/horizons/neon-city-day.webp" alt="Day" width="100%"><br><b>Day</b></td>
+<td width="50%" align="center"><img src="../media/horizons/neon-city-sunset.webp" alt="Sunset" width="100%"><br><b>Sunset</b></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="../media/horizons/neon-city-night.gif" alt="Night" width="100%"><br><b>Night</b></td>
-<td width="50%" align="center"><img src="../media/horizons/neon-city-full-day.gif" alt="A whole day in 15 seconds" width="100%"><br><b>A whole day in 15 seconds</b></td>
+<td width="50%" align="center"><img src="../media/horizons/neon-city-night.webp" alt="Night" width="100%"><br><b>Night</b></td>
+<td width="50%" align="center"><img src="../media/horizons/neon-city-full-day.webp" alt="A whole day in 15 seconds" width="100%"><br><b>A whole day in 15 seconds</b></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="../media/horizons/neon-city-snow-day.gif" alt="Snow by day" width="100%"><br><b>Snow by day</b></td>
-<td width="50%" align="center"><img src="../media/horizons/neon-city-snow-night.gif" alt="Snow by night" width="100%"><br><b>Snow by night</b></td>
+<td width="50%" align="center"><img src="../media/horizons/neon-city-snow-day.webp" alt="Snow by day" width="100%"><br><b>Snow by day</b></td>
+<td width="50%" align="center"><img src="../media/horizons/neon-city-snow-night.webp" alt="Snow by night" width="100%"><br><b>Snow by night</b></td>
 </tr>
 </table>
 
@@ -75,20 +75,20 @@ Signs, holograms, searchlights and flying traffic. The landmark is a pair of tow
 
 Dark rock with glowing cracks. The landmark is the volcano. It smokes, runs with lava and erupts.
 
-<img src="../media/horizons/volcano-eruption.gif" alt="Volcano erupting" width="100%">
+<img src="../media/horizons/volcano-eruption.webp" alt="Volcano erupting" width="100%">
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="../media/horizons/volcano-day.gif" alt="Day" width="100%"><br><b>Day</b></td>
-<td width="50%" align="center"><img src="../media/horizons/volcano-sunset.gif" alt="Sunset" width="100%"><br><b>Sunset</b></td>
+<td width="50%" align="center"><img src="../media/horizons/volcano-day.webp" alt="Day" width="100%"><br><b>Day</b></td>
+<td width="50%" align="center"><img src="../media/horizons/volcano-sunset.webp" alt="Sunset" width="100%"><br><b>Sunset</b></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="../media/horizons/volcano-night.gif" alt="Night" width="100%"><br><b>Night</b></td>
-<td width="50%" align="center"><img src="../media/horizons/volcano-full-day.gif" alt="A whole day in 15 seconds" width="100%"><br><b>A whole day in 15 seconds</b></td>
+<td width="50%" align="center"><img src="../media/horizons/volcano-night.webp" alt="Night" width="100%"><br><b>Night</b></td>
+<td width="50%" align="center"><img src="../media/horizons/volcano-full-day.webp" alt="A whole day in 15 seconds" width="100%"><br><b>A whole day in 15 seconds</b></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="../media/horizons/volcano-snow-day.gif" alt="Snow by day" width="100%"><br><b>Snow by day</b></td>
-<td width="50%" align="center"><img src="../media/horizons/volcano-snow-night.gif" alt="Snow by night" width="100%"><br><b>Snow by night</b></td>
+<td width="50%" align="center"><img src="../media/horizons/volcano-snow-day.webp" alt="Snow by day" width="100%"><br><b>Snow by day</b></td>
+<td width="50%" align="center"><img src="../media/horizons/volcano-snow-night.webp" alt="Snow by night" width="100%"><br><b>Snow by night</b></td>
 </tr>
 </table>
 

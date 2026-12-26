@@ -2,13 +2,15 @@
 
 [← Back to the front page](../README.md)
 
-Everything in version 3.5 (build 233). With the [installer](INSTALLER.md) you can change colours, texts, visitors and more. Pictures are in the galleries: [horizons](HORIZONS.md), [visitors](VISITORS.md), [roadside](ROADSIDE.md), [alerts and screens](ALERTS.md).
+Everything in version 3.5 (build 233), plus what the coming 3.6 adds, marked 🆕. With the [installer](INSTALLER.md) you can change colors, texts, visitors and more. Pictures are in the galleries: [horizons](HORIZONS.md), [visitors](VISITORS.md), [roadside](ROADSIDE.md), [alerts and screens](ALERTS.md), [driving](MOTION.md).
 
 ## Driving view
 - Ground grid that moves at your real GPS speed and stops when you stop.
-- Leans into turns, softer at low speed, and level again after about a second.
+- Leans into turns, softer at low speed, and level again after about two seconds.
 - The nose dips when you brake and lifts when you speed up.
-- Streaks at the edges of the screen above 70 mph.
+- The horizon sinks when you climb and rises when you descend. A triangle next to the altitude shows which.
+- Speed lines above 70 mph, more and longer the faster you go.
+- All of it with clips and numbers: [It moves with you](MOTION.md).
 - After a start, the compass and skyline swing smoothly to your first direction.
 
 ## Home screen
@@ -39,16 +41,20 @@ One is picked by chance at every start and stays on every screen until power-off
 ## Visitors
 38 visitors with varieties, dealt from a shuffled deck about every 42 seconds.
 
+🆕 Many are [drawn again](VISITORS.md#what-36-draws-better), with trails, light on the road, reflections and shimmering hot air.
+
 | When | Visitors |
 | --- | --- |
 | By day | Balloons, rainbow, falcon, bald eagle, geese, dogfight, jet formation, solar eclipse, bigfoot, sandstorm, stampede |
-| By night | Black hole, northern lights, comet, fireball, shooting stars, meteor shower, dragon, serpent, space station, bats, thunderstorm, lunar eclipse, freight train, passenger train, UFO takes the cow, UFO brings it back |
+| By night | Black hole, northern lights, comet, fireball, shooting stars, meteor shower, dragon, wingless dragon, space station, bats, thunderstorm, lunar eclipse, freight train, passenger train, UFO takes the cow, UFO brings it back |
 | Any time | B-2, wingman, helicopter, airliner, rocket launch, banner plane, street race, formula car, police chase, sandworm, shark fin, tornado |
 | Special | Wolf (full moon), ghosts (3 to 4 AM), fireworks (July 4 and January 1) |
 
 ## Alerts
 - **Radar:** X, K, Ka, MRCD, Gatso RT3, Gatso RT4 and POP, with frequency, strength and direction.
 - **A different jet for X, K and Ka.**
+- **Radar scope:** an arrow for front, side or rear, a dot that slides in as the signal grows, and a beam that turns faster. [How to read it](ALERTS.md#the-radar-scope).
+- 🆕 The jet turns away in full 3D with burners and flares, and leaves a trail when it flies off.
 - **INBOUND, LOCKED, OUTBOUND and CLEAR** tell you which way it is going.
 - **Several signals:** the strongest gets the big jet, the others a list with band, direction and strength.
 - **Laser** with the name of the gun and your speed.
@@ -63,9 +69,12 @@ One is picked by chance at every start and stays on every screen until power-off
 - Two presses on a friendly signal delete it from the mute memory and bring the alert back.
 
 ## Start-up
-- A 2.7 second boot film with a jet, a galaxy and the SHIMRADAR name. Any signal or button ends it.
+- A 2.7 second film with a jet, a galaxy and the SHIMRADAR name. Any signal or button ends it. 🆕 A new film with a take-off.
 - A self test that flies every band in and out, with Uniden's own sounds, voices and timing.
 - A GPS search screen and cards for GPS found and lost.
+
+## Make it yours
+The [installer](INSTALLER.md) changes eight things without touching the code: HUD color, start-up name, banner texts, background, sky, snow, visitors and build number.
 
 ## Kept as Uniden made it
 - Every beep, voice and volume step.

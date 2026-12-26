@@ -28,5 +28,5 @@ Also, do not touch the detector, the cable or the PC until the tool says it is f
 - Uniden's firmware and every modified `.bin` contain Uniden's copyrighted code. Never commit, attach, release or share them, even though this repository is private.
 - The same goes for anything cut out of Uniden's firmware, and for the files of the design kits.
 - The pictures and videos in `media/` are recordings of the theme's own screens, made in the emulator. They hold no firmware. Some screens show Uniden's own menu text.
-- `scripts/check_no_firmware.sh` looks for firmware by name, folder, size and type. It cannot recognise Uniden's code pasted into a text file, so somebody still has to look.
+- `scripts/check_no_firmware.sh` looks for firmware by name, folder, size and type. It cannot recognize Uniden's code pasted into a text file, so somebody still has to look.
 - **Before making this repository public**, review every file and the whole history. Deleting a file does not remove it from the history.

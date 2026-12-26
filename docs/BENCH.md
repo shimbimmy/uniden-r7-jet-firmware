@@ -9,7 +9,7 @@ The [R7 firmware bench](bench/index.html) runs a firmware file on an emulated R7
 - **Alerts:** radar, laser, camera and overspeed, with strength, direction and mute.
 - **Messages:** the cards and the volume screen.
 
-It takes files based on version 153.150.127, Uniden's or modified. Drawing speed is an estimate. It cannot check sound, buttons, radar reception, the update itself or the real screen's colours.
+It takes files based on version 153.150.127, Uniden's or modified. Drawing speed is an estimate. It cannot check sound, buttons, radar reception, the update itself or the real screen's colors.
 
 **Known fault:** the page skips the boot film, so 3.3 (build 228) and older can show the street race without its cars, and parts of the airliner or tornado missing. 3.4 draws them right.
 

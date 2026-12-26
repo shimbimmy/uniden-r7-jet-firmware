@@ -4,7 +4,7 @@
 
 How fast the theme is, how fast alerts come through, and what was tested. Looks are only allowed to use time that alerts do not need.
 
-> **All of this was measured in the emulator, not on a real R7.** The emulator runs the real firmware file and counts processor time from ARM's own tables. A real detector can be a little slower. Tables say which build they come from.
+> **All of this was measured in the emulator, not on a real R7.** The emulator runs the real firmware file and counts processor time from ARM's own tables. A real detector can be a little slower. Tables say which build they come from. **Nothing here is from the previews of 3.6 yet.** Their numbers are measured again on the finished build.
 
 ## The short version
 
@@ -115,7 +115,7 @@ Two of them go a hair over 50 ms. You would see one picture come a moment late. 
 | Main code area | 31,369 bytes | 33,630 |
 | Extra flash | 37,710 bytes | 65,024 |
 | Stack in the working memory, deepest found | 3,712 bytes | 4,096 |
-| Colours | 228 | 256 |
+| Colors | 228 | 256 |
 
 Measured on 3.2 (build 227). 3.5 leaves about 3,000 bytes of the stack free. More about the hardware is in [HARDWARE.md](HARDWARE.md).
 

@@ -13,9 +13,21 @@ Versions are now written as **MAJOR.MINOR**, for example 3.4.
 
 The second number simply counts up, so 1.10 comes after 1.9.
 
-**Every version also has a build number**, and that is the number the detector shows. Uniden's updater reads it. It must be a whole number that goes up every time, or the updater skips the file. Version 3.5 is build 233. The next small update is 3.6, with build 235 or higher.
+**Every version also has a build number**, and that is the number the detector shows. Uniden's updater reads it. It must be a whole number that goes up every time, or the updater skips the file. Version 3.5 is build 233. The next small update is 3.6, with build 238 or higher.
 
 The old numbers (v171 to v228) are the build numbers. Nothing in the firmware changed because of the new names.
+
+## In the works: 3.6
+The owner approved the new look, and **builds 235, 236 and 237 are previews of it, for the bench or a parked car only.** They have no version number of their own. The finished 3.6 will be build 238 or higher.
+
+| New | |
+| --- | --- |
+| **Alert jet** | Turns away slowly and in full 3D, lights its burners, drops flares, and leaves a trail when it flies off |
+| **Visitors** | Police chase, street race, formula car, both dragons, tornado, rocket, black hole, both UFO visits, helicopters, jet formation, trains, fireball, comet, meteors, shooting stars and rainbow drawn again |
+| **Light and air** | Trails, light on the road and the hills, reflections at night, shimmering hot air |
+| **Start-up film** | A new one, still 2.7 seconds |
+
+Checked in the emulator only, and still in review. The pictures on these pages are from build 237. Speed and alert numbers follow with the finished build.
 
 ## 3.x: the world
 | Version | Build | Date | What changed | On the real R7 |

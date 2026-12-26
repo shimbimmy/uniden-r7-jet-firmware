@@ -6,7 +6,8 @@ _Last updated December 25, 2026._
 
 | | Version | Build |
 | --- | --- | --- |
-| **Newest** | 3.5 | 233, installer 234 |
+| **In the works** | 3.6 | previews 235, 236 and 237 |
+| **Newest finished version** | 3.5 | 233, installer 234 |
 | **Newest with a full test round** | 3.2 | 227 |
 | **Go back to** | 2.4 | 221 |
 | **Newest the owner has driven** | 3.4 | 232 |
@@ -15,6 +16,9 @@ _Last updated December 25, 2026._
 
 ## ⛔ Do not drive with 3.0 or 3.1
 If an alert interrupts the street race and the black hole comes later, builds 224, 225 and 226 can freeze until the detector restarts itself. **There are no alerts during that time.** In the emulator the old code froze in 39 of 1,005 tries. Version 3.2 froze in 0 of 1,775.
+
+## 3.6, in the works
+Builds 235, 236 and 237 are previews of the new look: [what is new](CHANGELOG.md#in-the-works-36). **They are for the bench or a parked car only, not for driving.** The visuals were checked in the emulator. The review, the full test round and the speed numbers belong to the finished build and are not done yet.
 
 ## 3.5 (build 233, installer 234), emulator
 It looks the same as 3.4. It uses 24 KB more working memory, after a check at every start. If the check fails, it runs the old way.
@@ -70,7 +74,8 @@ It is 3.2 with one change to how the compass starts. The owner asked for a short
 | 1.4 | 195 | Driven. Leaned on straight roads |
 
 ## Next
-1. 3.5 goes on the real R7 for the first time, parked first. That goes for the installer's options too.
-2. The owner says how 3.4 did on the drive: alerts, the first swing, normal turns, roadside things and brightness.
-3. The owner tries going back to Uniden's file once, parked at home. This is a suggestion, not agreed yet. The steps are in [FLASHING.md](FLASHING.md).
-4. The source code is added here when the owner says the firmware is finished.
+1. 3.6 is finished and tested in the emulator. Then the owner takes it for a drive.
+2. After that drive, the installer moves from 3.5 to 3.6. Its options have not been on a real R7 yet either.
+3. The owner says how 3.4 did on the drive: alerts, the first swing, normal turns, roadside things and brightness.
+4. The owner tries going back to Uniden's file once, parked at home. This is a suggestion, not agreed yet. The steps are in [FLASHING.md](FLASHING.md).
+5. The source code is added here with the finished 3.6.

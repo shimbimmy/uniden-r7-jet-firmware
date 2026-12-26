@@ -2,43 +2,97 @@
 
 [← Back to the front page](../README.md)
 
-**Alerts come first.** Any signal cuts off the boot film, the self test, a visitor or a card at once. If looks and alerts ever compete, alerts win.
+**Alerts come first.** Any signal cuts off the start-up film, the self test, a visitor or a card at once. If looks and alerts ever compete, alerts win.
 
-> Everything on this page was filmed from version 3.3 (build 228) running in the emulator. It looks the same in 3.4 and 3.5 after a normal start. The colours of the real screen look a little different. Most small clips show 7 or 10 pictures a second, so they look choppier than the theme, which draws about 20.
+> Filmed from **preview build 237** running in the emulator, at the 20 pictures a second the theme really draws. This is how the coming version 3.6 looks. The colors of the real screen look a little different.
 
 <img src="../media/watch/alerts.gif" alt="Radar, laser, camera and speed alerts" width="100%">
 
-[Download the longer video](../media/video/alerts.mp4?raw=true) · [How fast alerts are](PERFORMANCE.md)
+[Download the longer video](../media/video/alerts.mp4?raw=true) · [How fast alerts are](PERFORMANCE.md) · [How the screen reacts to driving](MOTION.md)
 
-## How a radar alert reads
+**On this page:** [The parts of an alert](#the-parts-of-an-alert) · [The radar scope](#the-radar-scope) · [From first contact to CLEAR](#from-first-contact-to-clear) · [Several signals](#several-signals-at-once) · [Bands](#radar-bands) · [Laser, cameras and speed](#laser-cameras-and-speed) · [Quiet signals](#quiet-signals) · [Cards](#cards) · [Start-up](#start-up-and-driving)
 
-<img src="../media/alerts/ka-drive-by.gif" alt="A whole Ka alert" width="100%">
+## The parts of an alert
+
+<img src="../media/alerts/how-to-read.png" alt="The parts of an alert: state, jet, your speed, scope with arrow and dot, band, frequency, strength and other signals" width="100%">
+
+## The radar scope
+
+The round scope in the middle answers two questions at a glance: **where** is it, and **how strong** is it?
+
+### The arrow: where it comes from
+
+<img src="../media/alerts/scope-directions.webp" alt="Scope with a signal from the front, the side and the rear" width="75%">
+
+| Arrow | Word below | The signal comes from |
+| --- | --- | --- |
+| Up | FRONT | ahead of you |
+| Both ways | SIDE | left or right. The R7 does not say which side, so the scope does not either |
+| Down | REAR | behind you |
+
+### The dot: how strong it is
+
+<img src="../media/alerts/scope-strength.webp" alt="The dot slides in from 1 bar to 8 bars" width="100%">
+
+- **The white dot is the signal.** It sits where the signal comes from: at the top, at the bottom, or one on each side.
+- **The stronger the signal, the closer the dot is to the middle.** A weak one sits right at the rim.
+- It swells for a moment each time the beam passes over it, like on a real radar screen.
+- It shows strength, not distance. A strong signal is usually a close one, but a detector cannot measure how far away it is.
+
+### The beam: a second look at the strength
+
+| Signal | One turn of the beam |
+| --- | --- |
+| Weak, 1 bar | about 2 seconds |
+| Medium, 5 bars | about 1.3 seconds |
+| Full, 8 bars | just under 1 second |
+
+**The scope follows the signal, not your speed.** Your own speed shows in two other places: the small box at the bottom left, and the road under the jet, which keeps running as fast as you drive. How the screen reacts to driving when there is no alert is on [It moves with you](MOTION.md).
+
+## From first contact to CLEAR
+
+<img src="../media/alerts/ka-drive-by.webp" alt="A whole Ka alert" width="100%">
 
 1. **INBOUND.** The jet of that band comes closer as the signal grows. Big letters show the band, with the frequency below.
-2. **The scope** points to the front, side or rear. Its beam turns faster as the signal grows.
-3. **The bars** show the strength. One bar always stays lit while it beeps.
-4. **LOCKED** at six bars and up. The sky turns red.
-5. **OUTBOUND.** The signal has been dropping for about a second. The jet rolls away with flares.
-6. **CLEAR.** The jet flies off after every alert, weak ones too.
+2. **The bars** show the strength, from 1 to 8. One bar always stays lit while it beeps.
+3. **LOCKED** at six bars and up. The sky turns red. At eight bars the whole frame flashes.
+4. **OUTBOUND.** The signal has been dropping for about a second. The jet turns away, lights its burners and drops flares.
+5. **CLEAR.** The jet flies off after every alert, weak ones too, with a trail behind it.
+
+<img src="../media/alerts/outbound.webp" alt="The jet turns away with flares, then flies off after the alert" width="100%">
+
+_New in 3.6: the slow turn, the burners, the flares and the trail._
+
+## Several signals at once
+
+<img src="../media/alerts/several-signals.webp" alt="Several signals" width="100%">
+
+The strongest signal gets the big jet and the scope. Up to three others stand in the list at the top right:
+
+- **The small shape** is the direction: ▲ front, ▼ rear, ◆ side.
+- **The letter** is the band, in its color.
+- **The small bar at the edge** is the strength. It grows taller and goes from green to red.
+
+Their jets fly along in the background, smaller.
 
 ## Radar bands
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="../media/alerts/ka.gif" alt="Ka" width="100%"><br><b>Ka</b><br><sub>Red, twin-tail jet</sub></td>
-<td width="50%" align="center"><img src="../media/alerts/k.gif" alt="K" width="100%"><br><b>K</b><br><sub>Amber, one tail and one engine</sub></td>
+<td width="50%" align="center"><img src="../media/alerts/ka.webp" alt="Ka" width="100%"><br><b>Ka</b><br><sub>Red, twin-tail jet</sub></td>
+<td width="50%" align="center"><img src="../media/alerts/k.webp" alt="K" width="100%"><br><b>K</b><br><sub>Amber, one tail and one engine</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="../media/alerts/x.gif" alt="X" width="100%"><br><b>X</b><br><sub>Green, wide wings</sub></td>
-<td width="50%" align="center"><img src="../media/alerts/several-signals.gif" alt="Several signals" width="100%"><br><b>Several signals</b><br><sub>The strongest gets the jet</sub></td>
+<td width="50%" align="center"><img src="../media/alerts/x.webp" alt="X" width="100%"><br><b>X</b><br><sub>Green, wide wings</sub></td>
+<td width="50%" align="center"><img src="../media/alerts/several-signals.webp" alt="Several signals" width="100%"><br><b>Several signals</b><br><sub>The strongest gets the jet</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="../media/alerts/mrcd.gif" alt="MRCD" width="100%"><br><b>MRCD</b></td>
-<td width="50%" align="center"><img src="../media/alerts/pop.gif" alt="POP" width="100%"><br><b>POP</b></td>
+<td width="50%" align="center"><img src="../media/alerts/mrcd.webp" alt="MRCD" width="100%"><br><b>MRCD</b></td>
+<td width="50%" align="center"><img src="../media/alerts/pop.webp" alt="POP" width="100%"><br><b>POP</b></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="../media/alerts/gatso-rt3.gif" alt="Gatso RT3" width="100%"><br><b>Gatso RT3</b></td>
-<td width="50%" align="center"><img src="../media/alerts/gatso-rt4.gif" alt="Gatso RT4" width="100%"><br><b>Gatso RT4</b></td>
+<td width="50%" align="center"><img src="../media/alerts/gatso-rt3.webp" alt="Gatso RT3" width="100%"><br><b>Gatso RT3</b></td>
+<td width="50%" align="center"><img src="../media/alerts/gatso-rt4.webp" alt="Gatso RT4" width="100%"><br><b>Gatso RT4</b></td>
 </tr>
 </table>
 
@@ -46,12 +100,12 @@
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="../media/alerts/laser.gif" alt="Laser" width="100%"><br><b>Laser</b><br><sub>Opens with a red flash, names the gun</sub></td>
-<td width="50%" align="center"><img src="../media/alerts/overspeed.gif" alt="Overspeed" width="100%"><br><b>Overspeed</b></td>
+<td width="50%" align="center"><img src="../media/alerts/laser.webp" alt="Laser" width="100%"><br><b>Laser</b><br><sub>Opens with a red flash, names the gun</sub></td>
+<td width="50%" align="center"><img src="../media/alerts/overspeed.webp" alt="Overspeed" width="100%"><br><b>Overspeed</b></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="../media/alerts/speed-camera.gif" alt="Speed camera" width="100%"><br><b>Speed camera</b><br><sub>Distance in feet or metres</sub></td>
-<td width="50%" align="center"><img src="../media/alerts/red-light-camera.gif" alt="Red light camera" width="100%"><br><b>Red light camera</b></td>
+<td width="50%" align="center"><img src="../media/alerts/speed-camera.webp" alt="Speed camera" width="100%"><br><b>Speed camera</b><br><sub>Distance in feet or meters</sub></td>
+<td width="50%" align="center"><img src="../media/alerts/red-light-camera.webp" alt="Red light camera" width="100%"><br><b>Red light camera</b></td>
 </tr>
 </table>
 
@@ -61,8 +115,8 @@ A spot you marked yourself shows a cyan pin, **MARKED SPOT** and the distance. I
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="../media/alerts/muted-friendly.gif" alt="Friendly" width="100%"><br><b>Friendly</b><br><sub>A signal your mute memory knows</sub></td>
-<td width="50%" align="center"><img src="../media/screens/auto-mute.gif" alt="Auto mute memory" width="100%"><br><b>Auto mute memory</b></td>
+<td width="50%" align="center"><img src="../media/alerts/muted-friendly.webp" alt="Friendly" width="100%"><br><b>Friendly</b><br><sub>A signal your mute memory knows</sub></td>
+<td width="50%" align="center"><img src="../media/screens/auto-mute.webp" alt="Auto mute memory" width="100%"><br><b>Auto mute memory</b></td>
 </tr>
 </table>
 
@@ -70,16 +124,16 @@ A spot you marked yourself shows a cyan pin, **MARKED SPOT** and the distance. I
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="../media/screens/gps-connected.gif" alt="GPS found" width="100%"><br><b>GPS found</b></td>
-<td width="50%" align="center"><img src="../media/screens/gps-lost.gif" alt="GPS lost" width="100%"><br><b>GPS lost</b></td>
+<td width="50%" align="center"><img src="../media/screens/gps-connected.webp" alt="GPS found" width="100%"><br><b>GPS found</b></td>
+<td width="50%" align="center"><img src="../media/screens/gps-lost.webp" alt="GPS lost" width="100%"><br><b>GPS lost</b></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="../media/screens/mute-on.gif" alt="Mute on" width="100%"><br><b>Mute on</b></td>
-<td width="50%" align="center"><img src="../media/screens/mute-off.gif" alt="Mute off" width="100%"><br><b>Mute off</b></td>
+<td width="50%" align="center"><img src="../media/screens/mute-on.webp" alt="Mute on" width="100%"><br><b>Mute on</b></td>
+<td width="50%" align="center"><img src="../media/screens/mute-off.webp" alt="Mute off" width="100%"><br><b>Mute off</b></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="../media/screens/mute-memory.gif" alt="Saved to mute memory" width="100%"><br><b>Saved to mute memory</b></td>
-<td width="50%" align="center"><img src="../media/screens/delete-mute-memory.gif" alt="Delete a mute memory?" width="100%"><br><b>Delete a mute memory?</b><br><sub>A second card confirms it</sub></td>
+<td width="50%" align="center"><img src="../media/screens/mute-memory.webp" alt="Saved to mute memory" width="100%"><br><b>Saved to mute memory</b></td>
+<td width="50%" align="center"><img src="../media/screens/delete-mute-memory.webp" alt="Delete a mute memory?" width="100%"><br><b>Delete a mute memory?</b><br><sub>A second card confirms it</sub></td>
 </tr>
 </table>
 
@@ -87,16 +141,12 @@ A spot you marked yourself shows a cyan pin, **MARKED SPOT** and the distance. I
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="../media/screens/boot-film.gif" alt="Boot film" width="100%"><br><b>Boot film</b><br><sub>2.7 seconds</sub></td>
-<td width="50%" align="center"><img src="../media/screens/self-test.gif" alt="Self test" width="100%"><br><b>Self test</b><br><sub>About 7 seconds with voice</sub></td>
+<td width="50%" align="center"><img src="../media/screens/boot-film.webp" alt="Start-up film" width="100%"><br><b>Start-up film</b><br><sub>2.7 seconds. New in 3.6</sub></td>
+<td width="50%" align="center"><img src="../media/screens/self-test.webp" alt="Self test" width="100%"><br><b>Self test</b><br><sub>About 7 seconds with voice</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="../media/screens/gps-search.gif" alt="Searching for GPS" width="100%"><br><b>Searching for GPS</b></td>
-<td width="50%" align="center"><img src="../media/screens/turn.gif" alt="A turn" width="100%"><br><b>A turn</b><br><sub>The ground leans with you</sub></td>
-</tr>
-<tr>
-<td width="50%" align="center"><img src="../media/screens/turn-neon.gif" alt="A turn at night" width="100%"><br><b>A turn at night</b></td>
-<td width="50%" align="center"><img src="../media/screens/speed-streaks.gif" alt="Above 70 mph" width="100%"><br><b>Above 70 mph</b><br><sub>Streaks at the edges</sub></td>
+<td width="50%" align="center"><img src="../media/screens/gps-search.webp" alt="Searching for GPS" width="100%"><br><b>Searching for GPS</b></td>
+<td width="50%" align="center"><img src="../media/moves/turn-left.webp" alt="A turn at night" width="100%"><br><b>Driving</b><br><sub>More on <a href="MOTION.md">It moves with you</a></sub></td>
 </tr>
 <tr>
 <td width="50%" align="center"><img src="../media/screens/volume.png" alt="Volume" width="100%"><br><b>Volume</b></td>

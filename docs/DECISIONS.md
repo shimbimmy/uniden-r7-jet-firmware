@@ -19,7 +19,7 @@ Rules the owner has set. A newer message from the owner wins over this page.
 - The street race never leaves skid marks. By day it has no underglow, headlights or tinted smoke.
 - Ka in the self test is not shortened.
 - Roadside things are sorted by horizon and pass at the car's speed. No big drive-under moments.
-- Roadside scenery fits in 12 KB and reuses colours where possible.
+- Roadside scenery fits in 12 KB and reuses colors where possible.
 - Rejected, do not bring back: hangar mode, a rainbow with clouds or a pot of gold, a scope without lines, a bright night sky or a big planet on the home screen.
 
 ## Way of working
