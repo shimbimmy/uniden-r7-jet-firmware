@@ -32,7 +32,7 @@ How fast alerts are next to Uniden's firmware is on the [performance page](PERFO
 | Version | Build | Result |
 | --- | --- | --- |
 | **1.0** | 238 | **Driven, "it was perfect".** Visitors behaved correctly and the horizons worked. Alerts were clear, mute and unmute worked, and so did a marked spot. The messages had the right background behind them |
-| beta 3.4 | 232 | Made with the first installer, the one without options. **Driven, works.** No details yet |
+| beta 3.4 | 232 | Made with the first installer, the one without options. **Driven, works** |
 | Test build | 230 | Parked. Found 64 KB of working memory and chip ID 44209. No problem in 7 minutes, and unplugging and replugging went fine |
 | Test build | 223 | Extra memory reported HIGH OK through several restarts and power cuts |
 | beta 2.3 | 217 | Driven. Very pleased. Reported the mute, flare, bar and marked spot bugs that beta 2.4 fixes |

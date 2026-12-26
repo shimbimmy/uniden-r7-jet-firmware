@@ -8,14 +8,14 @@ How fast the theme is, how fast alerts come through, and what was tested. Looks 
 
 ## The short version
 
-| | Uniden's firmware | SHIMRADAR JET |
-| --- | --- | --- |
-| First beep, one signal | | from 1 ms earlier to 1 ms later than Uniden's |
-| First beep, several signals at the same instant | | [can be later](#two-signals-at-the-same-instant) |
-| First beep, camera and speed warnings | | up to 21 ms later |
-| Whole alert picture on the screen, from the home screen | 13 to 14 ms | 21 to 22 ms |
-| Beeps on a steady signal | | the same number |
-| Pictures a second | about 12 | about 20 |
+| | |
+| --- | --- |
+| **First beep, one signal** | Within 1 ms of Uniden's own firmware, earlier or later |
+| **Two signals at the same instant** | The first beep [can be later](#two-signals-at-the-same-instant), 61 ms at worst |
+| **Camera and speed warnings** | Start up to 21 ms later |
+| **Whole alert picture on the screen** | 21 to 22 ms, Uniden's 13 to 14 |
+| **Beeps on a steady signal** | The same number as Uniden's |
+| **Pictures a second** | About 20, Uniden's about 12 |
 
 1 ms is a thousandth of a second. A blink takes a few hundred.
 
@@ -55,7 +55,7 @@ Nobody has measured how fast the chip in a real R7 answers. 61 ms is about a six
 | During the boot film | 1.1 ms on average, 19 at worst, on its very last picture |
 | Anywhere in the start-up, film and self test, 48 tries | 72 ms at worst, at the start of the self test |
 
-**Uniden's own code does not listen to the radar while it shows some messages**, such as "GPS lost", saving a mute memory, or while you hold MARK. That takes seconds, and it is the same here. With the settings menu open, no signal comes through until you leave it.
+**Uniden's own code does not listen to the radar while it shows some messages**, such as "GPS lost", saving a mute memory, or while you hold MARK. That takes seconds with both, and up to about 0.3 seconds longer here after MARK. With the settings menu open, no signal comes through until you leave it.
 
 ### What keeps alerts fast
 - **Drawing stops for a signal.** The home screen gives up the picture it is drawing, also in the middle of a visitor.
